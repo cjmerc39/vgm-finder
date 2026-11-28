@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:28:30Z",
+  "updatedAt": "2026-11-28T18:02:37Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -404216,7 +404216,15 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4915220/e2f6702d8f9f5fd075f96db87c0f280a4ca00ff9/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ]
     },
     {
       "id": "the-artisan-of-glimmith",
@@ -404629,7 +404637,12 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5581940/abe6fb6fe5ee72e05f2412a9a587cd6b2e915221/capsule_231x87.jpg",
       "notable": true,
       "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "themes": [],
+      "genres": [
+        "Sport",
+        "Strategy"
+      ]
     },
     {
       "id": "terminidle",
@@ -404903,6 +404916,102 @@
         5,
         5,
         5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-lilo-scratch",
+      "title": "Lilo & Scratch Soundtrack",
+      "medium": "film",
+      "game": "Lilo & Scratch",
+      "composers": [
+        "Haim Mazar",
+        "Grace Fisher"
+      ],
+      "date": "2026-11-25",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1720486",
+          "seenAt": "2026-11-28T17:55:47Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Lilo+%26+Scratch+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_kcX3QF3bqqL",
+      "art": "https://yt3.googleusercontent.com/ggG-JoEAZbBfMfAjxAhtVR-Szyfr_4aa6-NLFe62Kx5-Al6cKu_h8-xpatQMBxSUMQ7sz_SJAtLVF4Y=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Lilo & Scratch (Original Soundtrack)",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family"
+      ],
+      "composerAliases": [
+        "Chaim Mazar"
+      ],
+      "albumArtists": [
+        "Haim Mazar",
+        "Grace Fisher"
+      ],
+      "ytmPlaylistId": "OLAK5uy_naxcl7aJd_VjMEnqfGcmHB8HQTpLnaXKg",
+      "scoresN": 6,
+      "tracksN": 6,
+      "playsTotal": 50042,
+      "moods": [
+        "joyful",
+        "heroic",
+        "wonder"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-love-in-disguise",
+      "title": "Love in Disguise Soundtrack",
+      "medium": "tv",
+      "game": "Love in Disguise",
+      "composers": [],
+      "date": "2026-10-19",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/303745",
+          "seenAt": "2026-11-28T17:55:47Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Love+in+Disguise+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_ojjDg8Qe7QO",
+      "art": "https://yt3.googleusercontent.com/-Uen9Smvagano5H7XM8yEjz6rwZyQ9T1zkNAkbx0B6pRrcYXoBiIX-frsYO-Ekwrkst_-GR--d7AJ6r8iQ=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Love In Disguise (Original Soundtrack)",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Crime"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_k6rGuNCzo_bm6swoocco-Zxr_Cbr--c58",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 46,
+      "playsTotal": 3794190,
+      "moods": [
+        "tender",
+        "playful",
+        "suspenseful"
+      ],
+      "moodsN": [
+        11,
+        9,
+        9
       ],
       "moodsV": 2
     }

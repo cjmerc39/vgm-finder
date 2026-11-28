@@ -236,7 +236,9 @@
   },
   "1294189": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -551,6 +553,24 @@
     "vote_count": 8
    }
   },
+  "1430815": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Bertrand Blessing"
+   ],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1430815,
+    "original_title": "Un bon petit soldat",
+    "poster_path": "/8f44DSQtdo5VBZWLrAuJt4Sp5us.jpg",
+    "release_date": "2026-11-25",
+    "title": "A Good Little Soldier",
+    "vote_count": 5
+   }
+  },
   "1430841": {
    "aliases": [
     "Dan Levy (II)",
@@ -794,6 +814,26 @@
     "vote_count": 7
    }
   },
+  "1461490": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Rolfe Kent"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     36,
+     10749
+    ],
+    "id": 1461490,
+    "original_title": "Hershey",
+    "poster_path": "/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+    "release_date": "2026-11-25",
+    "title": "Hershey",
+    "vote_count": 5
+   }
+  },
   "1466670": {
    "aliases": [],
    "checked": [
@@ -835,6 +875,27 @@
     "release_date": "2026-10-28",
     "title": "Species",
     "vote_count": 5
+   }
+  },
+  "1480665": {
+   "aliases": [
+    "\u041c\u0430\u0440\u043a\u043e \u0411\u0435\u043b\u0442\u0440\u0430\u043c\u0438",
+    "Marco Edward Beltrami"
+   ],
+   "checked": [],
+   "composers": [
+    "Marco Beltrami"
+   ],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1480665,
+    "original_title": "Quasimodo, l'\u00e2me de Paris",
+    "poster_path": "/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+    "release_date": "2026-11-27",
+    "title": "The Hunchback, Soul of Paris",
+    "vote_count": 26
    }
   },
   "1480856": {
@@ -979,28 +1040,6 @@
     "vote_count": 6
    }
   },
-  "1509381": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18,
-     36,
-     10770,
-     10752
-    ],
-    "id": 1509381,
-    "original_title": "Oradour",
-    "poster_path": "/bSI2RoKBKistmF2Cjdyhj5K35ee.jpg",
-    "release_date": "2026-08-30",
-    "title": "Oradour",
-    "vote_count": 5
-   }
-  },
   "1511829": {
    "aliases": [
     "Tiromancino",
@@ -1063,23 +1102,6 @@
     "release_date": "2026-11-12",
     "title": "Allen",
     "vote_count": 9
-   }
-  },
-  "1519320": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [],
-    "id": 1519320,
-    "original_title": "AEW All In: London",
-    "poster_path": "/rYumu3P6c4zzl91Jk1cVI3pt55s.jpg",
-    "release_date": "2026-08-30",
-    "title": "AEW All In: London",
-    "vote_count": 8
    }
   },
   "1522071": {
@@ -1181,7 +1203,9 @@
    "aliases": [
     "Andrea Oliviero Laszlo De Simone Sacc\u00e0"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Andrea Laszlo De Simone"
    ],
@@ -1869,7 +1893,8 @@
   "1646945": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Chanell Crichlow",
@@ -1930,7 +1955,9 @@
   },
   "1657630": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Camilo Sanabria"
    ],
@@ -2010,7 +2037,9 @@
   },
   "1678120": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2065,7 +2094,9 @@
   },
   "1704895": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2581,7 +2612,8 @@
   "1767073": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3036,9 +3068,28 @@
     "vote_count": 5
    }
   },
-  "1810511": {
+  "1810498": {
    "aliases": [],
    "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749,
+     18
+    ],
+    "id": 1810498,
+    "original_title": "The Closure",
+    "poster_path": "/oCkT4SXnjI28hKmUowxrQkYqCQn.jpg",
+    "release_date": "2026-11-21",
+    "title": "The Closure",
+    "vote_count": 5
+   }
+  },
+  "1810511": {
+   "aliases": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3273,7 +3324,9 @@
   },
   "939541": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "\u00c9moi"
    ],
@@ -3313,16 +3366,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-10-29",
-   "deferred": 0,
-   "due": 4,
-   "found": 0,
-   "recorded": 3,
-   "searched": 4,
-   "searches": 4,
-   "tracked": 112
-  },
   {
    "date": "2026-10-30",
    "deferred": 0,
@@ -3612,6 +3655,16 @@
    "searched": 5,
    "searches": 8,
    "tracked": 165
+  },
+  {
+   "date": "2026-11-28",
+   "deferred": 0,
+   "due": 11,
+   "found": 0,
+   "recorded": 4,
+   "searched": 11,
+   "searches": 13,
+   "tracked": 167
   }
  ]
 }
