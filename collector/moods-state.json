@@ -5,17 +5,6 @@
  "cost": 32.973,
  "runs": [
   {
-   "at": "2026-09-30T16:22:22Z",
-   "kind": "daily",
-   "tagged": 5,
-   "skipped": 0,
-   "failed": 0,
-   "inputTokens": 5250,
-   "outputTokens": 1479,
-   "cost": 0.0126,
-   "remaining": 0
-  },
-  {
    "at": "2026-10-01T16:59:30Z",
    "kind": "daily",
    "tagged": 4,
@@ -662,6 +651,17 @@
    "inputTokens": 2087,
    "outputTokens": 796,
    "cost": 0.0061,
+   "remaining": 0
+  },
+  {
+   "at": "2026-11-29T18:37:43Z",
+   "kind": "daily",
+   "tagged": 0,
+   "skipped": 0,
+   "failed": 0,
+   "inputTokens": 0,
+   "outputTokens": 0,
+   "cost": 0.0,
    "remaining": 0
   }
  ]
