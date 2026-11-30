@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:28:39Z",
+  "updatedAt": "2026-11-30T23:13:48Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -382493,10 +382493,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Crossroads+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_BoVDu2x32kG",
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5102550/fb7021534c3d90123629988683ba7e80895cf8d7/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 10,
       "themes": [
         "Action"
       ],
@@ -382515,7 +382514,10 @@
         2,
         2
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "ytmPlaylistId": "OLAK5uy_mm6S4K5RlQRVfRHXTkJH71lBYfgGRw1f0",
+      "tracksN": 19,
+      "playsTotal": 180
     },
     {
       "id": "voidface",
@@ -390413,6 +390415,12 @@
           "type": "catalog",
           "url": "https://www.igdb.com/games/cop-bastard",
           "seenAt": "2026-10-29T16:34:13Z"
+        },
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5485350/COP_BASTARD_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Cop+Bastard+Soundtrack",
@@ -405542,7 +405550,8 @@
       "ytmSearchUrl": "https://music.youtube.com/search?q=Memory+Games+Cows+Soundtrack",
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647590/17c8ef639c7af62056efbbd689e38e6072c59b34/capsule_231x87.jpg",
-      "notable": true
+      "notable": true,
+      "tracksN": 0
     },
     {
       "id": "tv-batwheels-season-1",
@@ -405575,7 +405584,25 @@
       ],
       "composerAliases": [
         "Alexander Geringas"
-      ]
+      ],
+      "albumArtists": [
+        "Batwheels"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nD_QUC29-pqRkCP-lGBBOWQglv4cUUGFg",
+      "scoresN": 25,
+      "tracksN": 25,
+      "playsTotal": 6457000,
+      "moods": [
+        "playful",
+        "joyful",
+        "driving"
+      ],
+      "moodsN": [
+        10,
+        8,
+        6
+      ],
+      "moodsV": 2
     },
     {
       "id": "tv-martial-universe",
@@ -405604,7 +405631,26 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "composersFrom": "album"
+      "composersFrom": "album",
+      "albumArtists": [
+        "华语群星"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nJl5qKsk1Xzl4D7BLqjb4lnf2k6Oyt-KY",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 16,
+      "playsTotal": 1189642,
+      "moods": [
+        "tender",
+        "mysterious",
+        "intense"
+      ],
+      "moodsN": [
+        4,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "genshin-impact-2-7-original-soundtrack-piano-arrangement",
@@ -405626,7 +405672,21 @@
       "ytmSearchUrl": "https://music.youtube.com/search?q=Genshin+Impact+2.7+Original+Soundtrack+Piano+Arrangement",
       "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_A3LkdcoiJR1",
       "art": "https://yt3.googleusercontent.com/SLT-5J5dLA59SdFO2TfL547AHt3oAjaHUp4Nh6I4AAsqov38XAieft2jEwC5nXfeB-nm_uP0Y1O5OmHeUg=w544-h544-l90-rj",
-      "notable": true
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_nY7q4JhZcyEU7UjT8DGj7nJcl2voMhuHM",
+      "tracksN": 2,
+      "playsTotal": 40000,
+      "moods": [
+        "suspenseful",
+        "intense",
+        "tender"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "minecraft-2",
@@ -405648,7 +405708,237 @@
       "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft+2+%28Official+Soundtrack%29",
       "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_KV3ukWjxu2i",
       "art": "https://yt3.googleusercontent.com/ra1X-IMO23u0A54EWJVjLK9EVsRgG1a4ZaLKhihgHdlBa2-boAfwP0n6i7UYV5K7KllRVcj8M6c-s3EN8A=w544-h544-l90-rj",
-      "notable": true
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_k1pefmac1DARmSMHlFB-UQSa56xozEOog",
+      "tracksN": 6,
+      "playsTotal": 600,
+      "moods": [
+        "wonder",
+        "peaceful",
+        "hopeful"
+      ],
+      "moodsN": [
+        2,
+        2,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "larvis",
+      "title": "LARVIS Soundtrack",
+      "medium": "game",
+      "game": "LARVIS",
+      "composers": [
+        "Victor Filipini",
+        "Macchiato",
+        "Jordão Quirino",
+        "Guimocore"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5613640/LARVIS_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=LARVIS+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5613640/7a8231e53ac467c3d38e8bea5665ab11910d3fdb/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Strategy",
+        "Turn-based strategy (TBS)",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "light-up-the-town",
+      "title": "Light Up The Town Soundtrack",
+      "medium": "game",
+      "game": "Light Up The Town",
+      "composers": [
+        "Benjamin Squires"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4615110/Light_Up_The_Town_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Light+Up+The+Town+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4615110/90c051b62153d90170f74d2b355851c57a42d504/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 15,
+      "themes": [
+        "Kids"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "joyful",
+        "playful",
+        "hopeful"
+      ],
+      "moodsN": [
+        6,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "scopecreep",
+      "title": "ScopeCreep Soundtrack",
+      "medium": "game",
+      "game": "ScopeCreep",
+      "composers": [
+        "Trevron"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5589150/ScopeCreep_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=ScopeCreep+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589150/138a9fc7246804fe1d5338871b13d1900396380e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "please-confirm-the-deceased",
+      "title": "PLEASE CONFIRM THE DECEASED Soundtrack",
+      "medium": "game",
+      "game": "PLEASE CONFIRM THE DECEASED",
+      "composers": [
+        "Cafer Omurden Cengiz"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5679340/PLEASE_CONFIRM_THE_DECEASED_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=PLEASE+CONFIRM+THE+DECEASED+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5679340/5e8c3ee9746e8593a21d9e4b1acab67c7475a2b7/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 8,
+      "themes": [
+        "Horror"
+      ],
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "mysterious",
+        "eerie",
+        "suspenseful"
+      ],
+      "moodsN": [
+        5,
+        4,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "crymachina-complete",
+      "title": "CRYMACHINA COMPLETE SOUNDTRACK",
+      "medium": "game",
+      "game": "CRYMACHINA",
+      "composers": [
+        "Sakuzyo"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5665970/CRYMACHINA_COMPLETE_SOUNDTRACK/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=CRYMACHINA+COMPLETE+SOUNDTRACK",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5665970/d681f8a808f1f6d0fb124539ea9ddceb5d23c876/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "scholar-of-the-arcane-arts",
+      "title": "Scholar of the Arcane Arts - Original Soundtrack",
+      "medium": "game",
+      "game": "Scholar of the Arcane Arts",
+      "composers": [
+        "Courtesy of Endo"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5367930/Scholar_of_the_Arcane_Arts_Original_Soundtrack/",
+          "seenAt": "2026-11-30T23:05:25Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Scholar+of+the+Arcane+Arts+-+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5367930/ba14c6c9ee62862d459c2894dc5e298c73232897/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 17,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "eerie",
+        "ominous"
+      ],
+      "moodsN": [
+        5,
+        4,
+        3
+      ],
+      "moodsV": 2
     }
   ]
 }
