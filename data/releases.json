@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:13:48Z",
+  "updatedAt": "2026-12-02T07:41:19Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -383653,10 +383653,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Moonfrost+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_zpwvdhefkYO",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4791030/df8a0de633d1281376bbc78e830507dda1b882de/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 29,
       "themes": [
         "Fantasy",
         "Mystery",
@@ -383678,7 +383677,10 @@
         5,
         4
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "ytmPlaylistId": "OLAK5uy_kMcGoTqxKJsN9blALDGpitpyjqetubX2o",
+      "tracksN": 29,
+      "playsTotal": 5692
     },
     {
       "id": "nature-hike",
@@ -383698,10 +383700,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Nature+Hike+%28Original+Soundtrack%29",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_1uAqhCwLzH5",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5356370/c1ef1f0c666ca92cb1fb69c74b0bb6b70b2abb60/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 12,
       "themes": [
         "Comedy",
         "Romance"
@@ -383722,7 +383723,10 @@
         2,
         2
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "ytmPlaylistId": "OLAK5uy_nc0x_uXC4rNd136j_WgGGe_Uz_t6MMqG0",
+      "tracksN": 12,
+      "playsTotal": 233
     },
     {
       "id": "time-to-wake-up",
@@ -383742,10 +383746,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Time+To+Wake+Up+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_rGDOz17F6EX",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5087730/37df805c07ce8887d91bfc6aa4cd78c0248e0cff/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 1,
       "themes": [
         "Horror",
         "Thriller",
@@ -383764,7 +383767,11 @@
         1,
         1
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "albumTitle": "Wake up (Original Soundtrack)",
+      "ytmPlaylistId": "OLAK5uy_mSofZ4BYP4JT-Nv4BxJhVr0VZB15wnbJg",
+      "tracksN": 33,
+      "playsTotal": 1123
     },
     {
       "id": "burn-with-me",
@@ -383890,10 +383897,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=My+Beautiful+Faraway%2C+Please+Don%27t+Be+Cruel+To+Me+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_s9JU3dZqOWT",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4964230/024e508da3d589fa7e25236832f751ef08855549/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 15,
       "themes": [],
       "genres": [
         "Puzzle",
@@ -383911,7 +383917,10 @@
         4,
         3
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "ytmPlaylistId": "OLAK5uy_mmaEd7dYqCE1FYogx7yQLKwlEkNrNYs-g",
+      "tracksN": 15,
+      "playsTotal": 3303
     },
     {
       "id": "lunars",
@@ -404341,7 +404350,13 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4727970/25f0cfa0a616c1e0d56dbe6254c664a17f9964ed/capsule_231x87.jpg",
       "notable": true,
       "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "themes": [],
+      "genres": [
+        "Point-and-click",
+        "Adventure",
+        "Visual Novel"
+      ]
     },
     {
       "id": "goobies-2",
@@ -405935,6 +405950,615 @@
       ],
       "moodsN": [
         5,
+        4,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "guixu-cultivation-mortal-realm",
+      "title": "Guixu Cultivation: Mortal Realm - Original Soundtrack",
+      "medium": "game",
+      "game": "Guixu Cultivation: Mortal Realm",
+      "composers": [
+        "Guixu Studio"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5646420/Guixu_Cultivation_Mortal_Realm_Original_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Guixu+Cultivation%3A+Mortal+Realm+-+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5646420/b536fbf2099a701746b9a740668041f850e5baab/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "ミステリ-アドベンチャー-犯人はメイド",
+      "title": "ミステリ―アドベンチャー 犯人はメイド Soundtrack",
+      "medium": "game",
+      "game": "ミステリ―アドベンチャー 犯人はメイド",
+      "composers": [
+        "YUKI MARUTANI"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5387900/ミステリアドベンチャー_犯人はメイド_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E2%80%95%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC+%E7%8A%AF%E4%BA%BA%E3%81%AF%E3%83%A1%E3%82%A4%E3%83%89+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5387900/a7c9c0fbc8bc361ba0f865eb6a50b8dd3f74c976/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Mystery"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "asterika-phantom-rose-refrain",
+      "title": "Asterika: Phantom Rose Refrain - Soundtrack",
+      "medium": "game",
+      "game": "Asterika: Phantom Rose Refrain",
+      "composers": [
+        "makaroll"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5626370/Asterika_Phantom_Rose_Refrain_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Asterika%3A+Phantom+Rose+Refrain+-+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5626370/79059ade023de6385f685e27db0bb2098df1e043/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Music",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "ski-lines-trail-map",
+      "title": "Ski Lines: Trail Map Soundtrack",
+      "medium": "game",
+      "game": "Ski Lines: Trail Map",
+      "composers": [
+        "Ghislain Loaec"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5544880/Ski_Lines_Trail_Map_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ski+Lines%3A+Trail+Map+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5544880/9118f7b2632ecae1ef1e210d20ce640575d72728/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Sandbox"
+      ],
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Sport"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "the-scarlet-thread",
+      "title": "The Scarlet Thread Soundtrack",
+      "medium": "game",
+      "game": "The Scarlet Thread",
+      "composers": [],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5268690/The_Scarlet_Thread_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=The+Scarlet+Thread+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5268690/e5049829b03c905e75f8b563bb8a88175f614a0b/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Historical",
+        "Mystery"
+      ],
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "quarter-note-cafe",
+      "title": "Quarter Note Cafe Soundtrack",
+      "medium": "game",
+      "game": "Quarter Note Cafe",
+      "composers": [
+        "End Daniek"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5268420/Quarter_Note_Cafe_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Quarter+Note+Cafe+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5268420/94c2bfc07693a9499c04360f1368e0d373e95424/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "when-life-gives-you-lemons",
+      "title": "When Life Gives You Lemons Soundtrack",
+      "medium": "game",
+      "game": "When Life Gives You Lemons",
+      "composers": [
+        "Kevin MacLeod"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5601160/When_Life_Gives_You_Lemons_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=When+Life+Gives+You+Lemons+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5601160/a7cc2f851344975aa2bde14edd4504754e450d0f/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "own-the-map",
+      "title": "Own The Map Soundtrack",
+      "medium": "game",
+      "game": "Own The Map",
+      "composers": [],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5635810/Own_The_Map_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Own+The+Map+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5635810/ba35dfca75f93acd42c1cf8090cb06816f4e377b/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "crymelight-complete-soundtrack-53-tracks",
+      "title": "CRYMELIGHT - Complete Soundtrack (53 tracks)",
+      "medium": "game",
+      "game": null,
+      "composers": [
+        "Sakuzyo"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5396830/CRYMELIGHT_Complete_Soundtrack_53_tracks/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=CRYMELIGHT+-+Complete+Soundtrack+%2853+tracks%29",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5396830/6f0d4a6a89626aa665d37844996625a135a4703c/capsule_231x87.jpg",
+      "notable": true,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "crymelight-special-voice-drama-3-tracks",
+      "title": "CRYMELIGHT - Special Voice Drama (3 tracks)",
+      "medium": "game",
+      "game": null,
+      "composers": [],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5396870/CRYMELIGHT_Special_Voice_Drama_3_tracks/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=CRYMELIGHT+-+Special+Voice+Drama+%283+tracks%29+soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5396870/49847f53347bbe8b108a607512c3e91a44d60fc9/capsule_231x87.jpg",
+      "notable": true,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ]
+    },
+    {
+      "id": "sparrow-warfare",
+      "title": "Sparrow Warfare Soundtrack",
+      "medium": "game",
+      "game": "Sparrow Warfare",
+      "composers": [
+        "Emil Smith"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5294540/Sparrow_Warfare_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Sparrow+Warfare+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5294540/596ec31da13ab30813a5801e6b2b7d7e46fb2afa/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Strategy",
+        "Indie",
+        "Card & Board Game"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "muritura",
+      "title": "Muritura Soundtrack",
+      "medium": "game",
+      "game": "Muritura",
+      "composers": [
+        "Hayden Curtis"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5474250/Muritura_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Muritura+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5474250/f0bea132c3d1ccb712ea86c2cafab5071affaee8/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "im-bann-der-dunklen-jagd",
+      "title": "Im Bann Der Dunklen Jagd - Official Soundtrack",
+      "medium": "game",
+      "game": "Im Bann Der Dunklen Jagd",
+      "composers": [
+        "FabianSmi"
+      ],
+      "date": "2026-11-30",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5509490/Im_Bann_Der_Dunklen_Jagd_Official_Soundtrack/",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Im+Bann+Der+Dunklen+Jagd+-+Official+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5509490/e69dbdfbbef8ae975c1d4e0247525b3192aff19c/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Horror"
+      ],
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "hela-of-mice-magic",
+      "title": "Hela: Of Mice & Magic Soundtrack",
+      "medium": "game",
+      "game": "Hela: Of Mice & Magic",
+      "composers": [
+        "Henrik Oja",
+        "Frida Johansson"
+      ],
+      "date": "2026-12-01",
+      "sources": [
+        {
+          "name": "igdb",
+          "type": "catalog",
+          "url": "https://www.igdb.com/games/hela-of-mice-and-magic",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Hela%3A+Of+Mice+%26+Magic+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_3zvpMeZSgAV",
+      "art": "https://yt3.googleusercontent.com/3mhjxAuBC9Hofc87LQG9LHTx3rnnbFsO0Is7WI_UOvzo6y_pjK2LgaqAK8PoFPkizv0FKIqQBZr088oY=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Hela: of Mice & Magic (Original Game Soundtrack)",
+      "company": "Windup Games",
+      "console": true,
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "themes": [
+        "Action",
+        "Fantasy",
+        "Open world"
+      ],
+      "ytmPlaylistId": "OLAK5uy_mndm51WoByU6i9DfcSYDRaPUFD9ekc2mw",
+      "tracksN": 24,
+      "playsTotal": 364,
+      "moods": [
+        "mysterious",
+        "wonder",
+        "tender"
+      ],
+      "moodsN": [
+        6,
+        5,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-la-notte-delle-fragole",
+      "title": "La notte delle fragole Soundtrack",
+      "medium": "film",
+      "game": "La notte delle fragole",
+      "composers": [
+        "Andrea Farri"
+      ],
+      "date": "2026-11-26",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1708090",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=La+notte+delle+fragole+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_igWuSRQXesQ",
+      "art": "https://yt3.googleusercontent.com/b8vUeswNr5uTIai24gOHaSM0hhMJKLyWO8ZXUADMzfYoPV8hiwOT5Uix53MSjFLI947r6NaT5ttP5zPL=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "La notte delle fragole (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Comedy"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "Andrea Farri"
+      ],
+      "ytmPlaylistId": "OLAK5uy_laGin4c73MzMblKrXCNmUvzoP_f53rnJ4",
+      "scoresN": 10,
+      "tracksN": 10,
+      "playsTotal": 1119,
+      "moods": [
+        "playful",
+        "tender",
+        "laid-back"
+      ],
+      "moodsN": [
+        4,
+        3,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-agnes-amir",
+      "title": "Agnes & Amir Soundtrack",
+      "medium": "film",
+      "game": "Agnes & Amir",
+      "composers": [
+        "Martin Kohlstedt",
+        "Kristofer Harris"
+      ],
+      "date": "2026-11-19",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1185542",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Agnes+%26+Amir+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_tXv28PioxsX",
+      "art": "https://yt3.googleusercontent.com/5jLuktP_0-1x9HHVOk5wWjtMot7hh06BCiUCBNM_CDctgU6DwOD9GNeJhqo0uMaK8O5G9OqGbdjJfYYa=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Agnes & Amir (Original Score)",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "albumArtists": [
+        "Martin Kohlstedt"
+      ],
+      "ytmPlaylistId": "OLAK5uy_klxTngUYedaxro5GuCo7e-yWy0jSvJeNE",
+      "scoresN": 13,
+      "tracksN": 13,
+      "playsTotal": 3283,
+      "moods": [
+        "tender",
+        "mysterious",
+        "nostalgic"
+      ],
+      "moodsN": [
+        5,
+        3,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-sidelined-3-end-game",
+      "title": "Sidelined 3: End Game Soundtrack",
+      "medium": "film",
+      "game": "Sidelined 3: End Game",
+      "composers": [
+        "Brian H. Kim"
+      ],
+      "date": "2026-11-26",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1690098",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Sidelined+3%3A+End+Game+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_US4SL1UxyYk",
+      "art": "https://yt3.googleusercontent.com/9B5UxJPRsvu11hsLkhL-fg3xcge87GGySED6k1EI2IzuMcGbPp7bymhzqTlpSSVUheEhEcLpUzS6GzRA=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Sidelined 3: End Game (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "composerAliases": [
+        "Brian Kim"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lIVWfS6OiejGk9QJLbTtIgkVK0S7WnxHQ",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 24,
+      "playsTotal": 10642,
+      "moods": [
+        "tender",
+        "romantic",
+        "playful"
+      ],
+      "moodsN": [
+        7,
+        7,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-bad-monkey",
+      "title": "Bad Monkey Soundtrack",
+      "medium": "tv",
+      "game": "Bad Monkey",
+      "composers": [
+        "WAZ",
+        "Jamie Jackson"
+      ],
+      "date": "2024-08-13",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/130853",
+          "seenAt": "2026-12-02T07:31:35Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Bad+Monkey+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_jx2rULHAR5u",
+      "art": "https://yt3.googleusercontent.com/l8AfyFZDBtx1Lpk5r_0ttgjhpN8qkVITdjNmWzwj4-rOCHZJxrYAiaJbTYz2fwsaEyG2GEgfnJ5QG3X4=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Bad Monkey (Apple TV+ Original Series Soundtrack)",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "composerAliases": [
+        "Waz-Jackson",
+        "Waz-Jackson"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nh3QN92Vi2XT3wFGFYch3L5ms5ZshcIxc",
+      "scoresN": 10,
+      "songsAlbum": true,
+      "tracksN": 28,
+      "playsTotal": 1050700,
+      "moods": [
+        "playful",
+        "mysterious",
+        "romantic"
+      ],
+      "moodsN": [
+        6,
         4,
         3
       ],
