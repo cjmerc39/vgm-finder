@@ -1035,29 +1035,6 @@
     "vote_count": 5
    }
   },
-  "1530121": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Max Aruj",
-    "W. F. Smith Leithart"
-   ],
-   "entry": {
-    "genre_ids": [
-     80,
-     53
-    ],
-    "id": 1530121,
-    "original_title": "The Girl in the River",
-    "poster_path": "/zk2saSFclmoJDxBovrOTp8W6NSz.jpg",
-    "release_date": "2026-09-04",
-    "title": "The Girl in the River",
-    "vote_count": 9
-   }
-  },
   "1532997": {
    "aliases": [],
    "checked": [
@@ -1361,6 +1338,24 @@
     "release_date": "2026-11-04",
     "title": "Club Kid",
     "vote_count": 6
+   }
+  },
+  "1588626": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749,
+     35,
+     14
+    ],
+    "id": 1588626,
+    "original_title": "In a Holidaze",
+    "poster_path": "/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+    "release_date": "2026-12-02",
+    "title": "In a Holidaze",
+    "vote_count": 15
    }
   },
   "1591675": {
@@ -1929,6 +1924,26 @@
     "vote_count": 7
    }
   },
+  "1666683": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Rafiki Fariala",
+    "Lillo Morreale"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     10402
+    ],
+    "id": 1666683,
+    "original_title": "Congo Boy",
+    "poster_path": "/s4Sek2gAudKh9AO9f8q1zQDX2uj.jpg",
+    "release_date": "2026-11-25",
+    "title": "Congo Boy",
+    "vote_count": 7
+   }
+  },
   "1666787": {
    "aliases": [
     "Dave Fleming"
@@ -2138,6 +2153,22 @@
     "release_date": "2026-09-26",
     "title": "AEW All Out 2026",
     "vote_count": 6
+   }
+  },
+  "1729904": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99
+    ],
+    "id": 1729904,
+    "original_title": "Mustang",
+    "poster_path": "/td0dZlkmJlXWIp8UkJPTJC39xFt.jpg",
+    "release_date": "2026-11-23",
+    "title": "Mustang",
+    "vote_count": 5
    }
   },
   "1736490": {
@@ -2382,25 +2413,6 @@
     "poster_path": "/abTKQ1z8637jfRKox8qrFOigK0g.jpg",
     "release_date": "2026-09-24",
     "title": "Lovebox",
-    "vote_count": 5
-   }
-  },
-  "1760262": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1760262,
-    "original_title": "Instadocs: The Decoy Plane",
-    "poster_path": "/uItPhP1Joq94T8BYCqQbIyZ73kE.jpg",
-    "release_date": "2026-09-04",
-    "title": "Instadocs: The Decoy Plane",
     "vote_count": 5
    }
   },
@@ -2764,7 +2776,9 @@
   },
   "1792170": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Aldo Shllaku"
    ],
@@ -3057,6 +3071,28 @@
     "vote_count": 5
    }
   },
+  "1817736": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Darren Hendley"
+   ],
+   "entry": {
+    "genre_ids": [
+     16,
+     12,
+     35,
+     10751,
+     14
+    ],
+    "id": 1817736,
+    "original_title": "Dasher",
+    "poster_path": "/c2Pr9BIfRkzAbjeTJlkCMJvqhfK.jpg",
+    "release_date": "2026-11-27",
+    "title": "Dasher",
+    "vote_count": 5
+   }
+  },
   "1820101": {
    "aliases": [],
    "checked": [],
@@ -3282,16 +3318,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-02",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 1,
-   "searched": 3,
-   "searches": 5,
-   "tracked": 120
-  },
   {
    "date": "2026-11-03",
    "deferred": 0,
@@ -3581,6 +3607,16 @@
    "searched": 13,
    "searches": 19,
    "tracked": 163
+  },
+  {
+   "date": "2026-12-03",
+   "deferred": 0,
+   "due": 3,
+   "found": 0,
+   "recorded": 4,
+   "searched": 3,
+   "searches": 3,
+   "tracked": 165
   }
  ]
 }
