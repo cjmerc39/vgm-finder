@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:25:11Z",
+  "updatedAt": "2026-12-04T18:50:17Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -396490,13 +396490,31 @@
       "composers": [
         "AT Musica"
       ],
-      "date": "2026-01-01",
+      "date": "2023-01-01",
       "sources": [
         {
           "name": "ytm",
           "type": "catalog",
           "url": "https://music.youtube.com/browse/MPREb_CXywfjBHY8A",
           "seenAt": "2026-11-10T17:27:26Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_NfuGBdS1KYi",
+          "seenAt": "2026-12-04T18:40:06Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_RrgcJzUtVm4",
+          "seenAt": "2026-12-04T18:40:06Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_xUhEriEANd7",
+          "seenAt": "2026-12-04T18:40:06Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft+music+soundtrack",
@@ -407395,6 +407413,959 @@
         29,
         15,
         10
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "femme-fatality",
+      "title": "Femme Fatality Soundtrack",
+      "medium": "game",
+      "game": "Femme Fatality",
+      "composers": [
+        "jeistar"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5502200/Femme_Fatality_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Femme+Fatality+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5502200/ba09e3851c562511de42fec2b0179682232e3523/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 14,
+      "themes": [
+        "Horror",
+        "Romance"
+      ],
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Visual Novel"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        4,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "femboys-in-parkour",
+      "title": "Femboys in Parkour Soundtrack",
+      "medium": "game",
+      "game": "Femboys in Parkour",
+      "composers": [
+        "Hellim Studios"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4486600/Femboys_in_Parkour_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Femboys+in+Parkour+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4486600/0d67f1cff903f9dd8d68895c1579bf0ca77f196e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "江湖一牌-无情武林-ace-of-jianghu",
+      "title": "江湖一牌：无情武林 / Ace of Jianghu Soundtrack",
+      "medium": "game",
+      "game": "江湖一牌：无情武林 / Ace of Jianghu",
+      "composers": [],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5654910/江湖一牌无情武林_Ace_of_Jianghu_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=%E6%B1%9F%E6%B9%96%E4%B8%80%E7%89%8C%EF%BC%9A%E6%97%A0%E6%83%85%E6%AD%A6%E6%9E%97+%2F+Ace+of+Jianghu+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5654910/263f9fc77a9274a73a82b0c87b775bba0287b32c/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "100-oktoberfest-cats",
+      "title": "100 Oktoberfest Cats Soundtrack",
+      "medium": "game",
+      "game": "100 Oktoberfest Cats",
+      "composers": [
+        "100 Cozy Games"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4949670/100_Oktoberfest_Cats_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=100+Oktoberfest+Cats+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4949670/cf871614e357bcf94c124b21149a58da4f5cbe27/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "rekindled",
+      "title": "Rekindled Soundtrack",
+      "medium": "game",
+      "game": "Rekindled",
+      "composers": [
+        "Ryan Dunsmuir"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5685480/Rekindled_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Rekindled+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5685480/bb1085947f634b6497e71aca2010c8867c3900d9/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Business"
+      ],
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "sushi-bar-moebius",
+      "title": "Sushi Bar \"Moebius\" Original Soundtrack",
+      "medium": "game",
+      "game": "Sushi Bar \"Moebius\"",
+      "composers": [
+        "Kahan"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5330560/Sushi_Bar_Moebius_Original_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Sushi+Bar+%22Moebius%22+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5330560/5993bf6dc48d78b0a6934b740b98feae00bf93e9/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Puzzle"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "overdrive-pinball",
+      "title": "OVERDRIVE PINBALL Soundtrack",
+      "medium": "game",
+      "game": "OVERDRIVE PINBALL",
+      "composers": [
+        "Toxic Sugar"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5685740/OVERDRIVE_PINBALL_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=OVERDRIVE+PINBALL+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5685740/b4aee45793203fefae66293b0db463ec451d3513/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "citadrill",
+      "title": "CitaDrill Soundtrack",
+      "medium": "game",
+      "game": "CitaDrill",
+      "composers": [
+        "Alma",
+        "Jonas"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5557160/CitaDrill_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=CitaDrill+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557160/f9b35b1eb41ca89162bad82e4765fe56572d836f/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Science fiction"
+      ],
+      "genres": [
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "グリムギルド-冒険者ギルド経営",
+      "title": "グリムギルド～冒険者ギルド経営～ Soundtrack",
+      "medium": "game",
+      "game": "グリムギルド～冒険者ギルド経営～",
+      "composers": [
+        "PocketStudio"
+      ],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5686410/グリムギルド冒険者ギルド経営_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=%E3%82%B0%E3%83%AA%E3%83%A0%E3%82%AE%E3%83%AB%E3%83%89%EF%BD%9E%E5%86%92%E9%99%BA%E8%80%85%E3%82%AE%E3%83%AB%E3%83%89%E7%B5%8C%E5%96%B6%EF%BD%9E+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5686410/69f4e46eb8864155c78a943766005db9e169d9b2/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Business",
+        "Drama"
+      ],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "thief-the-tarnished-mirror",
+      "title": "Thief: The Tarnished Mirror Soundtrack",
+      "medium": "game",
+      "game": "Thief: The Tarnished Mirror",
+      "composers": [
+        "Python Blue"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5407730/Thief_The_Tarnished_Mirror_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Thief%3A+The+Tarnished+Mirror+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5407730/06184672c3f745bf4652d896e489a63114951216/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy",
+        "Stealth"
+      ],
+      "genres": [
+        "Simulator",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "clear-the-snow",
+      "title": "Clear the Snow Soundtrack",
+      "medium": "game",
+      "game": "Clear the Snow",
+      "composers": [
+        "Andriig",
+        "Atlasaudio",
+        "Kevin MacLeod",
+        "Iamoneabe",
+        "Ondrosik",
+        "DYLANN TAYLOR",
+        "Soundore",
+        "ColossalWreck",
+        "Waveloom"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5656870/Clear_the_Snow_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Clear+the+Snow+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5656870/22a81711189a2f54cf131ce78316c82725bc460c/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "stream-train",
+      "title": "Stream Train Soundtrack",
+      "medium": "game",
+      "game": "Stream Train",
+      "composers": [
+        "Nino Vaskov"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5548120/Stream_Train_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Stream+Train+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5548120/ef8f58d302285ed22d458c7756818b3227d589e5/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Horror"
+      ],
+      "genres": [
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "altermage",
+      "title": "AlterMage Soundtrack",
+      "medium": "game",
+      "game": "AlterMage",
+      "composers": [
+        "Justin Howard"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5556950/AlterMage_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=AlterMage+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5556950/b030786f7ccac006f333783788e435458939cbcc/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "penguin-colony-lovecraft-audiobooks-read-by-lenval-brown",
+      "title": "Penguin Colony Lovecraft Audiobooks (read by Lenval Brown)",
+      "medium": "game",
+      "game": null,
+      "composers": [
+        "H.P. Lovecraft",
+        "Lenval Brown"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5252670/Penguin_Colony_Lovecraft_Audiobooks_read_by_Lenval_Brown/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Penguin+Colony+Lovecraft+Audiobooks+%28read+by+Lenval+Brown%29+soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5252670/eb7872487d54bb0ed8a0e5e776379ce9a474f3de/capsule_231x87.jpg",
+      "notable": true,
+      "themes": [
+        "Action",
+        "Fantasy",
+        "Science fiction",
+        "Horror",
+        "Sandbox"
+      ],
+      "genres": [
+        "Platform",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "micron-survivor",
+      "title": "Micron Survivor Soundtrack",
+      "medium": "game",
+      "game": "Micron Survivor",
+      "composers": [
+        "_Typer"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5249220/Micron_Survivor_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Micron+Survivor+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5249220/b91554e6f96bda41e638163b2f565f78d3b77bc4/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Science fiction",
+        "Survival"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Arcade"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "warhammer-40-000-dawn-of-war-iv",
+      "title": "Warhammer 40,000: Dawn of War IV Soundtrack",
+      "medium": "game",
+      "game": "Warhammer 40,000: Dawn of War IV",
+      "composers": [],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4715680/Warhammer_40000_Dawn_of_War_IV_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Warhammer+40%2C000%3A+Dawn+of+War+IV+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4715680/65eaeda7cabbfdbeba06ee3bb3adc491be0cf688/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Science fiction"
+      ],
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Simulator"
+      ]
+    },
+    {
+      "id": "god-save-the-queens",
+      "title": "God, Save the Queens! Official Soundtrack",
+      "medium": "game",
+      "game": "God, Save the Queens!",
+      "composers": [
+        "JCSoundtracks",
+        "Miguel Angel"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/3162180/God_Save_the_Queens_Official_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=God%2C+Save+the+Queens%21+Official+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3162180/eee723d35cb5a96117689b2aa3d77793f703b2f2/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 1,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "epic",
+        "heroic",
+        "joyful"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "hammer-harvest",
+      "title": "Hammer & Harvest Soundtrack",
+      "medium": "game",
+      "game": "Hammer & Harvest",
+      "composers": [
+        "Tormod Garvin"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5593740/Hammer_Harvest_Soundtrack/",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Hammer+%26+Harvest+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5593740/0d7fd568c8139faceee12a2cf94bdd2b295dba34/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "film-violent-night-2",
+      "title": "Violent Night 2 Soundtrack",
+      "medium": "film",
+      "game": "Violent Night 2",
+      "composers": [
+        "Dominic Lewis"
+      ],
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1078446",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Violent+Night+2+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_7bm90b3tmUT",
+      "art": "https://yt3.googleusercontent.com/ZESmZWUf8L_qmkPNtGFhZfVadlHmA9NrdVxiEMO67tuu7yoejutRsc35WzKARHEYnprYOSXtW4mbrrPj=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Violent Night 2 (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "albumArtists": [
+        "Dominic Lewis"
+      ],
+      "ytmPlaylistId": "OLAK5uy_k-x0Iob_36AiBixKThtOZ1BSAMwdKBub4",
+      "scoresN": 22,
+      "tracksN": 22,
+      "playsTotal": 419,
+      "moods": [
+        "playful",
+        "joyful",
+        "tender"
+      ],
+      "moodsN": [
+        6,
+        5,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-behemoth",
+      "title": "Behemoth! Soundtrack",
+      "medium": "film",
+      "game": "Behemoth!",
+      "composers": [
+        "James Newton Howard",
+        "Alan Silvestri",
+        "Brandon Roberts",
+        "Michael Abels",
+        "Emily Bear",
+        "Lukas Frank",
+        "Michael Giacchino",
+        "Henry Jackman",
+        "Nami Melumad"
+      ],
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1452168",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Behemoth%21+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_5osifKhjCji",
+      "art": "https://yt3.googleusercontent.com/MU3WPsz6glqnZgndHJykFiqAG40IpalI2SgsOWWUvkrZzII3LQDZXNJwUIu7iezox3lk1hSB2nPENgWO=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Behemoth! (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "composerAliases": [
+        "James Howard Newton",
+        "James Newton-Howard",
+        "The Behemoth! Collective",
+        "Alan Anthony Silvestri",
+        "The Behemoth! Collective",
+        "The Behemoth! Collective",
+        "The Behemoth! Collective",
+        "The Behemoth! Collective",
+        "Barlow & Bear",
+        "Emily Jordan Bear",
+        "The Behemoth! Collective",
+        "マイケル・ジアッキーノ",
+        "The Behemoth! Collective",
+        "Henry Pryce Jackman",
+        "The Behemoth! Collective",
+        "The Behemoth! Collective"
+      ],
+      "albumArtists": [
+        "The Behemoth! Collective"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lRemAE1FSwZ6Yp8v7-2CR9WPAUNpGz_aA",
+      "scoresN": 19,
+      "tracksN": 19,
+      "playsTotal": 355500,
+      "moods": [
+        "playful",
+        "tender",
+        "eerie"
+      ],
+      "moodsN": [
+        4,
+        4,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-hershey",
+      "title": "Hershey Soundtrack",
+      "medium": "film",
+      "game": "Hershey",
+      "composers": [
+        "Rolfe Kent"
+      ],
+      "date": "2026-11-25",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1461490",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Hershey+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_mHDabZOmwcf",
+      "art": "https://yt3.googleusercontent.com/uWviBXFGElK1B9M7073RhO9wU3fX-wgSIxQX2vGmFkxaFW2hkyBlexJUO-K68NbNJCltQ-iQDUCn3xBFSg=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Hershey (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Drama",
+        "History",
+        "Romance"
+      ],
+      "albumArtists": [
+        "Rolfe Kent",
+        "Angel"
+      ],
+      "ytmPlaylistId": "OLAK5uy_kKDQy8XdRS8Bsp2-Xdiic6T1rEJdZNINw",
+      "scoresN": 22,
+      "tracksN": 22,
+      "playsTotal": 111,
+      "moods": [
+        "sad",
+        "tender",
+        "romantic"
+      ],
+      "moodsN": [
+        4,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-elsinore",
+      "title": "Elsinore Soundtrack",
+      "medium": "film",
+      "game": "Elsinore",
+      "composers": [
+        "Stefan Gregory"
+      ],
+      "date": "2026-11-20",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1599230",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Elsinore+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_abPCDni0gBC",
+      "art": "https://yt3.googleusercontent.com/Ltzn6vBwNq3wYVNky--VEoLMvmtvjUcIRQpd19p4uVPlJhEf9_wB3bTZS6Yo_w2vqzQuw7YlnNBLZH5EPQ=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Elsinore (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Drama"
+      ],
+      "albumArtists": [
+        "Stefan Gregory"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lRyLEVzYofb3UGHegEz89oRSVfHClYmxM",
+      "scoresN": 12,
+      "tracksN": 12,
+      "playsTotal": 1258,
+      "moods": [
+        "intense",
+        "tender",
+        "sad"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-ray-gunn",
+      "title": "Ray Gunn Soundtrack",
+      "medium": "film",
+      "game": "Ray Gunn",
+      "composers": [
+        "Michael Giacchino"
+      ],
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/940009",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ray+Gunn+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_EeZ33ir5eb8",
+      "art": "https://yt3.googleusercontent.com/ni-EbpXahIiWWxceCL4XcjNV0KAG-ZT0A9r0kUnztQy5_mj8PFOWug9YzZUVFFKflajzgWFALCJMyUgm=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Ray Gunn (Soundtrack from the Netflix Film by Skydance Animation)",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime"
+      ],
+      "composerAliases": [
+        "マイケル・ジアッキーノ",
+        "The Behemoth! Collective"
+      ],
+      "albumArtists": [
+        "Michael Giacchino"
+      ],
+      "ytmPlaylistId": "OLAK5uy_m__nMLlhVNCA_CdWsiUcVjt2_UFENkmwg",
+      "scoresN": 30,
+      "tracksN": 33,
+      "playsTotal": 3898,
+      "moods": [
+        "playful",
+        "tender",
+        "mysterious"
+      ],
+      "moodsN": [
+        8,
+        7,
+        7
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-p-valley-season-1",
+      "title": "P-Valley Season 1 Soundtrack",
+      "medium": "tv",
+      "game": "P-Valley",
+      "composers": [],
+      "date": "2020-07-12",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/87017",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=P-Valley+Season+1+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_5o4zTF2MS5N",
+      "art": "https://yt3.googleusercontent.com/esVVp3HhTHuoTZ50mnwh-bhWjbZUN83JDbPSdDKxvB5LYMCxBYJKn-fjFjjUPLjB63it1sV3vJRG2BjA=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "P-Valley: Season 1 (Music From the Original TV Series)",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nLN0s_CCHZBXyuzaRekc2r0V1F8XAR2s4",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 12,
+      "playsTotal": 31156000,
+      "moods": [
+        "driving",
+        "laid-back",
+        "playful"
+      ],
+      "moodsN": [
+        4,
+        3,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-p-valley-season-2",
+      "title": "P-Valley Season 2 Soundtrack",
+      "medium": "tv",
+      "game": "P-Valley",
+      "composers": [],
+      "date": "2022-06-03",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/87017",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=P-Valley+Season+2+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_IpxjfppVDdz",
+      "art": "https://yt3.googleusercontent.com/xO1EDBqWOdyos7AJ5GSM6FRh2rAsEBrpSJ3Nqn04pKAZksPLnlMetXBtZr3-Xa-pSDArkuQ1UfjBQSI=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "P-Valley: Season 2 (Music From the Original TV Series)",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_k79oa9_0SX377O1tqHq-ATAV4HfPECBWk",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 15,
+      "playsTotal": 10140000,
+      "moods": [
+        "driving",
+        "playful",
+        "intense"
+      ],
+      "moodsN": [
+        6,
+        5,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "music-from-minecraft",
+      "title": "Music from \"Minecraft\"",
+      "medium": "game",
+      "game": "Minecraft",
+      "composers": [
+        "CallumMcGaw"
+      ],
+      "date": "2021-01-01",
+      "sources": [
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_2a24n16FfqZ",
+          "seenAt": "2026-12-04T18:40:06Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Music+from+%22Minecraft%22",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_2a24n16FfqZ",
+      "art": "https://yt3.googleusercontent.com/5y0t4JeHJKQQbkbIjV673f6H-e8VbkgippPOeZdtJaiEzStJoVeNi5CLGNvhMCFqVfXosqIuFRISKFM=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_lh4Dd1wIA46gEsbzXby6VcJTzXHn9bPmU",
+      "tracksN": 2,
+      "playsTotal": 11000,
+      "moods": [
+        "dreamy",
+        "peaceful",
+        "tender"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
       ],
       "moodsV": 2
     }
