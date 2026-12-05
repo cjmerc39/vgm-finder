@@ -39,6 +39,28 @@
     "vote_count": 8
    }
   },
+  "1084728": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Romain Trouillet"
+   ],
+   "entry": {
+    "genre_ids": [
+     16,
+     12,
+     35,
+     10751,
+     14
+    ],
+    "id": 1084728,
+    "original_title": "Ast\u00e9rix - Le Royaume de Nubie",
+    "poster_path": "/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg",
+    "release_date": "2026-11-22",
+    "title": "Asterix: The Kingdom of Nubia",
+    "vote_count": 6
+   }
+  },
   "1131943": {
    "aliases": [
     "Marcelo Uchoa Zarvos",
@@ -934,7 +956,9 @@
     "Tiromancino",
     "Tiromancyno\t"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Federico Zampaglione"
    ],
@@ -1210,9 +1234,28 @@
     "vote_count": 13
    }
   },
-  "1570467": {
+  "1568223": {
    "aliases": [],
    "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     10751
+    ],
+    "id": 1568223,
+    "original_title": "Claude",
+    "poster_path": "/pLm5YMcyL6vNeRDNac9LcYp1yxh.jpg",
+    "release_date": "2026-12-02",
+    "title": "Claude",
+    "vote_count": 7
+   }
+  },
+  "1570467": {
+   "aliases": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1336,24 +1379,6 @@
     "release_date": "2026-11-04",
     "title": "Club Kid",
     "vote_count": 6
-   }
-  },
-  "1588626": {
-   "aliases": [],
-   "checked": [],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     10749,
-     35,
-     14
-    ],
-    "id": 1588626,
-    "original_title": "In a Holidaze",
-    "poster_path": "/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
-    "release_date": "2026-12-02",
-    "title": "In a Holidaze",
-    "vote_count": 15
    }
   },
   "1591675": {
@@ -1591,6 +1616,23 @@
     "poster_path": "/wXVYDQl2ENk3NhT1ETS4C8cAEOC.jpg",
     "release_date": "2026-11-12",
     "title": "Best Pancakes in the County",
+    "vote_count": 7
+   }
+  },
+  "1616675": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     53,
+     18
+    ],
+    "id": 1616675,
+    "original_title": "Secrets",
+    "poster_path": "/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+    "release_date": "2026-11-29",
+    "title": "Secrets",
     "vote_count": 7
    }
   },
@@ -2593,6 +2635,23 @@
     "vote_count": 5
    }
   },
+  "1773329": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749,
+     10770
+    ],
+    "id": 1773329,
+    "original_title": "Double Booked for the Holidays",
+    "poster_path": "/wbPUMupk9mmFcjDsdbFR4dszY6J.jpg",
+    "release_date": "2026-11-22",
+    "title": "Double Booked for the Holidays",
+    "vote_count": 5
+   }
+  },
   "1773330": {
    "aliases": [],
    "checked": [],
@@ -2608,6 +2667,23 @@
     "poster_path": "/zlS8mSS7oXDBdfICfOI3bTavvjw.jpg",
     "release_date": "2026-11-21",
     "title": "Christmas in Blue Dog Valley",
+    "vote_count": 5
+   }
+  },
+  "1773727": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10402,
+     10770
+    ],
+    "id": 1773727,
+    "original_title": "The JLO Show",
+    "poster_path": "/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+    "release_date": "2026-11-26",
+    "title": "The JLO Show",
     "vote_count": 5
    }
   },
@@ -3248,7 +3324,9 @@
     "\u0b8f. \u0b86\u0bb0\u0bcd. \u0bb0\u0b95\u0bc1\u0bae\u0bbe\u0ba9\u0bcd",
     "A. R. Rahman"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Hans Zimmer",
     "A.R. Rahman"
@@ -3338,16 +3416,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-04",
-   "deferred": 0,
-   "due": 2,
-   "found": 0,
-   "recorded": 1,
-   "searched": 2,
-   "searches": 2,
-   "tracked": 124
-  },
   {
    "date": "2026-11-05",
    "deferred": 0,
@@ -3637,6 +3705,16 @@
    "searched": 8,
    "searches": 11,
    "tracked": 166
+  },
+  {
+   "date": "2026-12-05",
+   "deferred": 0,
+   "due": 3,
+   "found": 0,
+   "recorded": 5,
+   "searched": 3,
+   "searches": 4,
+   "tracked": 170
   }
  ]
 }
