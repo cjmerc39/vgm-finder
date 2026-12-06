@@ -3,7 +3,8 @@
   "1001405": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Florencia Di Concilio"
@@ -1020,7 +1021,9 @@
   },
   "1522071": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Roque Ba\u00f1os"
    ],
@@ -1994,7 +1997,9 @@
    "aliases": [
     "Dave Fleming"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "David Fleming"
    ],
@@ -2880,7 +2885,9 @@
   },
   "1794569": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2989,7 +2996,9 @@
   },
   "1798383": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3116,6 +3125,23 @@
     "vote_count": 20
    }
   },
+  "1814949": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     27,
+     53
+    ],
+    "id": 1814949,
+    "original_title": "The Pond",
+    "poster_path": "/dC0QxWSFS03iCXPHe42Kqom7MlC.jpg",
+    "release_date": "2026-11-26",
+    "title": "The Pond",
+    "vote_count": 5
+   }
+  },
   "1816668": {
    "aliases": [],
    "checked": [
@@ -3240,6 +3266,23 @@
     "vote_count": 5
    }
   },
+  "1827764": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     16
+    ],
+    "id": 1827764,
+    "original_title": "Family Guy The Peter Clause",
+    "poster_path": "/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
+    "release_date": "2026-11-30",
+    "title": "Family Guy The Peter Clause",
+    "vote_count": 7
+   }
+  },
   "1829270": {
    "aliases": [],
    "checked": [],
@@ -3272,6 +3315,22 @@
     "release_date": "2026-11-20",
     "title": "Debakanya",
     "vote_count": 9
+   }
+  },
+  "1841173": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99
+    ],
+    "id": 1841173,
+    "original_title": "Marcos: Otro mundo es posible",
+    "poster_path": "/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
+    "release_date": "2026-11-27",
+    "title": "Marcos: Another World Is Possible",
+    "vote_count": 5
    }
   },
   "487802": {
@@ -3416,16 +3475,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-05",
-   "deferred": 0,
-   "due": 0,
-   "found": 0,
-   "recorded": 2,
-   "searched": 0,
-   "searches": 0,
-   "tracked": 126
-  },
   {
    "date": "2026-11-06",
    "deferred": 0,
@@ -3715,6 +3764,16 @@
    "searched": 3,
    "searches": 4,
    "tracked": 170
+  },
+  {
+   "date": "2026-12-06",
+   "deferred": 0,
+   "due": 5,
+   "found": 0,
+   "recorded": 3,
+   "searched": 5,
+   "searches": 8,
+   "tracked": 173
   }
  ]
 }

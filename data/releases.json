@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:45:35Z",
+  "updatedAt": "2026-12-06T18:38:04Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -396515,6 +396515,12 @@
           "type": "catalog",
           "url": "https://music.youtube.com/browse/MPREb_xUhEriEANd7",
           "seenAt": "2026-12-04T18:40:06Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_zCiGXFTDtr8",
+          "seenAt": "2026-12-06T18:29:27Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft+music+soundtrack",
@@ -408953,6 +408959,232 @@
         2,
         2,
         1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "novamundi",
+      "title": "NovaMundi Soundtrack",
+      "medium": "game",
+      "game": "NovaMundi",
+      "composers": [
+        "QuietGecko"
+      ],
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5557510/NovaMundi_Soundtrack/",
+          "seenAt": "2026-12-06T18:29:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=NovaMundi+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5557510/27affcb8d636f11c58d5befa2915eb58f56c9794/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 20,
+      "themes": [
+        "Sandbox"
+      ],
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Role-playing (RPG)",
+        "Simulator"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "epic",
+        "wonder",
+        "transcendent"
+      ],
+      "moodsN": [
+        4,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "the-regreening",
+      "title": "The Regreening Soundtrack",
+      "medium": "game",
+      "game": "The Regreening",
+      "composers": [
+        "Samantha van der Sluis"
+      ],
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "name": "igdb",
+          "type": "catalog",
+          "url": "https://www.igdb.com/games/the-regreening",
+          "seenAt": "2026-12-06T18:29:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=The+Regreening+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_u8TfUvLK0dN",
+      "art": "https://yt3.googleusercontent.com/2rxUZH5rocMPMBqU7SLtbHQ-JjNivlM9wwgsXgJmM1xGaZoTuRH7siqdqHCxS3nApvc-XpYfXGoeeK8=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "The Regreening (Original Game Soundtrack)",
+      "company": "Positive Impact Games",
+      "console": false,
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "themes": [],
+      "ytmPlaylistId": "OLAK5uy_ls2Zh8zZYZsYnLTj4n0JXGqnCVQxe_8Ko",
+      "tracksN": 44,
+      "playsTotal": 0,
+      "moods": [
+        "hopeful",
+        "eerie",
+        "peaceful"
+      ],
+      "moodsN": [
+        13,
+        8,
+        8
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-14th",
+      "title": "14TH Soundtrack",
+      "medium": "film",
+      "game": "14TH",
+      "composers": [
+        "Jason Moran"
+      ],
+      "date": "2026-11-27",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1732479",
+          "seenAt": "2026-12-06T18:29:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=14TH+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_t8vqBaf2Mo6",
+      "art": "https://yt3.googleusercontent.com/5cGoMbzF_uncDLVvGuMNfJFXU_ojWpxwm2KHujzRPPcaghjb88gjHC35Du4FPDMPVqs3sTNybkt_5Tw=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "14TH (Soundtrack from the Netflix Film)",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "albumArtists": [
+        "Jason Moran"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lBRKvtB6RvbvNiaano43j7bo7uAnYaWFM",
+      "scoresN": 15,
+      "tracksN": 16,
+      "playsTotal": 11325,
+      "moods": [
+        "ominous",
+        "intense",
+        "heroic"
+      ],
+      "moodsN": [
+        6,
+        5,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-strike",
+      "title": "Strike Soundtrack",
+      "medium": "tv",
+      "game": "Strike",
+      "composers": [
+        "The Bloger UA"
+      ],
+      "date": "2017-08-27",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/72748",
+          "seenAt": "2026-12-06T18:29:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Strike+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_ZFxNnrQriDG",
+      "art": "https://yt3.googleusercontent.com/9RKaLywA0tr_wNzXDdWmkXQOJTroRZ5KP_VOM1VFyrfT7kqEbzPX-2jyPumiVmukpW3wHWxqcrSd5N4o=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "STRIKE SOUNDTRACK",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "The Bloger UA"
+      ],
+      "ytmPlaylistId": "OLAK5uy_mmU0CRzkF-0xXDbDHBNDr0Ly7ZY1fdCCs",
+      "scoresN": 19,
+      "tracksN": 19,
+      "playsTotal": 82200,
+      "moods": [
+        "driving",
+        "intense",
+        "suspenseful"
+      ],
+      "moodsN": [
+        11,
+        10,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-100-days-of-deception",
+      "title": "100 Days of Deception Soundtrack",
+      "medium": "tv",
+      "game": "100 Days of Deception",
+      "composers": [
+        "Kim Tae-seong"
+      ],
+      "date": "2026-10-10",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/293607",
+          "seenAt": "2026-12-06T18:29:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=100+Days+of+Deception+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_J4FKfFlGATe",
+      "art": "https://yt3.googleusercontent.com/77VtomLObF96YC1WjQapPYX2cZ27mSHEZwv9ZMgIuA58nAeQRDdQdv0nxqNszv5_HAfkj6dj3-SyCtqC=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "100 Days of Deception (Original Soundtrack)",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_kIQZUvoGnqZdBRcsvF3KwbzwicxUKaCvA",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 77,
+      "playsTotal": 9827151,
+      "composersFrom": "wikidata",
+      "moods": [
+        "sad",
+        "mysterious",
+        "intense"
+      ],
+      "moodsN": [
+        18,
+        18,
+        17
       ],
       "moodsV": 2
     }
