@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:38:04Z",
+  "updatedAt": "2026-12-07T23:41:34Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -384369,16 +384369,18 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Dungeon+Settlers+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_nyXSIkRo5qQ",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5217950/32b1f32bea8c7dea8ac99b5c092ff70b59649214/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
         "Strategy"
       ],
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "ytmPlaylistId": "OLAK5uy_kX1FBFh0Mp2VKeZzGJ9yn_jVIrjLmYteM",
+      "tracksN": 18,
+      "playsTotal": 46
     },
     {
       "id": "permafrost",
@@ -384769,11 +384771,13 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Project+Betrayal%3A+Midnight+Terror+Original+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_U2nGlf5FSCI",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5231740/d6c085285de1fb4e191e6f18868312178d1cc598/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "ytmPlaylistId": "OLAK5uy_nMkVNBeGVVQHdFe2cholKqGmLnDNBuR5o",
+      "tracksN": 8,
+      "playsTotal": 103
     },
     {
       "id": "navy-island-confidential",
@@ -408597,7 +408601,15 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5692630/ae2856ef8c22db6ac9e250d3822cbd7d21747bb3/capsule_231x87.jpg",
       "notable": true,
       "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ]
     },
     {
       "id": "town-of-tinysville",
@@ -409185,6 +409197,563 @@
         18,
         18,
         17
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "mik",
+      "title": "Mik Soundtrack",
+      "medium": "game",
+      "game": "Mik",
+      "composers": [
+        "Stefaaan06"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5219750/Mik_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Mik+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5219750/26c0f6b7267152023132c67ad69705dcb71494b7/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Puzzle",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "ghosts-with-hats",
+      "title": "Ghosts With Hats Soundtrack",
+      "medium": "game",
+      "game": "Ghosts With Hats",
+      "composers": [
+        "Francisco Naves Dias"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5326170/Ghosts_With_Hats_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ghosts+With+Hats+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5326170/c56a7417a6775685d1cbc70d63ef7b00ebe76f0c/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Racing",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "everybody-hates-you-in-tokyo",
+      "title": "Everybody Hates You in TOKYO Soundtrack",
+      "medium": "game",
+      "game": "Everybody Hates You in TOKYO",
+      "composers": [
+        "Tayfun Tuna"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5502660/Everybody_Hates_You_in_TOKYO_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Everybody+Hates+You+in+TOKYO+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502660/70f2338b33e9586b09fc3424c062cae380c62ee6/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "wish-creatures",
+      "title": "Wish Creatures Soundtrack",
+      "medium": "game",
+      "game": "Wish Creatures",
+      "composers": [],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5613680/Wish_Creatures_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Wish+Creatures+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5613680/4c89d51910e483ff0375895dcefca7b3a04e950f/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ]
+    },
+    {
+      "id": "frostbite",
+      "title": "FrostBite Soundtrack",
+      "medium": "game",
+      "game": "FrostBite",
+      "composers": [
+        "MonkeLaysAnEgg"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/3766670/FrostBite_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=FrostBite+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3766670/a6441deb8405480e6247bce779092b5895700907/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 18,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "sad",
+        "intense",
+        "eerie"
+      ],
+      "moodsN": [
+        6,
+        5,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "muri-wildwoods",
+      "title": "Muri: Wildwoods Soundtrack",
+      "medium": "game",
+      "game": "Muri: Wildwoods",
+      "composers": [
+        "Tomas Nyman"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5533790/Muri_Wildwoods_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Muri%3A+Wildwoods+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5533790/5007562c4f3be9e09efa04e78db3f68b3f1c64fc/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Platform",
+        "Puzzle",
+        "Simulator"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "walk-hero",
+      "title": "Walk Hero Soundtrack",
+      "medium": "game",
+      "game": "Walk Hero",
+      "composers": [
+        "Ternox"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5599640/Walk_Hero_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Walk+Hero+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5599640/f5e6736162e5d368886f93810fa70f1a8b8452cc/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Horror"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "math-havoc",
+      "title": "Math-Havoc Soundtrack",
+      "medium": "game",
+      "game": "Math-Havoc",
+      "composers": [
+        "João Lemes"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5669000/MathHavoc_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Math-Havoc+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5669000/c6d29f7926ebe7674ad3fab8dac22035efe63b6e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "football-story",
+      "title": "Football Story Soundtrack",
+      "medium": "game",
+      "game": "Football Story",
+      "composers": [
+        "Constantine Chistyakov"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5609410/Football_Story_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Football+Story+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609410/da69e2be221f59bf34d15fae034c72e50ff01614/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 3,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Sport"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "driving",
+        "hopeful"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "populus-run-encore",
+      "title": "Populus Run: Encore (Original Game Soundtrack)",
+      "medium": "game",
+      "game": "Populus Run: Encore",
+      "composers": [
+        "Oscar Rydelius"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5157430/Populus_Run_Encore_Original_Game_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Populus+Run%3A+Encore+%28Original+Game+Soundtrack%29",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5157430/94589f9944455ee44847f8f88ea513f360a43d19/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Comedy"
+      ],
+      "genres": [
+        "Platform",
+        "Indie",
+        "Arcade"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "antillia",
+      "title": "Antillia Original Soundtrack",
+      "medium": "game",
+      "game": "Antillia",
+      "composers": [],
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5696710/Antillia_Original_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Antillia+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5696710/e7238ec1fcc8a712a95b2a4f2faed45e1d255d9e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "ragnarok-survivors-valhalla",
+      "title": "Ragnarok Survivors: Valhalla Soundtrack",
+      "medium": "game",
+      "game": "Ragnarok Survivors: Valhalla",
+      "composers": [
+        "SeedMusic"
+      ],
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5592190/Ragnarok_Survivors_Valhalla_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ragnarok+Survivors%3A+Valhalla+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5592190/635ea7327c3ede7b8308af13fbeaa5c45ff33752/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 12,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "mysterious",
+        "ominous"
+      ],
+      "moodsN": [
+        4,
+        4,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "a-spiritual-adventure",
+      "title": "A Spiritual Adventure Soundtrack",
+      "medium": "game",
+      "game": "A Spiritual Adventure",
+      "composers": [
+        "Solar Sausage",
+        "Toster"
+      ],
+      "date": "2026-12-06",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4312940/A_Spiritual_Adventure_Soundtrack/",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=A+Spiritual+Adventure+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4312940/4bc1a3d1190014b5418a34228eb147ad0b3096e6/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "tv-signal",
+      "title": "Signal Soundtrack",
+      "medium": "tv",
+      "game": "Signal",
+      "composers": [
+        "Park Seong-il"
+      ],
+      "date": "2016-01-22",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/64840",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Signal+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_8MPgaZCCCK3",
+      "art": "https://yt3.googleusercontent.com/B2nc9pDxfaSid5P2QXm0wOCG7jTm2jhg_1GOu9VyJQRthi0PgjvOv4XZgfYCeXoVF8bt_-tL4mJEC8prbg=w544-h544-s-l90-rj",
+      "notable": true,
+      "albumTitle": "시그널 OST",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy"
+      ],
+      "composerAliases": [
+        "박성일",
+        "Park Sung Il",
+        "Пак Сонґ-іль"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_mvuuSeGPp5CTTyfpXrp57_IFbHe7Qg6OM",
+      "scoresN": 31,
+      "tracksN": 40,
+      "playsTotal": 93507000,
+      "moods": [
+        "suspenseful",
+        "mysterious",
+        "sad"
+      ],
+      "moodsN": [
+        8,
+        8,
+        7
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-final-table",
+      "title": "Final Table Soundtrack",
+      "medium": "tv",
+      "game": "Final Table",
+      "composers": [],
+      "date": "2026-10-24",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/316702",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Final+Table+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_uKrUfOhDKVp",
+      "art": "https://yt3.googleusercontent.com/h5dLTPI2YoursHOohOvnyCaIAXUVB-zXn6RtYxnse2PzxuVP1S1pLY2CpB9GRJETiy2-HJ08JhBT4iB6=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Final Table (Original Television Soundtrack)",
+      "genres": [
+        "Drama"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_mAak2pHLAYX8301w-JB29yHyTfcnBfcUA",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 63,
+      "playsTotal": 113796,
+      "moods": [
+        "tender",
+        "hopeful",
+        "suspenseful"
+      ],
+      "moodsN": [
+        11,
+        10,
+        9
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-world-war-ii-behind-enemy-lines-season-1",
+      "title": "World War II: Behind Enemy Lines Season 1 Soundtrack",
+      "medium": "tv",
+      "game": "World War II: Behind Enemy Lines",
+      "composers": [
+        "David Schweitzer"
+      ],
+      "date": "2026-12-02",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/343798",
+          "seenAt": "2026-12-07T23:32:27Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=World+War+II%3A+Behind+Enemy+Lines+Season+1+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_4P9elsaTnhl",
+      "art": "https://yt3.googleusercontent.com/XDeknZoZ7nO1kNdhta0kMTGmYWOMGHNyxFLKgTjDug_UBxF1RfIUjfl-ob8TiPMegOnh1c60Tw1oHmIP=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "World War II: Behind Enemy Lines Season 1 (Soundtrack from the Netflix Documentary)",
+      "genres": [
+        "Documentary",
+        "War & Politics"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "David Schweitzer"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nRN_aW9GFMzOI7gyJstu4ivaQsMKuLA30",
+      "scoresN": 25,
+      "tracksN": 25,
+      "playsTotal": 1591,
+      "moods": [
+        "intense",
+        "heroic",
+        "ominous"
+      ],
+      "moodsN": [
+        9,
+        6,
+        5
       ],
       "moodsV": 2
     }

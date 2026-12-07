@@ -853,7 +853,8 @@
   "1487317": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Roque Ba\u00f1os"
@@ -891,6 +892,26 @@
     "release_date": "2026-09-11",
     "title": "Mr. Nelson, Did You Kill People?",
     "vote_count": 5
+   }
+  },
+  "1499546": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Alberto Iglesias"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     10749,
+     35
+    ],
+    "id": 1499546,
+    "original_title": "Succeder\u00e0 questa notte",
+    "poster_path": "/g4c8HGej6x1bJxcsQdqL3rbzinY.jpg",
+    "release_date": "2026-12-03",
+    "title": "It Will Happen Tonight",
+    "vote_count": 14
    }
   },
   "1502759": {
@@ -1694,6 +1715,23 @@
     "vote_count": 10
    }
   },
+  "1629109": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     27,
+     35
+    ],
+    "id": 1629109,
+    "original_title": "Unholy Night",
+    "poster_path": "/81ihdQpZDOfsKCQQrsGYLnGMkhu.jpg",
+    "release_date": "2026-12-03",
+    "title": "Unholy Night",
+    "vote_count": 6
+   }
+  },
   "1630420": {
    "aliases": [
     "Toy Terdsak Janpan",
@@ -1743,7 +1781,8 @@
   "1639616": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1933,25 +1972,6 @@
     "release_date": "2026-10-29",
     "title": "The Awakening",
     "vote_count": 38
-   }
-  },
-  "1664003": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     35
-    ],
-    "id": 1664003,
-    "original_title": "Stavros Halkias: Uncle Stav",
-    "poster_path": "/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
-    "release_date": "2026-09-08",
-    "title": "Stavros Halkias: Uncle Stav",
-    "vote_count": 5
    }
   },
   "1664682": {
@@ -2171,10 +2191,29 @@
     "vote_count": 6
    }
   },
+  "1723884": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     16,
+     10751,
+     35
+    ],
+    "id": 1723884,
+    "original_title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "poster_path": "/x0aKCcBg68QE7iPIarMT6916zel.jpg",
+    "release_date": "2026-11-26",
+    "title": "SpongeBob SquarePants: Merry Christmas, Mr. Plankton",
+    "vote_count": 6
+   }
+  },
   "1725719": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2239,25 +2278,6 @@
     "release_date": "2026-10-01",
     "title": "A Bit of Light",
     "vote_count": 5
-   }
-  },
-  "1739206": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1739206,
-    "original_title": "Untold Mr. T: I Pity the Fool",
-    "poster_path": "/bUWHsZqPiYl8GwxhXA1nCdKRZbn.jpg",
-    "release_date": "2026-09-08",
-    "title": "Untold Mr. T: I Pity the Fool",
-    "vote_count": 17
    }
   },
   "1741419": {
@@ -3250,6 +3270,23 @@
     "vote_count": 7
    }
   },
+  "1824685": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99,
+     80
+    ],
+    "id": 1824685,
+    "original_title": "\u00bfQui\u00e9n mat\u00f3 a la viuda del banquero?",
+    "poster_path": "/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+    "release_date": "2026-12-04",
+    "title": "Who Killed the Banker's Widow?",
+    "vote_count": 6
+   }
+  },
   "1824693": {
    "aliases": [],
    "checked": [],
@@ -3475,16 +3512,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-06",
-   "deferred": 0,
-   "due": 1,
-   "found": 0,
-   "recorded": 2,
-   "searched": 1,
-   "searches": 2,
-   "tracked": 127
-  },
   {
    "date": "2026-11-07",
    "deferred": 0,
@@ -3774,6 +3801,16 @@
    "searched": 5,
    "searches": 8,
    "tracked": 173
+  },
+  {
+   "date": "2026-12-07",
+   "deferred": 0,
+   "due": 5,
+   "found": 0,
+   "recorded": 4,
+   "searched": 5,
+   "searches": 6,
+   "tracked": 175
   }
  ]
 }
