@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:41:34Z",
+  "updatedAt": "2026-12-08T21:51:53Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -385150,10 +385150,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Wild+Blue+Skies+Original+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_v9pKXTBoVie",
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5078430/5f3eca42e9a28bb3f1f18bfcb4258719ad2a2898/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -385162,7 +385161,10 @@
         "Adventure",
         "Indie"
       ],
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "ytmPlaylistId": "OLAK5uy_nndjwe7W8iHxk4kjgVN_rAICAH_erbOss",
+      "tracksN": 20,
+      "playsTotal": 645
     },
     {
       "id": "film-street-fighter",
@@ -409754,6 +409756,445 @@
         9,
         6,
         5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "don-t-fret",
+      "title": "Don't Fret Official Soundtrack",
+      "medium": "game",
+      "game": "Don't Fret",
+      "composers": [
+        "Russell McKamey"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5640720/Dont_Fret_Official_Soundtrack/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Don%27t+Fret+Official+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5640720/9d767918d0347da55f334c1b6b70d0844c0a1dfe/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 8,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Music",
+        "Puzzle",
+        "Adventure"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "romantic",
+        "dreamy",
+        "peaceful"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "don-t-fret-official-nerdcore-album",
+      "title": "Don't Fret Official Nerdcore Album",
+      "medium": "game",
+      "game": null,
+      "composers": [],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5663660/Dont_Fret_Official_Nerdcore_Album/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Don%27t+Fret+Official+Nerdcore+Album+soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5663660/fca8d0fdebedd217eae58aefc9c8ea529a852c1f/capsule_231x87.jpg",
+      "notable": true,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Music",
+        "Puzzle",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "elements-destiny",
+      "title": "Elements Destiny Soundtrack",
+      "medium": "game",
+      "game": "Elements Destiny",
+      "composers": [
+        "Gianny Abel",
+        "Johannes Renner",
+        "Andras Atlason",
+        "Gidon Wolff"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5643530/Elements_Destiny_Soundtrack/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Elements+Destiny+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5643530/2edefe7ee2bfbd17a45b9ccd841f653887402fca/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "always-with-you",
+      "title": "Always With You Soundtrack",
+      "medium": "game",
+      "game": "Always With You",
+      "composers": [
+        "Frame"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/3733570/Always_With_You_Soundtrack/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Always+With+You+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3733570/dabd461a95d033d13f3e0489d3373fe3f739cbbf/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Strategy"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "drunken-goddess-reflux",
+      "title": "Drunken Goddess Reflux SOUNDTRACK",
+      "medium": "game",
+      "game": "Drunken Goddess Reflux",
+      "composers": [
+        "Aiobahn +81"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5614660/Drunken_Goddess_Reflux_SOUNDTRACK/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Drunken+Goddess+Reflux+SOUNDTRACK",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5614660/e8c5cfe39627a8d66764b407900398aa23975f9a/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "little-bettas",
+      "title": "Little Bettas Soundtrack",
+      "medium": "game",
+      "game": "Little Bettas",
+      "composers": [
+        "Elara"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5137380/Little_Bettas_Soundtrack/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Little+Bettas+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5137380/bb62c7ba0935bec55fc154c84018f813cb85ad8b/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Sandbox",
+        "Educational"
+      ],
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "deductopia",
+      "title": "Deductopia Soundtrack",
+      "medium": "game",
+      "game": "Deductopia",
+      "composers": [
+        "Starling Tan"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5715800/Deductopia_Soundtrack/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Deductopia+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5715800/36015fb9252baa199bb76234fb2a63463d1f2c47/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "cape-hideous",
+      "title": "Cape Hideous OST",
+      "medium": "game",
+      "game": "Cape Hideous",
+      "composers": [
+        "magicdweedoo"
+      ],
+      "date": "2026-12-07",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5602540/Cape_Hideous_OST/",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Cape+Hideous+OST",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5602540/e32bf86e75d95864b53af336bc4b2085ae5af802/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "hunger",
+      "title": "Hunger Soundtrack",
+      "medium": "game",
+      "game": "Hunger",
+      "composers": [
+        "Riza Seitzhe"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "igdb",
+          "type": "catalog",
+          "url": "https://www.igdb.com/games/hunger--2",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Hunger+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_zRqoqdrNKin",
+      "art": "https://yt3.googleusercontent.com/g24ddwYIc2OH6pQx4GbqOFWXZLljQZcpawwhT3jqigL6Fk-GDBjT_6B8bPDsQmdlCBxeD0tr9Tgy7_S3=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Hunger (Original Game Soundtrack)",
+      "company": "GOOD FUN CORPORATION",
+      "console": false,
+      "genres": [
+        "Shooter",
+        "Role-playing (RPG)"
+      ],
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "ytmPlaylistId": "OLAK5uy_l7dIC678tieXMDD92H5M_kJJGYWLbJmfY",
+      "tracksN": 1,
+      "playsTotal": 22,
+      "moods": [
+        "ominous",
+        "intense",
+        "driving"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-tuiskoms",
+      "title": "Tuiskoms Soundtrack",
+      "medium": "tv",
+      "game": "Tuiskoms",
+      "composers": [
+        "Loki Rothman"
+      ],
+      "date": "2025-02-28",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/283579",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Tuiskoms+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_gtVvfH9j7iy",
+      "art": "https://yt3.googleusercontent.com/xpccKYh3DJEFw1QCIy5QNwDYCi41YGm9zjbF_N4wr4cb8DCMydVBpLIcH74TbR6vobuTQlSUwE0wrnE5=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Tuiskoms (Soundtrack from the Netflix Series)",
+      "genres": [
+        "Drama"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "Loki Rothman"
+      ],
+      "ytmPlaylistId": "OLAK5uy_l38QQvVroJS9NLql0JF7MsKnMd6MFNByw",
+      "scoresN": 17,
+      "tracksN": 17,
+      "playsTotal": 5980,
+      "moods": [
+        "tender",
+        "romantic",
+        "peaceful"
+      ],
+      "moodsN": [
+        7,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-make-me-tingle",
+      "title": "Make Me Tingle Soundtrack",
+      "medium": "tv",
+      "game": "Make Me Tingle",
+      "composers": [],
+      "date": "2026-10-15",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/311648",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Make+Me+Tingle+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_5KCUr14rMFM",
+      "art": "https://yt3.googleusercontent.com/EWVADVmuJvN3gZY4Y8xKsC2e0xDgWkJ-DJpoPQsmWbCZzFrxMuuJKHzwEVBG7eLpSTINAmC034Zwv8OL=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "내가 떨릴 수 있게 (Original Television Soundtrack)",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nHueXXWw-WhI10tvM2lH1iLsOVMsoNwmc",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 50,
+      "playsTotal": 1894737,
+      "moods": [
+        "playful",
+        "tender",
+        "romantic"
+      ],
+      "moodsN": [
+        17,
+        11,
+        9
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-tigers-sniff-the-rose",
+      "title": "Tigers Sniff the Rose Soundtrack",
+      "medium": "tv",
+      "game": "Tigers Sniff the Rose",
+      "composers": [],
+      "date": "2026-10-23",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/286171",
+          "seenAt": "2026-12-08T21:42:40Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Tigers+Sniff+the+Rose+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_VAmSjfuiRJA",
+      "art": "https://yt3.googleusercontent.com/A5BBWhzgeu_zh9AJ0XvgHdTKvM7ITeX5RUGqHYi56yD5Pioy3mSOVdDJyt9sSnqa13pOvGYrIuBzlrAA=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "尚公主 影视原声带",
+      "genres": [
+        "Drama"
+      ],
+      "albumArtists": [
+        "Various Artists"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lN4nzDVuEY2HIj1SPQKbIGNKh8wnReqOA",
+      "scoresN": 0,
+      "songsAlbum": true,
+      "tracksN": 55,
+      "playsTotal": 1776730,
+      "moods": [
+        "tender",
+        "romantic",
+        "intense"
+      ],
+      "moodsN": [
+        10,
+        8,
+        7
       ],
       "moodsV": 2
     }

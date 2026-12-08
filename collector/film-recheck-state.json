@@ -161,6 +161,27 @@
     "vote_count": 7
    }
   },
+  "1198746": {
+   "aliases": [
+    "Roger Goula Sarda"
+   ],
+   "checked": [],
+   "composers": [
+    "Roger Goula"
+   ],
+   "entry": {
+    "genre_ids": [
+     878,
+     53
+    ],
+    "id": 1198746,
+    "original_title": "Above the Below",
+    "poster_path": "/f9muAWuy6QOX6aLtX4la2alQr6n.jpg",
+    "release_date": "2026-12-03",
+    "title": "Above the Below",
+    "vote_count": 7
+   }
+  },
   "1241803": {
    "aliases": [],
    "checked": [
@@ -181,26 +202,6 @@
     "release_date": "2026-10-14",
     "title": "Les Mis\u00e9rables",
     "vote_count": 13
-   }
-  },
-  "1258181": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18,
-     35
-    ],
-    "id": 1258181,
-    "original_title": "La vie d'une femme",
-    "poster_path": "/hakvR1eAbMI4xGFfElR6LZQyq8P.jpg",
-    "release_date": "2026-09-09",
-    "title": "A Woman's Life",
-    "vote_count": 15
    }
   },
   "1282159": {
@@ -357,6 +358,23 @@
     "vote_count": 7
    }
   },
+  "1337187": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     27,
+     53
+    ],
+    "id": 1337187,
+    "original_title": "The Designer",
+    "poster_path": "/xNuvgL8775Gz58ejL8I7sSkU6vG.jpg",
+    "release_date": "2026-12-04",
+    "title": "The Designer",
+    "vote_count": 8
+   }
+  },
   "1340102": {
    "aliases": [],
    "checked": [
@@ -373,28 +391,6 @@
     "poster_path": "/ezFIXWTbIXlBuZ4kKgto4N3i3of.jpg",
     "release_date": "2026-09-10",
     "title": "Lion Fist",
-    "vote_count": 5
-   }
-  },
-  "1352304": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Arnaud Toulon"
-   ],
-   "entry": {
-    "genre_ids": [
-     18,
-     10749
-    ],
-    "id": 1352304,
-    "original_title": "Adieu Monde Cruel",
-    "poster_path": "/xH1qX01mmzkuS3kkRrV7zRHanbU.jpg",
-    "release_date": "2026-09-09",
-    "title": "Goodbye Cruel World",
     "vote_count": 5
    }
   },
@@ -655,26 +651,6 @@
     "vote_count": 7
    }
   },
-  "1447853": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99,
-     10402
-    ],
-    "id": 1447853,
-    "original_title": "Oasis: Don't Look Back in Anger",
-    "poster_path": "/nuNfPuFZKtkrglYnz2F9weQm3Ng.jpg",
-    "release_date": "2026-09-09",
-    "title": "Oasis: Don't Look Back in Anger",
-    "vote_count": 16
-   }
-  },
   "1451944": {
    "aliases": [],
    "checked": [
@@ -828,6 +804,24 @@
     "release_date": "2026-11-27",
     "title": "The Hunchback, Soul of Paris",
     "vote_count": 26
+   }
+  },
+  "1480672": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Benjamin Esdraffo"
+   ],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1480672,
+    "original_title": "Un peu avant minuit",
+    "poster_path": "/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
+    "release_date": "2026-12-02",
+    "title": "One Minute to Midnight",
+    "vote_count": 8
    }
   },
   "1480856": {
@@ -1934,7 +1928,8 @@
   "1654998": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2309,7 +2304,8 @@
     "Alexander Geringas"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Flying Lotus",
@@ -2508,26 +2504,6 @@
     "vote_count": 5
    }
   },
-  "1762506": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99,
-     10752
-    ],
-    "id": 1762506,
-    "original_title": "Band of Brothers: Legacy",
-    "poster_path": "/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
-    "release_date": "2026-09-09",
-    "title": "Band of Brothers: Legacy",
-    "vote_count": 5
-   }
-  },
   "1763619": {
    "aliases": [],
    "checked": [
@@ -2715,7 +2691,8 @@
   "1774164": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2886,7 +2863,8 @@
   "1792591": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3513,16 +3491,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-07",
-   "deferred": 0,
-   "due": 5,
-   "found": 0,
-   "recorded": 0,
-   "searched": 5,
-   "searches": 6,
-   "tracked": 127
-  },
-  {
    "date": "2026-11-08",
    "deferred": 0,
    "due": 9,
@@ -3811,6 +3779,16 @@
    "searched": 5,
    "searches": 6,
    "tracked": 175
+  },
+  {
+   "date": "2026-12-08",
+   "deferred": 0,
+   "due": 8,
+   "found": 0,
+   "recorded": 3,
+   "searched": 8,
+   "searches": 10,
+   "tracked": 174
   }
  ]
 }
