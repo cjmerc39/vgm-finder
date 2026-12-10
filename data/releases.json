@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:51:53Z",
+  "updatedAt": "2026-12-10T00:44:29Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -86555,6 +86555,12 @@
           "type": "catalog",
           "url": "https://www.igdb.com/games/aion-2",
           "seenAt": "2026-07-29T22:30:49Z"
+        },
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5659140/AION_2_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Aion+2+Soundtrack",
@@ -386126,10 +386132,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Bootstrap+Island+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_ZEhDAzVSE7g",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5136960/2398cb292e047a0d57296595c94cbddc34d3b211/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
@@ -386141,7 +386146,10 @@
         "Tactical",
         "Adventure"
       ],
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "ytmPlaylistId": "OLAK5uy_mLOvm_nH_FC7ybA1ETmD5dPDcFX1oXjBk",
+      "tracksN": 21,
+      "playsTotal": 457
     },
     {
       "id": "scam-line",
@@ -410197,6 +410205,870 @@
         7
       ],
       "moodsV": 2
+    },
+    {
+      "id": "super-reaktor",
+      "title": "Super reaKtor Soundtrack",
+      "medium": "game",
+      "game": "Super reaKtor",
+      "composers": [
+        "Ombre-vent"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5567400/Super_reaKtor_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Super+reaKtor+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5567400/9a0179683c9ad762790cd24491990b4f4b884b4e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Indie",
+        "Arcade"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "sex-shop-chaos",
+      "title": "Sex Shop Chaos Soundtrack",
+      "medium": "game",
+      "game": "Sex Shop Chaos",
+      "composers": [
+        "Mali V. Rot"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5579810/Sex_Shop_Chaos_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Sex+Shop+Chaos+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5579810/3a860967f002411b5dbcff48449a02414032548d/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "beast-of-reincarnation",
+      "title": "Beast of Reincarnation: Original Soundtrack",
+      "medium": "game",
+      "game": "Beast of Reincarnation",
+      "composers": [
+        "GAME FREAK"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5525790/Beast_of_Reincarnation_Original_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Beast+of+Reincarnation%3A+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525790/8fc7f096d7d94a590e178102983ce4bb165fc257/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "deeper-still",
+      "title": "Deeper Still Soundtrack",
+      "medium": "game",
+      "game": "Deeper Still",
+      "composers": [
+        "Alexandre Atangana"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5084770/Deeper_Still_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Deeper+Still+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5084770/31d0e028e6c36400c0df1d1e3c9d89293e803ebf/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "battle-shiryu",
+      "title": "BATTLE SHIRYU Original Soundtrack",
+      "medium": "game",
+      "game": "BATTLE SHIRYU",
+      "composers": [],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5795780/BATTLE_SHIRYU_Original_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=BATTLE+SHIRYU+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795780/fe94637f1136b23213021dfff46b211573d9ebe1/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "shroom-and-gloom",
+      "title": "Shroom and Gloom Original Soundtrack",
+      "medium": "game",
+      "game": "Shroom and Gloom",
+      "composers": [
+        "Jaybooty"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5387610/Shroom_and_Gloom_Original_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Shroom+and+Gloom+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5387610/a0be14582f1ab0bb1a7e04576afaa178cb52abd9/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 26,
+      "themes": [
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)",
+        "Adventure"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "ominous",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        7,
+        6,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "quest-quest",
+      "title": "Quest Quest Soundtrack",
+      "medium": "game",
+      "game": "Quest Quest",
+      "composers": [
+        "Oda Tilset"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5697370/Quest_Quest_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Quest+Quest+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5697370/63422ca00f2ea8e5836212fcf636e36b14dc704f/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "a-wasteland-full-of-cats",
+      "title": "A Wasteland Full of Cats Soundtrack",
+      "medium": "game",
+      "game": "A Wasteland Full of Cats",
+      "composers": [
+        "Eduardo Arantes",
+        "Liniker Nascimento"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5443790/A_Wasteland_Full_of_Cats_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=A+Wasteland+Full+of+Cats+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5443790/09551d05852e25935b4359f4b4ef5b191a246ef2/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Science fiction"
+      ],
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "a-chat-with-naila",
+      "title": "A Chat with Naila (Original Game Soundtrack)",
+      "medium": "game",
+      "game": "A Chat with Naila",
+      "composers": [
+        "m4u2ic3"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5630740/A_Chat_with_Naila_Original_Game_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=A+Chat+with+Naila+%28Original+Game+Soundtrack%29",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630740/53b5859de53230cfa3c6a2c766d87c09404f236a/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 10,
+      "composersFrom": "steam",
+      "moods": [
+        "tender",
+        "peaceful",
+        "nostalgic"
+      ],
+      "moodsN": [
+        5,
+        3,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "slickwave",
+      "title": "SLICKWAVE Soundtrack",
+      "medium": "game",
+      "game": "SLICKWAVE",
+      "composers": [
+        "SLNT DSCO"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5778620/SLICKWAVE_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=SLICKWAVE+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5778620/f425831547e959b255c74cb84767b7f4047835c0/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie",
+        "Arcade"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "tidy-up-the-flower-shop-christmas",
+      "title": "Tidy Up the Flower Shop: Christmas Soundtrack",
+      "medium": "game",
+      "game": "Tidy Up the Flower Shop: Christmas",
+      "composers": [
+        "GPT",
+        "Suno"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5789120/Tidy_Up_the_Flower_Shop_Christmas_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Tidy+Up+the+Flower+Shop%3A+Christmas+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5789120/48a90bf082173da0b6f466410a17ac9d8a4e2a9c/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 27,
+      "themes": [],
+      "genres": [
+        "Puzzle",
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "playful",
+        "joyful",
+        "peaceful"
+      ],
+      "moodsN": [
+        8,
+        6,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "sugar-lies",
+      "title": "Sugar Lies Soundtrack",
+      "medium": "game",
+      "game": "Sugar Lies",
+      "composers": [
+        "Ryusei",
+        "Raito"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5508520/Sugar_Lies_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Sugar+Lies+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5508520/8d0eb256b2745a56d395febb9201042cbc078dd0/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Comedy",
+        "Romance"
+      ],
+      "genres": [
+        "Adventure",
+        "Visual Novel"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "ninja-baseball-league-man-bases-loaded-arrange",
+      "title": "Ninja Baseball League-Man: Bases Loaded ARRANGE & ORIGINAL SOUNDTRACK",
+      "medium": "game",
+      "game": "Ninja Baseball League-Man: Bases Loaded ARRANGE &",
+      "composers": [
+        "IREM SOFTWARE ENGINEERING INC."
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5275310/Ninja_Baseball_LeagueMan_Bases_Loaded_ARRANGE_ORIGINAL_SOUNDTRACK/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ninja+Baseball+League-Man%3A+Bases+Loaded+ARRANGE+%26+ORIGINAL+SOUNDTRACK",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275310/fc9681a66cd904e0842afc7c7c2b693358957e17/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Science fiction"
+      ],
+      "genres": [
+        "Hack and slash/Beat 'em up"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "havencraft",
+      "title": "HavenCraft Soundtrack",
+      "medium": "game",
+      "game": "HavenCraft",
+      "composers": [
+        "Marco Salamida"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4642560/HavenCraft_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=HavenCraft+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4642560/01ff7ea03ba41a7cd6c8e9cab8e31c9bd8e946d2/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Sandbox"
+      ],
+      "genres": [
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "suzerain-stories-the-neutral-lens",
+      "title": "Suzerain Stories: The Neutral Lens Original Soundtrack",
+      "medium": "game",
+      "game": "Suzerain Stories: The Neutral Lens",
+      "composers": [
+        "James Spence"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4515300/Suzerain_Stories_The_Neutral_Lens_Original_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Suzerain+Stories%3A+The+Neutral+Lens+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4515300/f02186c2d3b6566dd7bd22f78a07a3233893b87d/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Historical",
+        "Drama",
+        "Educational"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "milo",
+      "title": "Milo Soundtrack",
+      "medium": "game",
+      "game": "Milo",
+      "composers": [
+        "Craig Amromin"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5522480/Milo_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Milo+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5522480/d340239495eb30ca5d78b56365dc6e563be7da3b/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Horror"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "fat-goblins",
+      "title": "Fat Goblins Soundtrack",
+      "medium": "game",
+      "game": "Fat Goblins",
+      "composers": [
+        "Tomás Palazzi"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5614340/Fat_Goblins_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Fat+Goblins+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614340/780d9bdcb65e8978e1a42d6da0ab0559fb2a0378/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 11,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "eerie",
+        "mysterious",
+        "epic"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "starcult-night-twisted-age",
+      "title": "STARCULT Night Twisted Age Soundtrack",
+      "medium": "game",
+      "game": "STARCULT Night Twisted Age",
+      "composers": [
+        "Pietro Frigerio"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5695570/STARCULT_Night_Twisted_Age_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=STARCULT+Night+Twisted+Age+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5695570/407eac147c88c891800b72977e3f531c1f7a6cf8/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "send-em-flying",
+      "title": "Send 'em Flying Soundtrack",
+      "medium": "game",
+      "game": "Send 'em Flying",
+      "composers": [
+        "mrspudcake"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5222560/Send_em_Flying_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Send+%27em+Flying+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5222560/ac508f94119e42199f86a70e50241840504e5eef/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "bugscraper",
+      "title": "Bugscraper Original Soundtrack",
+      "medium": "game",
+      "game": "Bugscraper",
+      "composers": [
+        "OLX"
+      ],
+      "date": "2026-12-08",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/4908510/Bugscraper_Original_Soundtrack/",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Bugscraper+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4908510/6784050ff02e91024f764c0effb2523d6cc75a93/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 26,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Shooter",
+        "Platform",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "driving",
+        "peaceful"
+      ],
+      "moodsN": [
+        11,
+        9,
+        8
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-violette",
+      "title": "Violette Soundtrack",
+      "medium": "film",
+      "game": "Violette",
+      "composers": [
+        "Saycet"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1421967",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Violette+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_QByQj7qKOWg",
+      "art": "https://yt3.googleusercontent.com/qQVSQJSZOE2cF-QiHEkBF3qHdSYuvKwBa_qViDsu2HbKfqMmE2xQR13Lm_AciC07khkLrLDry4dA645W=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Changer l'eau des fleurs (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Drama"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "Saycet"
+      ],
+      "ytmPlaylistId": "OLAK5uy_ndwARCh6yMdvVp3iVmmBzn3HFTJluUj0g",
+      "scoresN": 23,
+      "tracksN": 23,
+      "playsTotal": 21056,
+      "moods": [
+        "tender",
+        "nostalgic",
+        "peaceful"
+      ],
+      "moodsN": [
+        8,
+        5,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-bad-apples",
+      "title": "Bad Apples Soundtrack",
+      "medium": "film",
+      "game": "Bad Apples",
+      "composers": [
+        "Chris Roe"
+      ],
+      "date": "2026-09-10",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1198654",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Bad+Apples+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_3MrL15ZWku2",
+      "art": "https://yt3.googleusercontent.com/lKSDzlWkFZFPgIdWmPXBw70qZjnZ1HTDcaZBBCGHmp-ha2Izj_AiJHCbINbscG5I8LKgRY4cRJUQ8oMX=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Bad Apples (Original Score)",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "albumArtists": [
+        "Chris Roe"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nkOv6PuG8LrSr4E0jp7oLraWcP9CtUQm8",
+      "scoresN": 18,
+      "tracksN": 18,
+      "playsTotal": 6082,
+      "moods": [
+        "playful",
+        "suspenseful",
+        "mysterious"
+      ],
+      "moodsN": [
+        6,
+        6,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-all-s-fair-season-2",
+      "title": "All's Fair Season 2 Soundtrack",
+      "medium": "tv",
+      "game": "All's Fair",
+      "composers": [
+        "Morgan Kibby",
+        "David Klotz"
+      ],
+      "date": "2026-11-04",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/258742",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=All%27s+Fair+Season+2+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_6lQu6ERQ4FQ",
+      "art": "https://yt3.googleusercontent.com/yMt8pabvYjiUKLt6c2HeIEC9cn7UB7UoyEXpwNkF8D8vUOnqbys79q4hIOy-s2Tojn48n9gVztbsfzVT=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "All's Fair: Season 2 (Original Series Soundtrack)",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "composerAliases": [
+        "White Sea",
+        "M83",
+        "The Romanovs",
+        "Morgan Grace Kibby"
+      ],
+      "albumArtists": [
+        "Morgan Kibby",
+        "David Klotz"
+      ],
+      "ytmPlaylistId": "OLAK5uy_lk3PnQfA04-NGR2KeJWnT6hGIEsBPso6Y",
+      "scoresN": 17,
+      "tracksN": 17,
+      "playsTotal": 525,
+      "moods": [
+        "tender",
+        "mysterious",
+        "intense"
+      ],
+      "moodsN": [
+        5,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "minecraft-the-copper-age-original-trailer-score",
+      "title": "Minecraft: The Copper Age (Original Trailer Score)",
+      "medium": "game",
+      "game": "Minecraft",
+      "composers": [
+        "Minecraft",
+        "Squeak E. Clean"
+      ],
+      "date": "2025-01-01",
+      "sources": [
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_FFEkZHmmevb",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft%3A+The+Copper+Age+%28Original+Trailer+Score%29",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_FFEkZHmmevb",
+      "art": "https://yt3.googleusercontent.com/Nok9RfCTqAGu4c1vbZBROL6RMwSNWPDEWcy0cw63h8p2JhPPBXjkejnziI0moN3rDySuLjkBaTaYjBIm=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_nDQ6RnH8BgG2cTWVys49nwF8DzILYfHA4",
+      "tracksN": 1,
+      "playsTotal": 104000,
+      "moods": [
+        "hopeful",
+        "wonder",
+        "peaceful"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "marvel-rivals-galactic-tunes-vol-3",
+      "title": "MARVEL Rivals: Galactic Tunes Vol. 3 (Original Video Game Soundtrack)",
+      "medium": "game",
+      "game": "Marvel Rivals",
+      "composers": [
+        "NetEase Sound Team",
+        "Masahiro Aoki",
+        "Luna Snow",
+        "Ty Baillie"
+      ],
+      "date": "2026-01-01",
+      "sources": [
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_J5DYsCGj7Bo",
+          "seenAt": "2026-12-10T00:33:49Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=MARVEL+Rivals%3A+Galactic+Tunes+Vol.+3+%28Original+Video+Game+Soundtrack%29",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_J5DYsCGj7Bo",
+      "art": "https://yt3.googleusercontent.com/QHsRyBYELfMjh5dBCHi5R7EpIhV0Yzvs0fA-miY72I_xsEGXHp_njqS4OivOwXyUs6Hw2QojIdyi0Q12=w544-h544-l90-rj",
+      "notable": true,
+      "composersFrom": "album"
     }
   ]
 }
