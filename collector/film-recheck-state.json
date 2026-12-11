@@ -62,6 +62,24 @@
     "vote_count": 6
    }
   },
+  "1084814": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Paul Sabin"
+   ],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1084814,
+    "original_title": "Du fioul dans les art\u00e8res",
+    "poster_path": "/xEiyyOCR0RoKgP1wIqPEcQoRPTc.jpg",
+    "release_date": "2026-12-02",
+    "title": "Flesh & Fuel",
+    "vote_count": 9
+   }
+  },
   "1131943": {
    "aliases": [
     "Marcelo Uchoa Zarvos",
@@ -124,7 +142,9 @@
   },
   "1193614": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -158,6 +178,23 @@
     "release_date": "2026-12-03",
     "title": "Above the Below",
     "vote_count": 7
+   }
+  },
+  "1213643": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     18,
+     36
+    ],
+    "id": 1213643,
+    "original_title": "Killing Castro",
+    "poster_path": "/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+    "release_date": "2026-12-11",
+    "title": "Killing Castro",
+    "vote_count": 6
    }
   },
   "1241803": {
@@ -457,9 +494,31 @@
     "vote_count": 6
    }
   },
-  "1429602": {
+  "1391239": {
    "aliases": [],
    "checked": [],
+   "composers": [
+    "Emile Mosseri"
+   ],
+   "entry": {
+    "genre_ids": [
+     10402,
+     35,
+     18
+    ],
+    "id": 1391239,
+    "original_title": "The Debut",
+    "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+    "release_date": "2026-12-10",
+    "title": "The Debut",
+    "vote_count": 5
+   }
+  },
+  "1429602": {
+   "aliases": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Gael Rakotondrabe"
    ],
@@ -1810,7 +1869,9 @@
   },
   "1664682": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Flavia Tygel"
    ],
@@ -2073,6 +2134,26 @@
     "release_date": "2026-11-23",
     "title": "Mustang",
     "vote_count": 5
+   }
+  },
+  "1732866": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Andhika Triyadi"
+   ],
+   "entry": {
+    "genre_ids": [
+     12,
+     18,
+     10749
+    ],
+    "id": 1732866,
+    "original_title": "3726 MDPL",
+    "poster_path": "/jIreaa4RpdfLvABR1yjLN5nCD6m.jpg",
+    "release_date": "2026-12-03",
+    "title": "3726 MDPL",
+    "vote_count": 6
    }
   },
   "1736490": {
@@ -2441,7 +2522,9 @@
   },
   "1772726": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2530,7 +2613,8 @@
   "1776531": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2626,7 +2710,8 @@
   "1790935": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2759,7 +2844,8 @@
   "1796809": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Eric Scullin"
@@ -3316,16 +3402,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-09",
-   "deferred": 0,
-   "due": 6,
-   "found": 0,
-   "recorded": 2,
-   "searched": 6,
-   "searches": 6,
-   "tracked": 134
-  },
-  {
    "date": "2026-11-10",
    "deferred": 0,
    "due": 6,
@@ -3614,6 +3690,16 @@
    "searched": 14,
    "searches": 18,
    "tracked": 166
+  },
+  {
+   "date": "2026-12-11",
+   "deferred": 0,
+   "due": 7,
+   "found": 0,
+   "recorded": 4,
+   "searched": 7,
+   "searches": 9,
+   "tracked": 170
   }
  ]
 }

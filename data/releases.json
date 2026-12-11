@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T00:44:29Z",
+  "updatedAt": "2026-12-11T03:09:54Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -398231,7 +398231,14 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5511430/a12a580821f06366de48fefa9e4646e8ff45acb5/capsule_231x87.jpg",
       "notable": true,
       "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "themes": [
+        "Comedy"
+      ],
+      "genres": [
+        "Platform",
+        "Puzzle"
+      ]
     },
     {
       "id": "jay-and-silent-bob-chronic-blunt-punch",
@@ -400065,7 +400072,11 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5476510/211ceb38009c9e253e49715b6dc727de5aade707/capsule_231x87.jpg",
       "notable": true,
       "tracksN": 0,
-      "composersFrom": "steam"
+      "composersFrom": "steam",
+      "themes": [],
+      "genres": [
+        "Point-and-click"
+      ]
     },
     {
       "id": "remparz",
@@ -411068,7 +411079,540 @@
       "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_J5DYsCGj7Bo",
       "art": "https://yt3.googleusercontent.com/QHsRyBYELfMjh5dBCHi5R7EpIhV0Yzvs0fA-miY72I_xsEGXHp_njqS4OivOwXyUs6Hw2QojIdyi0Q12=w544-h544-l90-rj",
       "notable": true,
-      "composersFrom": "album"
+      "composersFrom": "album",
+      "ytmPlaylistId": "OLAK5uy_k252EXe_6feDZk83ybxMAvQeMXMUnZTco",
+      "tracksN": 27,
+      "playsTotal": 2078369,
+      "moods": [
+        "intense",
+        "ominous",
+        "driving"
+      ],
+      "moodsN": [
+        10,
+        6,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "lianur-shadows-of-the-divine-english-audiobook",
+      "title": "LIANUR: Shadows of the Divine — English Audiobook",
+      "medium": "game",
+      "game": null,
+      "composers": [
+        "Abyssal Bloom"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5767450/LIANUR_Shadows_of_the_Divine_English_Audiobook/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=LIANUR%3A+Shadows+of+the+Divine+%E2%80%94+English+Audiobook+soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5767450/1e69175d1648a1479edbfb060284d6de059a8785/capsule_231x87.jpg",
+      "notable": true,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "10-million-pixels",
+      "title": "10 Million Pixels Soundtrack",
+      "medium": "game",
+      "game": "10 Million Pixels",
+      "composers": [
+        "Justin Skomarovsky"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5606030/10_Million_Pixels_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=10+Million+Pixels+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606030/bf90ce28fd317a34abeb167a003c0207e0303af6/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Horror"
+      ],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "radioactive-the",
+      "title": "Radioactive (The Official Soundtrack)",
+      "medium": "game",
+      "game": "Radioactive (The",
+      "composers": [
+        "Mark Sheeky"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5539430/Radioactive_The_Official_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Radioactive+%28The+Official+Soundtrack%29",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5539430/cb30909f099caf37725ac3f64a2269f625b50426/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Adventure"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "hillbilly-yacht-club-fishing",
+      "title": "Hillbilly Yacht Club: Fishing Soundtrack",
+      "medium": "game",
+      "game": "Hillbilly Yacht Club: Fishing",
+      "composers": [
+        "Joe Faron"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5765470/Hillbilly_Yacht_Club_Fishing_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Hillbilly+Yacht+Club%3A+Fishing+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5765470/509ceb03fe3781001b31c9cc4332363d6609b6a5/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "railway-end",
+      "title": "Railway End Soundtrack",
+      "medium": "game",
+      "game": "Railway End",
+      "composers": [],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5766410/Railway_End_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Railway+End+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5766410/90f4ffcec168a3d079945485eda4df0860fb7351/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Point-and-click",
+        "Adventure",
+        "Indie"
+      ]
+    },
+    {
+      "id": "puzzle-sea-stars",
+      "title": "Puzzle Sea Stars Soundtrack",
+      "medium": "game",
+      "game": "Puzzle Sea Stars",
+      "composers": [],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5646140/Puzzle_Sea_Stars_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Puzzle+Sea+Stars+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5646140/cf3f82f9ddef4cb0529fd3280dd08fdb9d503bcb/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "paccarat",
+      "title": "Paccarat Soundtrack",
+      "medium": "game",
+      "game": "Paccarat",
+      "composers": [
+        "Matt Novack",
+        "Greg Martin"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5719660/Paccarat_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Paccarat+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719660/84b4a2ee6193337edc2f09c5e23f053dd13d4596/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 8,
+      "themes": [],
+      "genres": [
+        "Strategy",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "mysterious",
+        "playful",
+        "intense"
+      ],
+      "moodsN": [
+        3,
+        3,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "puzzle-seahorses",
+      "title": "Puzzle Seahorses Soundtrack",
+      "medium": "game",
+      "game": "Puzzle Seahorses",
+      "composers": [],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5645910/Puzzle_Seahorses_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Puzzle+Seahorses+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645910/d402ade729c3a3a2db6f9d8d85fee896da36a41a/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "puzzle-dinosaur-skeletons",
+      "title": "Puzzle Dinosaur Skeletons Soundtrack",
+      "medium": "game",
+      "game": "Puzzle Dinosaur Skeletons",
+      "composers": [],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5645890/Puzzle_Dinosaur_Skeletons_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Puzzle+Dinosaur+Skeletons+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645890/2bae74c52754bdd843176c2598a8aed414c4b7a8/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "puzzle-fossils",
+      "title": "Puzzle Fossils Soundtrack",
+      "medium": "game",
+      "game": "Puzzle Fossils",
+      "composers": [],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5645370/Puzzle_Fossils_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Puzzle+Fossils+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5645370/8d6df75e14ab36e55482ac6b77e7bd11fce9c60f/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "iron-rail-girls-最終列車のドライジーネ",
+      "title": "IRON RAIL GIRLS : 最終列車のドライジーネ Soundtrack",
+      "medium": "game",
+      "game": "IRON RAIL GIRLS : 最終列車のドライジーネ",
+      "composers": [
+        "森の民やむぅ"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5733610/IRON_RAIL_GIRLS_最終列車のドライジーネ_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=IRON+RAIL+GIRLS+%3A+%E6%9C%80%E7%B5%82%E5%88%97%E8%BB%8A%E3%81%AE%E3%83%89%E3%83%A9%E3%82%A4%E3%82%B8%E3%83%BC%E3%83%8D+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5733610/50809d86aefdb3da7501fa34df81600e34a82b09/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "no-entry",
+      "title": "NO ENTRY Soundtrack",
+      "medium": "game",
+      "game": "NO ENTRY",
+      "composers": [
+        "Jeistar"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5149890/NO_ENTRY_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=NO+ENTRY+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149890/394a60f0faebe95d6500b1e7edf03175bfda5ac8/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Comedy"
+      ],
+      "genres": [
+        "Simulator"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "another-eden-begins",
+      "title": "Another Eden Begins Original Soundtrack",
+      "medium": "game",
+      "game": "Another Eden Begins",
+      "composers": [],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5719570/Another_Eden_Begins_Original_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Another+Eden+Begins+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5719570/5ddf9abaf408f28f6b059c68e270d28344df6d3e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Role-playing (RPG)",
+        "Adventure"
+      ]
+    },
+    {
+      "id": "nonet-concerto-r",
+      "title": "Nonet Concerto R - Soundtrack",
+      "medium": "game",
+      "game": "Nonet Concerto R",
+      "composers": [
+        "You Takahira"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5578710/Nonet_Concerto_R_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Nonet+Concerto+R+-+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578710/0431a827e718e51e5e008be637816324a2f2b92e/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Action",
+        "Fantasy"
+      ],
+      "genres": [
+        "Shooter",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "memory-games-spring",
+      "title": "Memory Games Spring Soundtrack",
+      "medium": "game",
+      "game": "Memory Games Spring",
+      "composers": [],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5649210/Memory_Games_Spring_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Memory+Games+Spring+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5649210/5a9b59bf4bce7d91a9d733786b8846adab503151/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0
+    },
+    {
+      "id": "bank-simulator",
+      "title": "Bank Simulator Soundtrack",
+      "medium": "game",
+      "game": "Bank Simulator",
+      "composers": [
+        "Strong Bow Games"
+      ],
+      "date": "2026-12-09",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5776900/Bank_Simulator_Soundtrack/",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Bank+Simulator+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5776900/d002c5980d5bc13f4e30797e38a510b98fb2a5bf/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Business"
+      ],
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "film-tyson-fury",
+      "title": "Tyson Fury Soundtrack",
+      "medium": "film",
+      "game": "Tyson Fury",
+      "composers": [
+        "Nick Foster",
+        "Sam Thompson"
+      ],
+      "date": "2026-11-27",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1811599",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Tyson+Fury+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_nlCxz49fxDm",
+      "art": "https://yt3.googleusercontent.com/NgB4CsRz_zIV3p8Kd6zHe-NaE4_2r3f7_N0wxkY1c3VpCEn5AClpn0VzqwaPTbyifQZwuTJkEZ0i2BEqBg=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Tyson Fury (Soundtrack from the Netflix Documentary)",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "Nick Foster",
+        "Sam Thompson"
+      ],
+      "ytmPlaylistId": "OLAK5uy_n4w1yQeKjIS6XD2rzKo6Y5tejDpimUg9s",
+      "scoresN": 29,
+      "tracksN": 29,
+      "playsTotal": 1139,
+      "moods": [
+        "heroic",
+        "intense",
+        "driving"
+      ],
+      "moodsN": [
+        7,
+        7,
+        5
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "tv-p-valley",
+      "title": "P-Valley Soundtrack",
+      "medium": "tv",
+      "game": "P-Valley",
+      "composers": [],
+      "date": "2020-07-12",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/87017",
+          "seenAt": "2026-12-11T03:00:28Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=P-Valley+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_yTVMwqaCTld",
+      "art": "https://yt3.googleusercontent.com/-qfwbFmixhMLISY_0pWEAS8iNysMsEEBZKjzwkGkMUmywUSzfecDygM3u0sPCOBrx89zyW5aparICA05tg=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "P-Valley: Episode 1 & 2 (Music From the Original TV Series)",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "albumArtists": [
+        "P-Valley"
+      ],
+      "ytmPlaylistId": "OLAK5uy_l2nDyW5WpnTSclIbg1A7hS8sKOUBNcokg",
+      "scoresN": 9,
+      "tracksN": 9,
+      "playsTotal": 27750,
+      "moods": [
+        "joyful",
+        "playful",
+        "intense"
+      ],
+      "moodsN": [
+        3,
+        3,
+        2
+      ],
+      "moodsV": 2
     }
   ]
 }
