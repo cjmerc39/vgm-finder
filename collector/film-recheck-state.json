@@ -222,7 +222,8 @@
   "1282159": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1000,9 +1001,31 @@
     "vote_count": 6
    }
   },
+  "1515392": {
+   "aliases": [
+    "Pinar Ozlem Toprak"
+   ],
+   "checked": [],
+   "composers": [
+    "Pinar Toprak"
+   ],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1515392,
+    "original_title": "Bad Day",
+    "poster_path": "/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+    "release_date": "2026-12-11",
+    "title": "Bad Day",
+    "vote_count": 38
+   }
+  },
   "1518204": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Joff Bush",
     "Daniel O'Brien",
@@ -1517,7 +1540,9 @@
   },
   "1615596": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Carl-Johan Sevedag"
    ],
@@ -1554,7 +1579,9 @@
   },
   "1616687": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1586,6 +1613,28 @@
     "release_date": "2026-10-16",
     "title": "Norm: The Tale of Norm Macdonald",
     "vote_count": 7
+   }
+  },
+  "1623160": {
+   "aliases": [
+    "Fernando Velazquez"
+   ],
+   "checked": [],
+   "composers": [
+    "Fernando Vel\u00e1zquez"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     53,
+     9648
+    ],
+    "id": 1623160,
+    "original_title": "En nombre de otro",
+    "poster_path": "/fRgomFlxYExJnCfjBmsXNoQyf6q.jpg",
+    "release_date": "2026-12-11",
+    "title": "Proxies",
+    "vote_count": 10
    }
   },
   "1623256": {
@@ -2308,7 +2357,9 @@
   },
   "1757174": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2672,7 +2723,8 @@
   "1783629": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2933,6 +2985,24 @@
     "poster_path": "/ic7036z9Q1ZJWh585syxy8t9Jkj.jpg",
     "release_date": "2026-10-10",
     "title": "Angelo Pintus in Nabana",
+    "vote_count": 5
+   }
+  },
+  "1801852": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     10751,
+     10402
+    ],
+    "id": 1801852,
+    "original_title": "Fraggle Rock: A Holiday Gift",
+    "poster_path": "/5u4JvPjA7Uv4ArGtVQ5XiOGBAoq.jpg",
+    "release_date": "2026-12-03",
+    "title": "Fraggle Rock: A Holiday Gift",
     "vote_count": 5
    }
   },
@@ -3259,37 +3329,6 @@
     "vote_count": 5
    }
   },
-  "487802": {
-   "aliases": [
-    "\u0425\u0430\u043d\u0441 \u0426\u0438\u043c\u043c\u0435\u0440",
-    "\u0413\u0430\u043d\u0441 \u0426\u0456\u043c\u043c\u0435\u0440",
-    "\u0e2e\u0e32\u0e19\u0e0b\u0e4c \u0e0b\u0e34\u0e21\u0e40\u0e21\u0e2d\u0e23\u0e4c",
-    "\u0647\u0627\u0646\u0633 \u0632\u06cc\u0645\u0631",
-    "Hans Florian Zimmer",
-    "Bleeding Fingers"
-   ],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Hans Zimmer",
-    "Steven Doar",
-    "Omer Benyamin"
-   ],
-   "entry": {
-    "genre_ids": [
-     12,
-     18
-    ],
-    "id": 487802,
-    "original_title": "The Last Photograph",
-    "poster_path": "/to8YnDGzKvkxKweUI4v8iw6RMCs.jpg",
-    "release_date": "2026-09-13",
-    "title": "The Last Photograph",
-    "vote_count": 6
-   }
-  },
   "656908": {
    "aliases": [
     "\u0425\u0430\u043d\u0441 \u0426\u0438\u043c\u043c\u0435\u0440",
@@ -3401,16 +3440,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-10",
-   "deferred": 0,
-   "due": 6,
-   "found": 0,
-   "recorded": 1,
-   "searched": 6,
-   "searches": 10,
-   "tracked": 135
-  },
   {
    "date": "2026-11-11",
    "deferred": 0,
@@ -3700,6 +3729,16 @@
    "searched": 7,
    "searches": 9,
    "tracked": 170
+  },
+  {
+   "date": "2026-12-12",
+   "deferred": 0,
+   "due": 7,
+   "found": 0,
+   "recorded": 3,
+   "searched": 7,
+   "searches": 9,
+   "tracked": 172
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T03:09:54Z",
+  "updatedAt": "2026-12-12T03:10:15Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -411611,6 +411611,390 @@
         3,
         3,
         2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "night-machine",
+      "title": "Night Machine - Soundtrack",
+      "medium": "game",
+      "game": "Night Machine",
+      "composers": [
+        "Nick Penney"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5359940/Night_Machine_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Night+Machine+-+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5359940/eda2db4fcd3b662cce4a9c873c280c3a2e6fe8d8/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 15,
+      "themes": [
+        "Science fiction"
+      ],
+      "genres": [
+        "Strategy",
+        "Adventure",
+        "Indie"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "playful",
+        "mysterious",
+        "intense"
+      ],
+      "moodsN": [
+        5,
+        4,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "join-tiles",
+      "title": "JOIN tiles - Original Soundtrack",
+      "medium": "game",
+      "game": "JOIN tiles",
+      "composers": [
+        "PiKa Game Studio"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5806600/JOIN_tiles_Original_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=JOIN+tiles+-+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5806600/9b5423ac2799ecdbf4830ebf16398aff7a6909a1/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Puzzle",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "once-upon-a-shelf",
+      "title": "Once Upon a Shelf Soundtrack",
+      "medium": "game",
+      "game": "Once Upon a Shelf",
+      "composers": [
+        "Julius Rimkevičius"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5569520/Once_Upon_a_Shelf_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Once+Upon+a+Shelf+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5569520/d294def0875f27cf7b74b9e1472f1cec3efdeb79/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "cleanup-wizard",
+      "title": "Cleanup Wizard Soundtrack",
+      "medium": "game",
+      "game": "Cleanup Wizard",
+      "composers": [
+        "mort_"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5407100/Cleanup_Wizard_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Cleanup+Wizard+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5407100/fee01317b9aa92cdbead1a1f1b532503b6c5dd97/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "elven-watcher",
+      "title": "Elven Watcher Soundtrack",
+      "medium": "game",
+      "game": "Elven Watcher",
+      "composers": [
+        "Gloomy、Jeff"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5275860/Elven_Watcher_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Elven+Watcher+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275860/9a940e16b77ee18eb663833925709c2355a3e482/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "composersFrom": "steam"
+    },
+    {
+      "id": "possessed-by-fate",
+      "title": "Possessed By Fate Soundtrack",
+      "medium": "game",
+      "game": "Possessed By Fate",
+      "composers": [
+        "jnsa"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5469800/Possessed_By_Fate_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Possessed+By+Fate+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5469800/50ceb8d2b654e71e6e324fcde6e85c8921ebeb38/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 14,
+      "themes": [
+        "Fantasy",
+        "Romance"
+      ],
+      "genres": [
+        "Visual Novel"
+      ],
+      "composersFrom": "steam",
+      "moods": [
+        "hopeful",
+        "tender",
+        "intense"
+      ],
+      "moodsN": [
+        4,
+        4,
+        3
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "mirklurk-every-step-matters",
+      "title": "Mirklurk: Every Step Matters Soundtrack",
+      "medium": "game",
+      "game": "Mirklurk: Every Step Matters",
+      "composers": [
+        "Mattias Myde"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5794670/Mirklurk_Every_Step_Matters_Soundtrack/",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Mirklurk%3A+Every+Step+Matters+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5794670/0862e259da116ec99831c9320ee4ae146fafd3f1/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "themes": [
+        "Fantasy",
+        "Survival"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Indie"
+      ],
+      "composersFrom": "steam"
+    },
+    {
+      "id": "film-permafrost",
+      "title": "Permafrost Soundtrack",
+      "medium": "film",
+      "game": "Permafrost",
+      "composers": [
+        "Aeryn L."
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1625106",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Permafrost+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_eOPvfJbsIq0",
+      "art": "https://yt3.googleusercontent.com/fcC2GYAGs5YYo44ogwkWfcSS2legdWEHyod0xziqGElfOb6HB-_bkH8vhHZSnBjW4bOhbHs0dXHR28N1=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Permafrost (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "Aeryn L."
+      ],
+      "ytmPlaylistId": "OLAK5uy_mMObgjs59_kAsEykyKB9SnLqKRo6-hrcw",
+      "scoresN": 10,
+      "tracksN": 10,
+      "playsTotal": 257512,
+      "moods": [
+        "eerie",
+        "peaceful",
+        "tender"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "film-zero-a-d-the-birth-of-christ",
+      "title": "Zero A.D.: The Birth of Christ Soundtrack",
+      "medium": "film",
+      "game": "Zero A.D.: The Birth of Christ",
+      "composers": [
+        "John Debney",
+        "Angel"
+      ],
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "name": "tmdb-film",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/movie/1408207",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Zero+A.D.%3A+The+Birth+of+Christ+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_LBVTTJa9CbD",
+      "art": "https://yt3.googleusercontent.com/yR25z0dLlZ8k8TvzvJ5PcSwUYt6nSX1NrCEI1SE3Y6zyGVdlry8uX6cjhA-9oqkg0CewRrDYNG2DdH5G=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Zero A.D.: The Birth of Christ (Original Motion Picture Soundtrack)",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "composersFrom": "album",
+      "albumArtists": [
+        "John Debney",
+        "Angel"
+      ],
+      "ytmPlaylistId": "OLAK5uy_nIa0-WfRYnqQd72fUedCNU2VLN6oiht5A",
+      "scoresN": 44,
+      "tracksN": 44,
+      "playsTotal": 12869,
+      "moods": [
+        "ominous",
+        "transcendent",
+        "suspenseful"
+      ],
+      "moodsN": [
+        11,
+        9,
+        8
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "minecraft-dungeons-ultimate-additions",
+      "title": "Minecraft Dungeons: Ultimate Additions (Original Game Soundtrack)",
+      "medium": "game",
+      "game": "Minecraft",
+      "composers": [
+        "Peter Hont",
+        "Samuel Åberg",
+        "Minecraft"
+      ],
+      "date": "2021-01-01",
+      "sources": [
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_ZZ96a4enmD3",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft+Dungeons%3A+Ultimate+Additions+%28Original+Game+Soundtrack%29",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_ZZ96a4enmD3",
+      "art": "https://yt3.googleusercontent.com/ry7aEZKnjgyOn5fVrRQri9kCgGf1eRCK9cc39zOUxQ30AvpS64o95Y7xHPSc25uhv_iFdlpW43e4FkU=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_kUV0MeUoxneHslsy9KLc_PYRGS-aNkz7o",
+      "tracksN": 8,
+      "playsTotal": 248000,
+      "moods": [
+        "eerie",
+        "ominous",
+        "intense"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "it-s-minecraft-my-dudes",
+      "title": "It's Minecraft My Dudes (Original Game Soundtrack)",
+      "medium": "game",
+      "game": "Minecraft",
+      "composers": [
+        "NoToneTyrone"
+      ],
+      "date": "2021-01-01",
+      "sources": [
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_DtTEqshhNpf",
+          "seenAt": "2026-12-12T03:00:23Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=It%27s+Minecraft+My+Dudes+%28Original+Game+Soundtrack%29",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_DtTEqshhNpf",
+      "art": "https://yt3.googleusercontent.com/xoVxg_V_8VzYuq9kEsT7LOSPlUchw34s-hieWdFopZrMsjL6eDK8nthIiSfPm4I7hDC33vKs_Oq_m9XmtA=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_mIoqJoCdCa0pKUuZgAjM05b20fGN21LXY",
+      "tracksN": 1,
+      "playsTotal": 161,
+      "moods": [
+        "joyful",
+        "playful"
+      ],
+      "moodsN": [
+        1,
+        1
       ],
       "moodsV": 2
     }
