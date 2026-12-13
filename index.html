@@ -461,6 +461,7 @@ let Q = '';                                   // search text, deliberately not p
 let FMOOD = '';                               // the feed's mood from a tapped chip: session only, like the search
 let SHEET = null;                             // {id, draft} while the logging sheet is open
 let CPICK = null;                             // {rid, t, from?} save-to-playlist picker, or {create:true} from the library
+let MKIND = 'dev', MKQ = '';                   // the made-by picker: which list, and what is typed in its search
 let CSHEET = null;                            // which control sheet is open: feedsort | filters | year | libsort | plyear | plgenre | recipe | rgenre
 let RDRAFT = null;                            // {id|null, rec} while the recipe sheet is open; id set = editing
 let PLGBUCKET = 'game';                       // which medium's genre the playlists picker (plgpick) is showing
@@ -503,6 +504,22 @@ function coTier(r){
   const c = r.company.toLowerCase();
   return BIG_STUDIOS.some(b => c.includes(b)) ? 'big' : 'indie';
 }
+/* who made it: each medium filters by the makers its source names, and a
+   pick only counts while its row shows in the filters sheet */
+const MAKERS = {
+  dev:    { key: 'feedDev',    name: 'developer', plural: 'developers', of: r => r.company ? [r.company] : [] },
+  pub:    { key: 'feedPub',    name: 'publisher', plural: 'publishers', of: r => r.publisher ? [r.publisher] : [] },
+  studio: { key: 'feedStudio', name: 'studio',    plural: 'studios',    of: r => r.studios || [] },
+  net:    { key: 'feedNet',    name: 'network',   plural: 'networks',   of: r => r.networks || [] },
+};
+// a pick is one exact name, or ~text for every name containing it (Nintendo's many studios in one go)
+function makerHit(v, names){ return v[0] === '~' ? names.some(n => fold(n).includes(v.slice(1))) : names.includes(v); }
+function makerLabel(v){ return v[0] === '~' ? `any “${v.slice(1)}”` : v; }
+function makerKinds(m){ return m === 'game' ? ['dev', 'pub'] : m === 'film' ? ['studio'] : screenish(m) ? ['studio', 'net'] : []; }
+const ALBUM_PICKS = ['all', 'found', 'missing'];
+function hasAlbum(r){ return !!r.ytmAlbumUrl; }
+// the album filter only shows where some rows have no album (film and tv rows arrive with one)
+function albumSplit(m){ return R.releases.some(r => !r.retired && !hasAlbum(r) && (m === 'all' || mediumMatches(m, r))); }
 
 function blank(){ return { status:'unsorted', rating:null, liked:false, note:'', listenedOn:null, queuedOn:null, likedTracks:[] }; }
 function isBlank(e){ return e.status === 'unsorted' && e.rating == null && !e.liked && !e.note && !e.listenedOn && !(e.likedTracks || []).length; }
@@ -514,7 +531,7 @@ function isDateStr(s){ return typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.tes
    diary entry. Bumping would make a briefly-cached v3 page reject this
    state and overwrite it with a blank one, which costs the queue, the
    library, and every custom playlist. */
-function fresh(){ return { v:3, entries:{}, lastSeen:0, view:'feed', feedSort:'date', feedCo:'all', feedConsole:false, feedGenre:{ game:'all', screen:'all', all:'all' }, feedMedium:'all', feedYear:'all', libSort:'listenedOn', libLiked:false, libView:'albums', libMedium:'all', plYear:'all', plGenre:{ game:'all', screen:'all', all:'all' }, showHidden:false, cpls:[], cplLast:null, recipes:[], mixScores:true, mixLimit:30, feedScores:false, libScores:false, feedCover:false, albumSort:'album', compact:false, follows:[], feedFollow:false }; }
+function fresh(){ return { v:3, entries:{}, lastSeen:0, view:'feed', feedSort:'date', feedCo:'all', feedConsole:false, feedAlbum:'all', feedDev:'all', feedPub:'all', feedStudio:'all', feedNet:'all', feedGenre:{ game:'all', screen:'all', all:'all' }, feedMedium:'all', feedYear:'all', libSort:'listenedOn', libLiked:false, libView:'albums', libMedium:'all', plYear:'all', plGenre:{ game:'all', screen:'all', all:'all' }, showHidden:false, cpls:[], cplLast:null, recipes:[], mixScores:true, mixLimit:30, feedScores:false, libScores:false, feedCover:false, albumSort:'album', compact:false, follows:[], feedFollow:false }; }
 /* one genre vocabulary across mediums: TMDb's paired TV genres split into
    the film names, and a game's IGDB themes (Horror, Fantasy...) join its
    genres under the shared names, so a film + tv or all-mediums pick
@@ -574,6 +591,8 @@ function validateState(d){
   s.feedSort = FEED_SORTS.includes(d.feedSort) ? d.feedSort : 'date';
   s.feedCo = ['all', 'big', 'indie'].includes(d.feedCo) ? d.feedCo : 'all';
   s.feedConsole = d.feedConsole === true;
+  s.feedAlbum = ALBUM_PICKS.includes(d.feedAlbum) ? d.feedAlbum : 'all';
+  for(const k in MAKERS){ const key = MAKERS[k].key; s[key] = typeof d[key] === 'string' && d[key] ? d[key].slice(0, 120) : 'all'; }
   s.feedMedium = MEDIUMS.includes(d.feedMedium) ? d.feedMedium : 'all';
   s.feedGenre = genreState(d.feedGenre, screenish(s.feedMedium) ? 'screen' : 'game');
   s.libMedium = MEDIUMS.includes(d.libMedium) ? d.libMedium : 'all';
@@ -693,13 +712,16 @@ function setAlbumSort(k){ if(ALBUM_SORTS.includes(k)){ S.albumSort = k; save(); 
 function setFeedSort(k){ if(FEED_SORTS.includes(k)){ S.feedSort = k; save(); renderAll(); } }
 function setFeedCo(k){ if(['all', 'big', 'indie'].includes(k)){ S.feedCo = k; save(); renderAll(); } }
 function toggleFeedConsole(){ S.feedConsole = !S.feedConsole; save(); renderAll(); }
+function setFeedAlbum(k){ if(ALBUM_PICKS.includes(k)){ S.feedAlbum = k; save(); renderAll(); } }
+function setFeedMaker(kind, v){ if(MAKERS[kind]){ S[MAKERS[kind].key] = v || 'all'; save(); renderAll(); } }
 function setFeedGenre(bucket, g){
   if(bucket !== 'game' && bucket !== 'screen' && bucket !== 'all') return;
   S.feedGenre[bucket] = g || 'all';
   save(); renderAll();
 }
 function clearFeedFilters(){
-  S.feedCo = 'all'; S.feedConsole = false;
+  S.feedCo = 'all'; S.feedConsole = false; S.feedAlbum = 'all';
+  for(const k in MAKERS) S[MAKERS[k].key] = 'all';
   S.feedGenre = { game: 'all', screen: 'all', all: 'all' };
   S.feedMedium = 'all'; S.feedScores = false; S.feedCover = false; S.feedFollow = false;
   save(); renderAll();
@@ -930,7 +952,7 @@ function hit(hay, q){
 }
 function matches(r, q){
   if(!q) return true;
-  const hay = [r.title, r.albumTitle, r.game, r.company, ...(r.composers || []), E(r.id).note]
+  const hay = [r.title, r.albumTitle, r.game, r.company, r.publisher, ...(r.studios || []), ...(r.networks || []), ...(r.composers || []), E(r.id).note]
     .filter(Boolean).join(' ');
   return hit(hay, q);
 }
@@ -954,6 +976,11 @@ function feedRows(anyYear){
   let rows = sorted().filter(r => !r.retired && E(r.id).status !== 'hidden');
   const m = feedMediumEff();
   if(m !== 'all') rows = rows.filter(r => mediumMatches(m, r));
+  if(S.feedAlbum !== 'all' && albumSplit(m)) rows = rows.filter(r => hasAlbum(r) === (S.feedAlbum === 'found'));
+  for(const k of makerKinds(m)){
+    const v = S[MAKERS[k].key];
+    if(v !== 'all') rows = rows.filter(r => makerHit(v, MAKERS[k].of(r)));
+  }
   if(m === 'game'){
     // scope, console, and the game genre live and die with the games medium
     if(S.feedCo !== 'all') rows = rows.filter(r => coTier(r) === S.feedCo);
@@ -1593,6 +1620,8 @@ function feedFilterBits(){
   } else if(m === 'all' && S.feedGenre.all !== 'all'){
     bits.push(S.feedGenre.all.toLowerCase());
   }
+  if(S.feedAlbum !== 'all' && albumSplit(m)) bits.push(S.feedAlbum === 'found' ? 'album found' : 'no album');
+  for(const k of makerKinds(m)) if(S[MAKERS[k].key] !== 'all') bits.push(makerLabel(S[MAKERS[k].key]));
   if(S.feedCover) bits.push('album covers');
   if(S.feedFollow && S.follows.length) bits.push('following');
   return bits;
@@ -1669,6 +1698,35 @@ function genreCounts(medium, sel){
   const names = Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 40);
   if(sel && sel !== 'all' && !names.includes(sel)) names.push(sel);
   return names.map(n => [n, counts[n] || 0]);
+}
+
+function makerCounts(kind, medium, any){
+  // with any (a ~text pick): how many rows it reaches, else [name, rows] most first
+  const counts = {};
+  let reach = 0;
+  for(const r of R.releases){
+    if(r.retired || !(medium === 'all' || mediumMatches(medium, r))) continue;
+    if(any){ reach += makerHit(any, MAKERS[kind].of(r)); continue; }
+    for(const n of MAKERS[kind].of(r)) counts[n] = (counts[n] || 0) + 1;
+  }
+  if(any) return reach;
+  return Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).map(n => [n, counts[n]]);
+}
+const MAKER_CAP = 150;
+function makerListHtml(){
+  const sel = S[MAKERS[MKIND].key], q = fold(MKQ.trim());
+  let list = makerCounts(MKIND, feedMediumEff());
+  if(q) list = list.filter(([n]) => fold(n).includes(q));
+  const anyRow = q && list.length > 1
+    ? shPickRow('shmk', '~' + q, `any “${q}”`, `${makerCounts(MKIND, feedMediumEff(), '~' + q)}${sel === '~' + q ? ' ✓' : ''}`) : '';
+  const more = list.length - MAKER_CAP;
+  list = list.slice(0, MAKER_CAP);
+  if(sel !== 'all' && sel[0] !== '~' && !q && !list.some(([n]) => n === sel)) list.unshift([sel, 0]);  // the current pick stays reachable
+  return (q ? anyRow : shPickRow('shmk', 'all', 'all', sel === 'all' ? '✓' : '') +
+      (sel[0] === '~' ? shPickRow('shmk', sel, makerLabel(sel), `${makerCounts(MKIND, feedMediumEff(), sel)} ✓`) : '')) +
+    list.map(([n, c]) => shPickRow('shmk', n, n, `${c}${sel === n ? ' ✓' : ''}`)).join('') +
+    (more > 0 ? `<div class="shnote">${more} more · type to narrow</div>` : '') +
+    (!list.length ? `<div class="shnote">${q ? 'no match' : 'none listed yet'}</div>` : '');
 }
 
 function plYearList(){
@@ -1888,7 +1946,10 @@ function expandedHtml(r, e){
   const info = [];
   if(r.game) info.push([mediumNoun(r), followBtnHtml('word', r.game)]);
   if((r.composers || []).length) info.push(['composer', r.composers.map(c => followBtnHtml('composer', c)).join(', ')]);
-  if(r.company) info.push(['studio', esc(r.company)]);
+  if(r.company) info.push(['developer', esc(r.company)]);
+  if(r.publisher && r.publisher !== r.company) info.push(['publisher', esc(r.publisher)]);
+  if((r.networks || []).length) info.push([r.networks.length > 1 ? 'networks' : 'network', esc(r.networks.join(', '))]);
+  if((r.studios || []).length) info.push([r.studios.length > 1 ? 'studios' : 'studio', esc(r.studios.join(', '))]);
   if(r.date) info.push(['released', esc(fmtDate(r.date))]);
   if(e.listenedOn) info.push(['heard on', esc(fmtDate(e.listenedOn))]);
   const moods = moodChipsHtml(r);
@@ -2024,6 +2085,7 @@ function pageKey(){
   // reset paging or throw the scroll position back to the top
   return [S.view, S.libView, S.feedSort, S.feedCo, S.feedConsole,
           S.feedGenre.game, S.feedGenre.screen, S.feedGenre.all, S.feedMedium, S.feedCover, S.feedFollow, S.feedYear,
+          S.feedAlbum, S.feedDev, S.feedPub, S.feedStudio, S.feedNet,
           S.libSort, S.libLiked, S.libMedium, Q.trim(), FMOOD].join('\n');
 }
 function pageSlice(list){
@@ -2232,6 +2294,12 @@ function csheetHtml(){
     body = `<button class="shrow" id="shback"><span class="shl">‹ filters</span></button>` +
       shPickRow('shgenre', 'all', 'all', sel === 'all' ? '✓' : '') +
       genreCounts(mode, sel).map(([g, n]) => shPickRow('shgenre', g, g.toLowerCase(), `${n}${sel === g ? ' ✓' : ''}`)).join('');
+  } else if(CSHEET === 'fmaker'){
+    // a long list: a search box narrows it, typing only redraws the list below
+    label = MAKERS[MKIND].name[0].toUpperCase() + MAKERS[MKIND].name.slice(1);
+    body = `<button class="shrow" id="shback"><span class="shl">‹ filters</span></button>` +
+      `<input id="shmq" type="search" placeholder="search ${MAKERS[MKIND].plural}" maxlength="60" autocomplete="off" value="${esc(MKQ)}" aria-label="Search ${MAKERS[MKIND].plural}">` +
+      `<div id="shmlist">${makerListHtml()}</div>`;
   } else if(CSHEET === 'recipe'){
     // every rule is a segment, a toggle row, or a typed field; the genre
     // list gets its own sheet; the count at the top follows every change
@@ -2369,6 +2437,18 @@ function csheetHtml(){
     } else {
       body += scoresRow + genreRow(S.feedGenre.all);  // mode all: scores only touches film and tv; the genre spans every medium
     }
+    if(albumSplit(mode))
+      body += `<div class="slab">Album</div><div class="shseg">` +
+        seg('shalb', 'all', 'all', S.feedAlbum === 'all') +
+        seg('shalb', 'found', 'found', S.feedAlbum === 'found') +
+        seg('shalb', 'missing', 'not found', S.feedAlbum === 'missing') + `</div>`;
+    const kinds = makerKinds(mode);
+    if(kinds.length)
+      body += `<div class="slab">Made by</div>` + kinds.map(k => {
+        const sel = S[MAKERS[k].key];
+        return `<button class="shrow" data-shmkrow="${k}"><span class="shl">${MAKERS[k].name} · ${esc(sel === 'all' ? 'all' : makerLabel(sel))}</span>` +
+          `<span class="shr">▸</span></button>`;
+      }).join('');
     body += `<button class="shrow" id="shcover" aria-pressed="${S.feedCover}">` +
       `<span class="shl">album covers only</span><span class="shr">${S.feedCover ? '✓' : ''}</span></button>` +
       followRowsHtml() + compactRowHtml();
@@ -2621,10 +2701,16 @@ sheetwrap.addEventListener('click', e => {
   if(CSHEET){
     if(e.target.id === 'scrim' || e.target.closest('#shdone') || e.target.closest('#shback')){
       // a picker goes back to the sheet that opened it; anything else closes
-      CSHEET = CSHEET === 'fgenre' || CSHEET === 'follows' ? 'filters' : CSHEET === 'plgpick' ? 'plgenre' : null;
+      CSHEET = CSHEET === 'fgenre' || CSHEET === 'follows' || CSHEET === 'fmaker' ? 'filters' : CSHEET === 'plgpick' ? 'plgenre' : null;
       renderSheet(); return;
     }
     if(e.target.closest('#shgenrerow')){ CSHEET = 'fgenre'; renderSheet(); return; }
+    const mkr = e.target.closest('[data-shmkrow]');
+    if(mkr && MAKERS[mkr.dataset.shmkrow]){ MKIND = mkr.dataset.shmkrow; MKQ = ''; CSHEET = 'fmaker'; renderSheet(); return; }
+    const mk = e.target.closest('[data-shmk]');
+    if(mk){ CSHEET = 'filters'; setFeedMaker(MKIND, mk.dataset.shmk); return; }  // a pick returns to the filters
+    const alb = e.target.closest('[data-shalb]');
+    if(alb){ setFeedAlbum(alb.dataset.shalb); return; }
     const pr = e.target.closest('[data-shplgrow]');
     if(pr){ PLGBUCKET = pr.dataset.shplgrow === 'screen' ? 'screen' : 'game'; CSHEET = 'plgpick'; renderSheet(); return; }
     if(e.target.closest('#shscores')){ toggleFeedScores(); return; }
@@ -2714,6 +2800,12 @@ sheetwrap.addEventListener('click', e => {
   if(star){ SHEET.draft.rating = parseFloat(star.dataset.r); renderSheet(); }
 });
 sheetwrap.addEventListener('input', e => {
+  if(CSHEET === 'fmaker' && e.target.id === 'shmq'){
+    MKQ = e.target.value;
+    const list = document.getElementById('shmlist');
+    if(list) list.innerHTML = makerListHtml();
+    return;
+  }
   if(RDRAFT && CSHEET === 'recipe'){
     const rc = RDRAFT.rec, id = e.target.id;
     if(id === 'rc-name') rc.name = e.target.value.slice(0, 80);
@@ -2755,7 +2847,7 @@ window.addEventListener('keydown', e => {
   if(e.key !== 'Escape') return;
   if(CSHEET === 'rgenre' || CSHEET === 'rmood'){ CSHEET = 'recipe'; renderSheet(); }
   else if(CSHEET === 'recipe') recipeCancel();
-  else if(CSHEET === 'fgenre' || CSHEET === 'follows'){ CSHEET = 'filters'; renderSheet(); }
+  else if(CSHEET === 'fgenre' || CSHEET === 'follows' || CSHEET === 'fmaker'){ CSHEET = 'filters'; renderSheet(); }
   else if(CSHEET === 'plgpick'){ CSHEET = 'plgenre'; renderSheet(); }
   else if(CSHEET){ CSHEET = null; renderSheet(); }
   else if(CPICK){ CPICK = null; renderSheet(); }

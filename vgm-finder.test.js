@@ -2045,5 +2045,83 @@ const { w, d, errors } = makeDom(okFetch(FIXTURE),
   assert(fq('#colophon').textContent.includes('collected daily') && !fq('#colophon').textContent.includes('6am'), 'the footer promises no hour the scheduler doesn\'t keep');
   assert(fx.errors.length === 0, 'the new features stay clean' + (fx.errors.length ? ' -> ' + fx.errors.join(' | ') : ''));
 
+
+  // ---------- album found + made by ----------
+  const mkRow = (id, medium, extra) => Object.assign({ id, title: id + ' Soundtrack', game: id, medium, composers: [], date: '2026-07-01',
+    sources: [{ name: 'x', type: 'catalog', url: 'https://x/' + id, seenAt: '2026-07-01T10:00:00Z' }],
+    ytmSearchUrl: 'https://music.youtube.com/search?q=' + id, ytmAlbumUrl: 'https://music.youtube.com/browse/MPREb_' + id, art: null, notable: true }, extra);
+  const MK_FIX = { updatedAt: '2026-07-28T10:00:00Z', releases: [
+    mkRow('celeste', 'game', { company: 'Maddy Makes Games', publisher: 'Maddy Makes Games' }),
+    mkRow('dredge', 'game', { company: 'Black Salt Games', publisher: 'Team17', ytmAlbumUrl: null }),
+    mkRow('overcooked', 'game', { company: 'Ghost Town Games', publisher: 'Team17' }),
+    mkRow('mystery', 'game', { ytmAlbumUrl: null }),
+    mkRow('film-dune', 'film', { studios: ['Legendary Pictures', 'Villeneuve Films'] }),
+    mkRow('film-godzilla', 'film', { studios: ['Legendary Pictures'] }),
+    mkRow('tv-severance', 'tv', { studios: ['Red Hour'], networks: ['Apple TV+'] }),
+    mkRow('tv-mythic', 'tv', { studios: ['Ubisoft Film & Television'], networks: ['Apple TV+'] }),
+    mkRow('tv-succession', 'tv', { studios: ['Gary Sanchez Productions'], networks: ['HBO'] }),
+  ] };
+  const mk = makeDom(okFetch(MK_FIX), { v: 3, entries: {}, lastSeen: T('2026-08-20T00:00:00Z'), feedDev: 7, feedAlbum: 'nope' });
+  await sleep(120);
+  const mkq = (sel) => mk.d.querySelector('#sheetwrap ' + sel);
+  const mkIds = () => [...mk.d.querySelectorAll('#list .row:not(.ghost)')].map(r => r.dataset.id).sort().join();
+  const mkStored = () => JSON.parse(mk.w.localStorage.getItem('vgm-v1'));
+  const mkChip = () => mk.d.querySelector('#c-filters').textContent;
+  assert(mk.errors.length === 0 && mkStored().feedDev === 'all' && mkStored().feedAlbum === 'all', 'bad stored picks fall back to all');
+  mk.d.querySelector('#c-filters').click();
+  assert(mkq('[data-shalb]') !== null && mkq('[data-shmkrow]') === null, 'all mediums: the album filter shows, made by waits for a medium');
+  mkq('[data-shalb="missing"]').click(); await sleep(20);
+  assert(mkIds() === 'dredge,mystery' && mkChip() === 'filters · no album', 'not found keeps the rows with no album, across mediums');
+  mkq('[data-shalb="found"]').click(); await sleep(20);
+  assert(mkIds().split(',').length === 7 && !mkIds().includes('dredge') && mkStored().feedAlbum === 'found', 'found keeps every row with an album');
+  mkq('[data-shmed="game"]').click(); await sleep(20);
+  assert(mkIds() === 'celeste,overcooked' && mkq('[data-shmkrow="dev"]') && mkq('[data-shmkrow="pub"]') && !mkq('[data-shmkrow="studio"]'),
+    'games: the album pick carries over, made by offers developer and publisher');
+  mkq('[data-shalb="all"]').click(); await sleep(20);
+  mkq('[data-shmkrow="pub"]').click(); await sleep(20);
+  const mkPk = () => [...mk.d.querySelectorAll('#sheetwrap [data-shmk]')].map(b => b.dataset.shmk + ':' + b.querySelector('.shr').textContent);
+  assert(mkq('#shmq') !== null && mkPk().join() === 'all:✓,Team17:2,Maddy Makes Games:1', 'the publisher list counts games, most first');
+  const mkBox = mkq('#shmq');
+  let mkBox2;
+  mkBox.value = 'team'; mkBox.dispatchEvent(new mk.w.Event('input', { bubbles: true })); await sleep(20);
+  assert(mkq('#shmq') === mkBox && mkPk().join() === 'Team17:2', 'typing narrows the list and keeps the search box');
+  mkBox.value = 'E'; mkBox.dispatchEvent(new mk.w.Event('input', { bubbles: true })); await sleep(20);
+  assert(mkPk()[0] === '~e:3' && mkPk().length === 3, 'with more than one match, the first row picks every name containing the text');
+  mkq('[data-shmk="~e"]').click(); await sleep(20);
+  assert(mkIds() === 'celeste,dredge,overcooked' && mkChip() === 'filters · games, any “e”', 'an any-match pick reaches every row it names, case and accents folded');
+  mkq('[data-shmkrow="pub"]').click(); await sleep(20);
+  assert(mkPk().slice(0, 2).join() === 'all:,~e:3 ✓', 'the any-match pick stays listed and ticked');
+  mkBox2 = mkq('#shmq'); mkBox2.value = 'team'; mkBox2.dispatchEvent(new mk.w.Event('input', { bubbles: true })); await sleep(20);
+  mkq('[data-shmk="Team17"]').click(); await sleep(20);
+  assert(mkq('[data-shmkrow="pub"]').textContent.includes('publisher · Team17') && mkIds() === 'dredge,overcooked'
+    && mkChip() === 'filters · games, Team17', 'a pick returns to the filters and narrows the feed');
+  mkq('[data-shmkrow="dev"]').click(); await sleep(20);
+  mkq('[data-shmk="Ghost Town Games"]').click(); await sleep(20);
+  assert(mkIds() === 'overcooked', 'developer and publisher combine');
+  mkq('[data-shmed="screen"]').click(); await sleep(20);
+  assert(mkIds().split(',').length === 5 && !mkq('[data-shalb]') && mkq('[data-shmkrow="studio"]') && mkq('[data-shmkrow="net"]'),
+    'film + tv: game picks rest, no album filter (every row has one), studio and network rows');
+  mkq('[data-shmkrow="net"]').click(); await sleep(20);
+  mkq('[data-shmk="Apple TV+"]').click(); await sleep(20);
+  assert(mkIds() === 'tv-mythic,tv-severance', 'a network keeps its shows');
+  mkq('[data-shsub="film"]').click(); await sleep(20);
+  assert(mkIds() === 'film-dune,film-godzilla' && !mkq('[data-shmkrow="net"]'), 'films: the network pick rests, only studio offered');
+  mkq('[data-shmkrow="studio"]').click(); await sleep(20);
+  mkq('[data-shmk="Legendary Pictures"]').click(); await sleep(20);
+  assert(mkIds() === 'film-dune,film-godzilla' && mkStored().feedStudio === 'Legendary Pictures', 'a studio matches any of a film\'s studios');
+  mkq('#shclear').click(); await sleep(20);
+  assert(['feedDev', 'feedPub', 'feedStudio', 'feedNet'].every(k => mkStored()[k] === 'all') && mkStored().feedAlbum === 'all'
+    && mkIds().split(',').length === 9, 'clear resets the album and every made-by pick');
+  mk.d.querySelector('#q').value = 'team17'; mk.d.querySelector('#q').dispatchEvent(new mk.w.Event('input', { bubbles: true })); await sleep(250);
+  assert(mkIds() === 'dredge,overcooked', 'search finds a publisher');
+  mk.d.querySelector('#q').value = ''; mk.d.querySelector('#q').dispatchEvent(new mk.w.Event('input', { bubbles: true })); await sleep(250);
+  mk.w.eval(`CSHEET = null; renderSheet(); toggleExpand('dredge')`); await sleep(20);
+  const mkDx = mk.d.querySelector('#list .row[data-id="dredge"] .rx').textContent;
+  assert(mkDx.includes('developer') && mkDx.includes('Black Salt Games') && mkDx.includes('publisher') && mkDx.includes('Team17'), 'a game lists developer and publisher');
+  mk.w.eval(`EXPANDED = null; toggleExpand('tv-severance')`); await sleep(20);
+  const mkTx = mk.d.querySelector('#list .row[data-id="tv-severance"] .rx').textContent;
+  assert(mkTx.includes('network') && mkTx.includes('Apple TV+') && mkTx.includes('studio') && mkTx.includes('Red Hour'), 'a show lists network and studio');
+  assert(mk.errors.length === 0, 'the made-by filters stay clean' + (mk.errors.length ? ' -> ' + mk.errors.join(' | ') : ''));
+
   console.log(process.exitCode ? '\nSUITE FAILED' : '\nall green');
 })();
