@@ -25,10 +25,22 @@ plus a year-jump picker and a back-to-top control.
 
 | source | what it is | filter |
 | --- | --- | --- |
-| Steam Soundtracks | catalog: every album shipped on Steam | newest 25, released only |
+| Steam Soundtracks | catalog: every album shipped on Steam | newest 25, released only, joins once it matches a YT Music album |
 | IGDB + YT Music | catalog: notable game releases that have a real album | last 14 days, hypes ≥ 5, strict album match |
 | TMDb film + YT Music | catalog: film scores with a real album | last 14 days, 5+ votes, composer-vouched match |
 | TMDb TV + YT Music | catalog: one row per season score album | last 60 days, 10+ votes, composer-vouched match |
+
+Steam sells far more soundtracks than ever reach YT Music, so a Steam item
+joins the catalog only once the resolver's strict matcher finds its album
+(the exact title, then the within match, and never an album another row
+wears). Until then it waits in `collector/steam-waiting.json` with what
+merge needs (title, store link, release date, game, header art), the day
+it was first seen and the checks done. It is searched again 1, 3, 7, 14,
+30, 60 and 90 days after its Steam release date, newest first, at most 40
+searches a run; after the 90-day check it is dropped and named in the run
+log. A match joins as a normal row dated by Steam and first seen the day it
+was found, so the app shows it as NEW. Steam rows added before the gate
+(2026-12-13) stay: the diary keys ratings, listens and ♥s by row id.
 
 The editorial and community feeds were dropped at CJ's request because
 their headline rows had no album to play: r/gamemusic (2026-07-28),

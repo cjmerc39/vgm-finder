@@ -9,6 +9,10 @@ the Liked-songs view, the Playlists builder in Library, and
 (The year recap, follows, in-app previews and compact rows shipped
 2026-11-01; see "Recap, follows and previews" in the README.)
 
+(The Steam intake gate shipped 2026-12-13: Steam soundtracks join only once
+they match a YT Music album and wait in `collector/steam-waiting.json`
+until then; see the README.)
+
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once
 wanted: personal state already keys by stable release ids.

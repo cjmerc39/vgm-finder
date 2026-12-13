@@ -31,6 +31,9 @@ IGDB_HYPES_MIN = 5
 IGDB_LIMIT = 25
 RESOLVE_WINDOW_DAYS = 60
 RESOLVE_CAP = 40
+STEAM_RECHECK_DAYS = (1, 3, 7, 14, 30, 60, 90)  # a Steam soundtrack with no YT Music album is searched again at these ages
+STEAM_WAIT_SEARCH_CAP = 40   # YouTube Music searches the Steam waiting list may spend in one run
+STEAM_WAIT_RUNS_KEPT = 30    # recent runs kept to say how often the cap binds
 
 
 def fetch_feed(url):
@@ -2246,7 +2249,7 @@ SOURCES = [
     {"name": "steam", "type": "catalog",
      "url": "https://store.steampowered.com/search/results/"
             "?query&start=0&count=25&category1=990&sort_by=Released_DESC&infinite=1&l=english&cc=US",
-     "parse": parse_steam},
+     "parse": parse_steam, "gate": True},  # joins only once it matches an album: steam_gate
     {"name": "igdb", "type": "catalog", "url": IGDB_URL, "parse": parse_igdb},
     # film and TV: TMDb plays the role IGDB plays; a missing TMDB_API_KEY
     # warns and skips these two while everything else still runs
@@ -2503,6 +2506,101 @@ def merge(releases, items, source, seen_at):
     return added, merged
 
 
+def _steam_known(releases, it):
+    """The Steam item already has a row: its store link is a source, or its
+    id or numeral-folded name is worn by a live game row."""
+    slug, fold = slugify(it["title"]), _numfold(normalize_title(it["title"]))
+    for r in releases:
+        if r.get("retired") or _medium(r) != "game":
+            continue
+        if r["id"] == slug or any(s.get("url") == it["url"] for s in r.get("sources") or []):
+            return True
+        if _numfold(normalize_title(r["title"])) == fold:
+            return True
+    return False
+
+
+def steam_album_hit(it, resolve, claimed):
+    """The strict resolver match for one Steam soundtrack, or None: the
+    exact-title match, then the within match, and never an album some row
+    already wears."""
+    norm = normalize_title(it["title"])
+    year = int(it["date"][:4]) if (it.get("date") or "")[:4].isdigit() else None
+    results = resolve(_query(it["title"]))
+    hit = _match_album(results, norm, year=year) or _match_album_within(results, norm)
+    return hit if hit and hit["url"] not in claimed else None
+
+
+def steam_gate(items, releases, resolve, state, now, cap=STEAM_WAIT_SEARCH_CAP, log=print):
+    """Steam lists every soundtrack it sells, most of them never reach YT
+    Music, so a Steam item joins the catalog only once it matches an album.
+    Items that already have a row pass straight to merge. The rest wait in
+    `state` (steam-waiting.json) and are searched at 1, 3, 7, 14, 30, 60 and
+    90 days after their Steam release date, newest first, at most `cap`
+    searches a run; after the last check an item is dropped and named in the
+    log. A match comes back as an item carrying its album, so merge adds it
+    as a normal row first seen today, which the app shows as NEW. Returns
+    the items to merge."""
+    waiting = state.setdefault("items", {})
+    runs = state.setdefault("runs", [])
+    today = now.date()
+    out, new = [], 0
+    for it in items:
+        if _steam_known(releases, it):
+            out.append(it)
+            waiting.pop(it["url"], None)
+        elif it["url"] not in waiting and it.get("date"):
+            waiting[it["url"]] = {**{k: it.get(k) for k in ("title", "url", "date", "game", "art")},
+                                  "firstSeen": today.isoformat(), "checked": []}
+            new += 1
+
+    def age(w):
+        return (today - datetime.fromisoformat(w["date"]).date()).days
+
+    def milestones(w):
+        return [m for m in STEAM_RECHECK_DAYS if m not in w["checked"] and age(w) >= m]
+    due = sorted((u for u, w in waiting.items() if milestones(w)),
+                 key=lambda u: (waiting[u]["date"], u), reverse=True)
+    claimed = claimed_albums(releases)
+    searched = found = 0
+    dropped = []
+    for u in due:
+        if searched >= cap:
+            break
+        searched += 1
+        w = waiting[u]
+        try:
+            hit = steam_album_hit(w, resolve, claimed)
+        except Exception:
+            continue  # transient: still due on the next run
+        if hit:
+            claimed.add(hit["url"])
+            item = {k: w.get(k) for k in ("title", "url", "date", "game")}
+            item.update(ytmAlbumUrl=hit["url"], art=hit["art"] or w.get("art"), composers=hit["composers"])
+            if normalize_title(hit["title"]) != normalize_title(w["title"]):
+                item["albumTitle"] = hit["title"]
+            out.append(item)
+            del waiting[u]
+            found += 1
+            continue
+        w["checked"] = sorted(set(w["checked"]) | {m for m in STEAM_RECHECK_DAYS if age(w) >= m})
+        if STEAM_RECHECK_DAYS[-1] in w["checked"]:
+            dropped.append(w["title"])
+            del waiting[u]
+    deferred = len(due) - searched
+    runs.append({"date": today.isoformat(), "new": new, "waiting": len(waiting), "due": len(due),
+                 "searched": searched, "found": found, "dropped": len(dropped), "deferred": deferred})
+    del runs[:-STEAM_WAIT_RUNS_KEPT]
+    bound = sum(1 for r in runs if r.get("deferred"))
+    log(f"steam waiting list: {new} new, {len(waiting)} waiting; {len(due)} due at "
+        f"{'/'.join(str(m) for m in STEAM_RECHECK_DAYS)} days, {searched} searched of {cap}, {found} found, "
+        f"{deferred} left for the next run by the cap; the cap bound on {bound} of the last {len(runs)} runs")
+    if dropped:
+        log(f"steam waiting list: {len(dropped)} dropped after the {STEAM_RECHECK_DAYS[-1]}-day check with no album: "
+            + "; ".join(dropped))
+    return out
+
+
 def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP):
     """Fill ytmAlbumUrl for recent rows that lack one, with the same strict
     matcher. Bounded per run; unresolved rows retry until they age out."""
@@ -2666,6 +2764,16 @@ def load_recheck_state(path):
     return {"films": {}, "runs": []}
 
 
+def load_steam_waiting(path):
+    try:
+        d = json.loads(Path(path).read_text(encoding="utf-8"))
+        if isinstance(d, dict):
+            return {"items": dict(d.get("items") or {}), "runs": list(d.get("runs") or [])}
+    except (OSError, ValueError):
+        pass
+    return {"items": {}, "runs": []}
+
+
 def load_data(path):
     try:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -2678,7 +2786,7 @@ def load_data(path):
 
 def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
         itunes_fn=catalog_tracks, data_path=DATA_PATH, now=None, date_fn=album_release_date,
-        window_path=None, recheck_path=None):
+        window_path=None, recheck_path=None, waiting_path=None):
     now = now or datetime.now(timezone.utc)
     seen_at = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     data = load_data(data_path)
@@ -2694,6 +2802,9 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
     recheck_path = Path(recheck_path) if recheck_path else collector_dir / "film-recheck-state.json"
     recheck_state = load_recheck_state(recheck_path)
     recheck_before = json.dumps(recheck_state, sort_keys=True)
+    waiting_path = Path(waiting_path) if waiting_path else collector_dir / "steam-waiting.json"
+    waiting_state = load_steam_waiting(waiting_path)
+    waiting_before = json.dumps(waiting_state, sort_keys=True)
     have = {screen_tmdb_id(r) for r in releases
             if r.get("medium") == "film" and r.get("ytmAlbumUrl") and not r.get("retired")} - {None}
     ok = 0
@@ -2706,6 +2817,8 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
             if source.get("recheck"):
                 extra.update(state=recheck_state, now=now, have=have)
             items = source["parse"](fetch_fn(source["url"]), resolve_fn, **extra)
+            if source.get("gate"):
+                items = steam_gate(items, releases, resolve_fn, waiting_state, now)
             added, merged = merge(releases, items, source, seen_at)
             print(f"{source['name']}: {len(items)} items -> {added} new, {merged} merged")
             ok += 1
@@ -2714,6 +2827,10 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
     if json.dumps(window_state, sort_keys=True) != window_before:
         window_path.parent.mkdir(parents=True, exist_ok=True)
         window_path.write_text(json.dumps(window_state, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    if json.dumps(waiting_state, sort_keys=True) != waiting_before:
+        waiting_path.parent.mkdir(parents=True, exist_ok=True)
+        waiting_path.write_text(json.dumps(waiting_state, indent=1, sort_keys=True, ensure_ascii=False) + "\n",
+                                encoding="utf-8")
     if json.dumps(recheck_state, sort_keys=True) != recheck_before:
         recheck_path.parent.mkdir(parents=True, exist_ok=True)
         recheck_path.write_text(json.dumps(recheck_state, indent=1, sort_keys=True) + "\n", encoding="utf-8")

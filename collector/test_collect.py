@@ -781,23 +781,24 @@ def test_new_entry_shape_matches_schema():
 
 def test_run_collects_all_sources_and_is_stable(tmp_path, monkeypatch):
     monkeypatch.setattr(collect, "TRACKS_CAP", 100)  # settle every row in run one
-    data_path = tmp_path / "releases.json"
+    data_path, waiting_path = tmp_path / "releases.json", tmp_path / "steam-waiting.json"
     assert collect.run(fetch_fn=fixture_fetch, resolve_fn=fake_resolve, album_fn=no_album, itunes_fn=no_itunes,
-                       data_path=data_path, now=NOW) == 0
+                       data_path=data_path, now=NOW, waiting_path=waiting_path) == 0
     data = json.loads(data_path.read_text(encoding="utf-8"))
     assert data["updatedAt"] == SEEN
-    assert len(data["releases"]) == 28  # 25 steam + 3 igdb, no cross-source collisions (nowplaying, blipblop and vgmo dropped)
+    # the 25 steam items have no album in the YTM fixture, so they wait instead of joining
+    assert len(data["releases"]) == 3
     igdb_rows = [r for r in data["releases"] if r["sources"][0]["name"] == "igdb"]
     assert len(igdb_rows) == 3
     assert all(r["ytmAlbumUrl"] and r["game"] and r["composers"] and r["art"] for r in igdb_rows)
-    steam_rows = [r for r in data["releases"] if r["sources"][0]["name"] == "steam"]
-    assert all(r["art"] for r in steam_rows)  # every steam row derives header art
+    waiting = json.loads(waiting_path.read_text(encoding="utf-8"))
+    assert len(waiting["items"]) == 25 and all(w["art"] and w["date"] for w in waiting["items"].values())
 
-    # a second run over identical feeds must not rewrite the file
+    # a second run over identical feeds must not rewrite the catalog
     first = data_path.read_text(encoding="utf-8")
     later = datetime(2026, 7, 29, 10, 0, 0, tzinfo=timezone.utc)
     assert collect.run(fetch_fn=fixture_fetch, resolve_fn=fake_resolve, album_fn=no_album, itunes_fn=no_itunes,
-                       data_path=data_path, now=later) == 0
+                       data_path=data_path, now=later, waiting_path=waiting_path) == 0
     assert data_path.read_text(encoding="utf-8") == first
 
 
@@ -808,7 +809,7 @@ def test_run_survives_one_source_failing(tmp_path, capsys):
         return fixture_fetch(url)
     data_path = tmp_path / "releases.json"
     assert collect.run(fetch_fn=flaky, resolve_fn=fake_resolve, album_fn=no_album, itunes_fn=no_itunes,
-                       data_path=data_path, now=NOW) == 0
+                       data_path=data_path, now=NOW, waiting_path=tmp_path / "w.json") == 0
     out = capsys.readouterr().out
     assert "::warning::steam failed" in out
     assert len(json.loads(data_path.read_text(encoding="utf-8"))["releases"]) == 3
