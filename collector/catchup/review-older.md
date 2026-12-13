@@ -12,7 +12,7 @@ Nothing is applied. The rule: the album's words in order, less platform and labe
 | half-life-2 | Half-Life 2 Soundtrack | 2004-11-16 | Half-Life 2 | Valve | 2020 | 43 | 5,083,000 | developer/publisher | 43 |
 | lost-in-play (rejected earlier) | Lost in Play Soundtrack | 2022-10-24 | Lost in Play (Original Soundtrack) | Naor Hazan | 2022 | 10 | 329 | composer | 50 |
 | dead-space-2 | Dead Space 2 Soundtrack | 2011-01-25 | Dead Space 2 | Jason Graves, EA Games Soundtrack | 2011 | 14 | 158,300 | composer | 14 |
-| the-legend-of-zelda-breath-of-the-wild | The Legend of Zelda: Breath of the Wild Soundtrack | 2017-03-03 | The Legend of Zelda: Breath of the Wild (Original Soundtrack)「ゼルダの伝説 ブレス オブ ザ ワイルド（オリジナル・サウンドトラック）」 | maats, Manaka Kataoka, Yasuaki Iwata | 2026 | 15 | 186,800 | composer | 24 |
+| the-legend-of-zelda-breath-of-the-wild (rejected earlier) | The Legend of Zelda: Breath of the Wild Soundtrack | 2017-03-03 | The Legend of Zelda: Breath of the Wild (Original Soundtrack)「ゼルダの伝説 ブレス オブ ザ ワイルド（オリジナル・サウンドトラック）」 | maats, Manaka Kataoka, Yasuaki Iwata | 2026 | 15 | 186,800 | composer | 24 |
 | dead-space-3 | Dead Space 3 Soundtrack | 2013-02-05 | Dead Space 3 | EA Games Soundtrack, James Hannigan, Jason Graves | 2013 | 21 | 201,900 | composer | 21 |
 | oxenfree | Oxenfree - OST | 2016-01-14 | Oxenfree | scntfc | 2016 | 21 | 412,100 | composer | 21 |
 | the-banner-saga | The Banner Saga - Soundtrack | 2014-01-14 | The Banner Saga | Austin Wintory | 2014 | 29 | 658,800 | composer | 29 |
