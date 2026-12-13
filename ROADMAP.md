@@ -18,7 +18,9 @@ dry-run review was signed off with 14 rejections. A row with an Apple
 tracklist takes an album only when every track title is kept. A looser
 rule for pre-2026 classics is in a dry-run review (review-older.md). Loading: the catalog fetches
 revalidate with no-cache instead of skipping the cache, and a network-first
-service worker keeps an offline copy, off with ?nosw.)
+service worker keeps an offline copy, off with ?nosw. The tracklist
+fallbacks and the Wikidata composer step now check the game's era; the rows
+already wearing another era's list are in a dry-run review, era-review.md.)
 
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once

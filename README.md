@@ -80,7 +80,22 @@ be lost the row is left as it was and listed, with those titles, in
 (`retag`, which the daily moods step reads whatever the row's age), and
 the empty-tracklist retry (`tracks`): a row whose tracklist check found
 nothing (`tracksN` 0) is looked up again every 30 days, 40 a run,
-never-retried rows first. All of it stays out of `releases.json`. IGDB needs
+never-retried rows first. All of it stays out of `releases.json`.
+
+A game row with no YouTube Music album takes its tracklist from Apple, then
+Deezer, then MusicBrainz, found by the game's name. Since 2026-12-13 each
+fallback takes an album only when it came out within two years of the game
+or credits one of the row's known composers (`era_ok` in `collect.py`), and
+otherwise takes nothing; before that, same-name games of different eras got
+one list (God of War 2018 carried the 2005 game's). Composers from Wikidata
+are matched the same way: a row can carry the IGDB link of a same-name game
+of another era, so a link counts only when Wikidata's release year for it
+fits the row (the 1993 DOOM row had been credited to Mick Gordon).
+`collector/era_review.py` is the dry run that finds rows already wearing
+another era's list: any two live game rows whose track files share 80% or
+more of their titles, judged by which album the list came from, written to
+`collector/era-review.md` (and `collector/era-plan.json`) for sign-off. It
+changes no row. IGDB needs
 `TWITCH_CLIENT_ID` / `TWITCH_CLIENT_SECRET` (free at dev.twitch.tv) in the
 environment; without them that source warns and the rest still run.
 

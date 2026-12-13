@@ -6,6 +6,7 @@ them that one source warns and the rest still run.
 """
 from __future__ import annotations
 
+import inspect
 import json
 import os
 import re
@@ -140,7 +141,57 @@ def _itunes_album_matches(collection_name, want_norm):
     return False
 
 
-def deezer_tracks(query):
+CATALOG_YEAR_SLACK = 2   # a fallback album must come out within this many years of the game, unless a known composer is credited
+
+
+def _year_int(text):
+    m = re.match(r"((?:19|20)\d\d)", str(text or ""))
+    return int(m.group(1)) if m else None
+
+
+def era_ok(album, year=None, composers=()):
+    """A fallback album fits the row when it came out within
+    CATALOG_YEAR_SLACK years of the game, or credits one of the row's
+    known composers. With no year to check against, anything fits (the old
+    behaviour). Same-name games of other eras (God of War 2005 and 2018)
+    otherwise share one tracklist."""
+    if year is None:
+        return True
+    ay = album.get("year")
+    if ay is not None and abs(ay - year) <= CATALOG_YEAR_SLACK:
+        return True
+    names = {normalize_title(c) for c in composers or [] if c}
+    for a in album.get("artists") or []:
+        n = normalize_title(a)
+        if n in names or any(c and (c in n.split(" & ") or f" {c} " in f" {n} ") for c in names):
+            return True
+    return False
+
+
+def itunes_albums(query):
+    """Apple albums whose name fits the query, each with year, artists and a
+    loader for its tracks, in search order."""
+    resp = requests.get("https://itunes.apple.com/search", timeout=30,
+                        params={"term": query, "entity": "album", "limit": 5},
+                        headers={"User-Agent": USER_AGENT})
+    resp.raise_for_status()
+    want = normalize_title(query)
+    for album in resp.json().get("results", []):
+        if not _itunes_album_matches(album.get("collectionName"), want):
+            continue
+
+        def load(cid=album.get("collectionId")):
+            lk = requests.get("https://itunes.apple.com/lookup", timeout=30,
+                              params={"id": cid, "entity": "song"}, headers={"User-Agent": USER_AGENT})
+            lk.raise_for_status()
+            songs = [x for x in lk.json().get("results", []) if x.get("wrapperType") == "track"]
+            songs.sort(key=lambda x: ((x.get("discNumber") or 1), (x.get("trackNumber") or 0)))
+            return [{"title": x["trackName"], "plays": None} for x in songs if x.get("trackName")]
+        yield {"source": "apple", "title": album.get("collectionName"), "year": _year_int(album.get("releaseDate")),
+               "artists": [album.get("artistName")] if album.get("artistName") else [], "load": load}
+
+
+def deezer_albums(query):
     resp = requests.get("https://api.deezer.com/search/album", timeout=30,
                         params={"q": query}, headers={"User-Agent": USER_AGENT})
     resp.raise_for_status()
@@ -148,17 +199,23 @@ def deezer_tracks(query):
     for album in resp.json().get("data", [])[:5]:
         if not _itunes_album_matches(album.get("title"), want):
             continue
-        tr = requests.get(f"https://api.deezer.com/album/{album['id']}/tracks", timeout=30,
-                          params={"limit": 100}, headers={"User-Agent": USER_AGENT})
-        tr.raise_for_status()
-        tracks = [{"title": t["title"], "plays": None}
-                  for t in tr.json().get("data", []) if t.get("title")]
-        if tracks:
-            return tracks
-    return None
+        detail = requests.get(f"https://api.deezer.com/album/{album['id']}", timeout=30,
+                              headers={"User-Agent": USER_AGENT})
+        detail.raise_for_status()
+        d = detail.json()
+
+        def load(aid=album["id"]):
+            tr = requests.get(f"https://api.deezer.com/album/{aid}/tracks", timeout=30,
+                              params={"limit": 100}, headers={"User-Agent": USER_AGENT})
+            tr.raise_for_status()
+            return [{"title": t["title"], "plays": None} for t in tr.json().get("data", []) if t.get("title")]
+        artists = [c.get("name") for c in d.get("contributors") or [] if c.get("name")] or \
+            [(album.get("artist") or {}).get("name")]
+        yield {"source": "deezer", "title": album.get("title"), "year": _year_int(d.get("release_date")),
+               "artists": [a for a in artists if a], "load": load}
 
 
-def musicbrainz_tracks(query):
+def musicbrainz_albums(query):
     """MusicBrainz catalogs the Japanese CD releases of console-era albums
     that no streaming service carries. Polite: ~1 request/second."""
     def mb(path, **params):
@@ -170,27 +227,53 @@ def musicbrainz_tracks(query):
         return resp.json()
 
     want = normalize_title(query)
-    groups = mb("release-group", query=query, limit=5).get("release-groups", [])
-    for rg in groups:
+    for rg in mb("release-group", query=query, limit=5).get("release-groups", []):
         if not _itunes_album_matches(rg.get("title"), want):
             continue
-        releases = mb("release", **{"release-group": rg["id"], "limit": 1}).get("releases", [])
-        if not releases:
+
+        def load(rgid=rg["id"]):
+            releases = mb("release", **{"release-group": rgid, "limit": 1}).get("releases", [])
+            if not releases:
+                return []
+            detail = mb(f"release/{releases[0]['id']}", inc="recordings")
+            return [{"title": t["title"], "plays": None}
+                    for m in detail.get("media", []) for t in m.get("tracks", []) if t.get("title")]
+        yield {"source": "musicbrainz", "title": rg.get("title"), "year": _year_int(rg.get("first-release-date")),
+               "artists": [a.get("name") for a in rg.get("artist-credit") or [] if isinstance(a, dict) and a.get("name")],
+               "load": load}
+
+
+def _first_fit(albums, year, composers):
+    for album in albums:
+        if not era_ok(album, year, composers):
             continue
-        detail = mb(f"release/{releases[0]['id']}", inc="recordings")
-        tracks = [{"title": t["title"], "plays": None}
-                  for m in detail.get("media", []) for t in m.get("tracks", [])
-                  if t.get("title")]
+        tracks = album["load"]()
         if tracks:
             return tracks
     return None
 
 
-def catalog_tracks(query):
-    """Tracklist fallbacks in coverage order: Apple, Deezer, MusicBrainz."""
+def itunes_tracks(query, year=None, composers=()):
+    """Full tracklist from Apple's free search API — the fallback for albums
+    YTM doesn't carry (Nintendo, the Pokémon Super Music Collections)."""
+    return _first_fit(itunes_albums(query), year, composers)
+
+
+def deezer_tracks(query, year=None, composers=()):
+    return _first_fit(deezer_albums(query), year, composers)
+
+
+def musicbrainz_tracks(query, year=None, composers=()):
+    return _first_fit(musicbrainz_albums(query), year, composers)
+
+
+def catalog_tracks(query, year=None, composers=()):
+    """Tracklist fallbacks in coverage order: Apple, Deezer, MusicBrainz.
+    Each takes only an album that fits the game's era (era_ok): out within
+    two years of it, or crediting a known composer; otherwise nothing."""
     for fn in (itunes_tracks, deezer_tracks, musicbrainz_tracks):
         try:
-            got = fn(query)
+            got = fn(query, year=year, composers=composers)
         except Exception:
             continue
         if got:
@@ -198,26 +281,16 @@ def catalog_tracks(query):
     return None
 
 
-def itunes_tracks(query):
-    """Full tracklist from Apple's free search API — the fallback for albums
-    YTM doesn't carry (Nintendo, the Pokémon Super Music Collections)."""
-    resp = requests.get("https://itunes.apple.com/search", timeout=30,
-                        params={"term": query, "entity": "album", "limit": 5},
-                        headers={"User-Agent": USER_AGENT})
-    resp.raise_for_status()
-    want = normalize_title(query)
-    for album in resp.json().get("results", []):
-        if not _itunes_album_matches(album.get("collectionName"), want):
+def catalog_source(query):
+    """The album the fallbacks took before the era check (the first that
+    fits by name, in coverage order), with year and artists: used to judge
+    tracklists already in the catalog. None when none fits."""
+    for gen in (itunes_albums, deezer_albums, musicbrainz_albums):
+        try:
+            for album in gen(query):
+                return album
+        except Exception:
             continue
-        lk = requests.get("https://itunes.apple.com/lookup", timeout=30,
-                          params={"id": album.get("collectionId"), "entity": "song"},
-                          headers={"User-Agent": USER_AGENT})
-        lk.raise_for_status()
-        songs = [x for x in lk.json().get("results", []) if x.get("wrapperType") == "track"]
-        songs.sort(key=lambda x: ((x.get("discNumber") or 1), (x.get("trackNumber") or 0)))
-        tracks = [{"title": x["trackName"], "plays": None} for x in songs if x.get("trackName")]
-        if tracks:
-            return tracks
     return None
 
 
@@ -360,6 +433,14 @@ def fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP, playlist_fn=ytm_p
     return looked
 
 
+def _call_catalog(fn, query, year, composers):
+    """The fallback with the row's era when it takes one (stand-ins in tests may not)."""
+    params = inspect.signature(fn).parameters
+    if "year" in params or any(p.kind == p.VAR_KEYWORD for p in params.values()):
+        return fn(query, year=year, composers=composers)
+    return fn(query)
+
+
 def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins, album=None):
     """One row's tracklist: its YTM album's (`album` when already read),
     else Apple's for the game name. -> 1 for a lookup (written, or a
@@ -388,7 +469,7 @@ def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins, a
             write_tracklist(r, tracks, tracks_dir)
         elif r.get("game"):
             try:
-                got = itunes_fn(_query(r["game"]))
+                got = _call_catalog(itunes_fn, _query(r["game"]), _year_int(r.get("date")), r.get("composers") or [])
             except Exception:
                 return 1
             write_tracklist(r, got or [], tracks_dir)

@@ -120,15 +120,17 @@ def _sparql(q):
                                           "Accept": "application/sparql-results+json"}).json()
 
 
-def wikidata_composers(slugs, post=None):
-    """{IGDB slug: [composer names]} for the slugs Wikidata credits a composer on."""
+def wikidata_composers(slugs, post=None, years=None):
+    """{IGDB slug: [composer names]} for the slugs Wikidata credits a composer
+    on. `years`, when given, is filled with {slug: {publication years}}."""
     post = post or _sparql
     out, failed = {}, 0
     for i in range(0, len(slugs), 25):
         part = slugs[i:i + 25]
         values = " ".join('"' + s.replace('"', "") + '"' for s in part)
-        q = (f'SELECT ?slug ?name WHERE {{ VALUES ?slug {{ {values} }} ?game wdt:P5794 ?slug . '
-             f'?game wdt:P86 ?c . ?c rdfs:label ?name . FILTER(lang(?name) = "en") }}')
+        q = (f'SELECT ?slug ?name ?y WHERE {{ VALUES ?slug {{ {values} }} ?game wdt:P5794 ?slug . '
+             f'?game wdt:P86 ?c . ?c rdfs:label ?name . FILTER(lang(?name) = "en") '
+             f'OPTIONAL {{ ?game wdt:P577 ?d . BIND(YEAR(?d) AS ?y) }} }}')
         for attempt in (1, 2, 3):
             try:
                 bindings = (post(q).get("results") or {}).get("bindings") or []
@@ -143,6 +145,8 @@ def wikidata_composers(slugs, post=None):
             names = out.setdefault(b["slug"]["value"], [])
             if b["name"]["value"] not in names:
                 names.append(b["name"]["value"])
+            if years is not None and str((b.get("y") or {}).get("value") or "").isdigit():
+                years.setdefault(b["slug"]["value"], set()).add(int(b["y"]["value"]))
         time.sleep(1)  # Wikidata asks for patience
     if failed:
         print(f"::warning::wikidata: {failed} games not asked after three tries; the next run asks again")
@@ -197,6 +201,25 @@ def wikidata_screen_composers(ids, post=None):
                     names.append(b["name"]["value"])
             time.sleep(1)
     return out
+
+
+def wikidata_pick(r, slugs, found, years):
+    """Which of a row's IGDB links speaks for it. A row can carry the link of
+    a same-name game of another era (the 1993 DOOM row also carries the
+    2016 game's), so a link counts only when Wikidata's release year for it
+    sits within a year of the row's date. A row with one link and no year on
+    Wikidata keeps the old behaviour; with several links and no year to
+    tell them apart, none is taken."""
+    year = int(r["date"][:4]) if (r.get("date") or "")[:4].isdigit() else None
+    cands = [s for s in slugs if s in found]
+    if year is not None:
+        dated = [s for s in cands if years.get(s)]
+        fits = [s for s in dated if any(abs(y - year) <= 1 for y in years[s])]
+        if fits:
+            return fits[0]
+        if dated:
+            return None  # every dated link belongs to another year
+    return cands[0] if len(slugs) == 1 and cands else None
 
 
 def steam_credits(app, get=None):
@@ -256,23 +279,24 @@ def fill(releases, recent_since=None, album_fn=None, post=None, get=None, pause=
                 # no note on The Wolf of Wall Street). The album has to
                 # credit the name for it to be this record's composer.
                 give(r, [n for n in names if on_album(n, credits.get(r["id"], set()))], "wikidata")
-    slugs = {}
+    links = {}
     for r in rows:
         if r.get("composers"):
             continue
-        m = next((IGDB_GAME.search(s.get("url") or "") for s in r.get("sources") or []
-                  if IGDB_GAME.search(s.get("url") or "")), None)
-        if m:
-            slugs.setdefault(m.group(1), []).append(r)
-    if slugs:
+        found_slugs = [m.group(1) for m in (IGDB_GAME.search(s.get("url") or "") for s in r.get("sources") or []) if m]
+        if found_slugs:
+            links[r["id"]] = (r, list(dict.fromkeys(found_slugs)))
+    if links:
+        years = {}
         try:
-            found = wikidata_composers(sorted(slugs), post)
+            found = wikidata_composers(sorted({s for _, ss in links.values() for s in ss}), post, years)
         except Exception as e:
             found = {}
             log(f"::warning::wikidata skipped: {e}")
-        for slug, names in found.items():
-            for r in slugs.get(slug, []):
-                give(r, names, "wikidata")
+        for r, ss in links.values():
+            slug = wikidata_pick(r, ss, found, years)
+            if slug:
+                give(r, found[slug], "wikidata")
     for r in rows:
         if r.get("composers"):
             continue
