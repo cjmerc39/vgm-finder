@@ -222,16 +222,19 @@ _CORP = re.compile(r"\b(corporation|corp|inc|ltd|llc|co|entertainment|studios?|g
 
 
 def _older_words(title, year=None):
+    """The title's words in order, less the ignored ones: order counts, so a
+    number must sit where the game's does (Call of Duty 4: Modern Warfare is
+    not Call of Duty: Modern Warfare 4)."""
     t = _CJK_GROUP.sub(" ", title)
     words = collect._numfold(collect.normalize_title(t)).split()
-    out = set()
+    out = []
     for w in words:
         if w in _OLDER_IGNORE or w == "i" or _CJK.search(w):
             continue
         if year and re.fullmatch(r"(19|20)\d\d", w) and abs(int(w) - year) <= 1:
             continue  # "God of War (2005)" on the 2005 game names its year, not other music
-        out.add(w)
-    return out
+        out.append(w)
+    return tuple(out)
 
 
 def _maker(name):
@@ -244,8 +247,9 @@ def older_match(row, results, album_fn, taken, same_game_years=()):
     Effect (EA Games Soundtrack)"), a Japanese copy of the title (Breath of
     the Wild), no soundtrack wording at all ("Half-Life 2" by Valve), and
     upload years far from the game's. Accepted when all hold:
-      name      the album's words, less platform and label words and any
-                bracketed Japanese, Chinese or Korean copy, equal the game's;
+      name      the album's words in order, less platform and label words
+                and any bracketed Japanese, Chinese or Korean copy, equal the
+                game's (a number must sit in the same place);
       clean     the collector's own album checks pass (covers acts, film and
                 stage wording, self-credits) and the title carries no cover,
                 tribute, remix, arrangement, piano, orchestrated, lo-fi,
@@ -396,7 +400,7 @@ def review_older_md(ostate, rejected=()):
              f"{len(ostate.get('results') or {})} game rows dated before 2026 without an album were searched; "
              f"**{len(props)} matches proposed**: " + ", ".join(f"{n} on {k}" for k, n in
                                                                 sorted(by_ev.items(), key=lambda kv: _EV_ORDER[kv[0]])) + ".",
-             "", "Nothing is applied. The rule: the album's words, less platform and label words and any "
+             "", "Nothing is applied. The rule: the album's words in order, less platform and label words and any "
              "bracketed Japanese, Chinese or Korean copy, equal the game's; no cover, tribute, remix, "
              "arrangement, piano, orchestrated, lo-fi, anime, film or fan wording; not older than the "
              "game; and evidence: a credited artist is the row's composer or its developer or publisher, "

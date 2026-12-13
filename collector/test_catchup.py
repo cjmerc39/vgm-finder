@@ -177,3 +177,14 @@ def test_the_older_dry_run_changes_no_row_and_writes_the_review():
     assert done and ostate["queue"] == ["half-life-2"] and json.dumps(rels, sort_keys=True) == before
     md = catchup.review_older_md(ostate)
     assert "**1 matches proposed**: 1 on developer/publisher" in md and "| half-life-2 |" in md
+
+
+def test_older_rule_compares_words_in_order_so_numbers_stay_put():
+    # the 2026 album for the new Modern Warfare 4 must not wear the 2007 Call of Duty 4 row
+    r = old_row("call-of-duty-4-modern-warfare", "Call of Duty 4: Modern Warfare", "2007-11-05",
+                composers=["Stephen Barton", "Harry Gregson-Williams"])
+    mw4 = album("Call of Duty: Modern Warfare 4 (Original Score)", ["Stephen Barton", "Jason Graves"], 2026)
+    p, why = catchup.older_match(r, [mw4], page(10), set())
+    assert p is None and why[mw4["title"]] == "name"
+    right = album("Call of Duty 4: Modern Warfare (Original Soundtrack)", ["Stephen Barton"], 2007)
+    assert catchup.older_match(r, [right], page(10), set())[0]["evidence"] == "composer"
