@@ -24,6 +24,32 @@ Album: [DOOM II (Original Game Soundtrack)](https://music.youtube.com/browse/MPR
 - Intermission
 - Endgame
 
+## God of War Soundtrack (`god-of-war`)
+Album: [God of War (PlayStation Soundtrack)](https://music.youtube.com/browse/MPREb_DntVb3d5hUW) · current tracklist 23 tracks · found by older on 2026-12-13 · 23 titles would be lost:
+- The Vengeful Spartan
+- Kratos and the Sea
+- The Splendor of Athens
+- Ares Destroys Athens
+- Mind the Cyclops
+- Athenian Battle
+- Exploring the Ruins
+- Athens Rooftops Fighting
+- Save The Oracle Challenge
+- Kratos' Evil Past
+- The Story of Chronos
+- Battle the Lethal Sirens
+- The Temple of Pandora
+- Pandoran Cyclopes Attack
+- The Architect's Mysteries
+- Zeus' Wrath Divine
+- The Underwater World of Poseidon
+- Minotaur Boss Battle
+- Pandora's Box
+- Hades, God of the Underworld
+- Duel with Ares
+- Enthroned on Mount Olympus
+- God of War End Title
+
 ## Golden Swirl Soundtrack (`golden-swirl`)
 Album: [Golden Swirl (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_4R30V7lgFjk) · current tracklist 1 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
 - Golden Ember (Golden Swirl Original Soundtrack)
@@ -34,6 +60,14 @@ Album: [Look Outside (Original Soundtrack)](https://music.youtube.com/browse/MPR
 - Paying Rent
 - Rent is Late
 - 4phidTra1l5
+
+## Mass Effect Soundtrack (`mass-effect`)
+Album: [Mass Effect (EA Games Soundtrack)](https://music.youtube.com/browse/MPREb_jHXqQCsFROl) · current tracklist 37 tracks · found by older on 2026-12-13 · 5 titles would be lost:
+- Liara’s World
+- Saren’s Base
+- Sovereign’s Theme
+- The End (reprise)
+- M4, Part II
 
 ## Overwatch Soundtrack (`overwatch-2023`)
 Album: [Overwatch (Original Soundtrack)](https://music.youtube.com/browse/MPREb_Ggh6wyCJmD7) · current tracklist 18 tracks · found by catch-up on 2026-12-13 · 18 titles would be lost:
@@ -56,6 +90,16 @@ Album: [Overwatch (Original Soundtrack)](https://music.youtube.com/browse/MPREb_
 - Odyssey
 - Prometheus
 
+## Risk of Rain 2 Soundtrack (`risk-of-rain-2`)
+Album: [Risk of Rain 2](https://music.youtube.com/browse/MPREb_ATefeuMyANQ) · current tracklist 11 tracks · found by older on 2026-12-13 · 2 titles would be lost:
+- Evaportranspiration
+- The Dehydration of Risk of Rain 2’s Main Theme by the Composer Chris Christodoulou
+
+## Risk of Rain 2: Survivors of the Void - Soundtrack (`risk-of-rain-2-survivors-of-the-void`)
+Album: [Risk of Rain 2: Survivors of the Void](https://music.youtube.com/browse/MPREb_gWFNlx8sutC) · current tracklist 9 tracks · found by older on 2026-12-13 · 2 titles would be lost:
+- Prelude in D - Flat Major
+- Once in a Lullaby (feat. Kalliopi Mitropoulou & Christos Tsogias-Razakov)
+
 ## Samorost 2 Soundtrack (`samorost-2`)
 Album: [Samorost 2 (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_HTiOjLHRrFz) · current tracklist 14 tracks · found by catch-up on 2026-12-13 · 11 titles would be lost:
 - Intro
@@ -73,6 +117,43 @@ Album: [Samorost 2 (Original Game Soundtrack)](https://music.youtube.com/browse/
 ## Session Seven Soundtrack (`session-seven`)
 Album: [Session Seven Original Soundtrack](https://music.youtube.com/browse/MPREb_nCnjy05lbxM) · current tracklist 12 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
 - Main Theme
+
+## SILENT HILL2 （Original Soundtrack） (`silent-hill2-2024`)
+Album: [SILENT HILL 2 ORIGINAL SOUNDTRACK -2024-](https://music.youtube.com/browse/MPREb_9TEimeUhWBO) · current tracklist 30 tracks · found by older on 2026-12-13 · 30 titles would be lost:
+- Theme of Laura
+- White Noiz
+- Forest
+- A World of Madness
+- Ordinary Vanity
+- Promise (Reprise)
+- Ashes and Ghost
+- Null Moon
+- Heaven's Night
+- Alone In the Town
+- The Darkness That Lurks In Our Mind
+- Angel's Thanatos
+- The Day of Night
+- Block Mind
+- Magdalene
+- Fermata In Mistic Air
+- Prisonic Fairytale
+- Love Psalm
+- Silent Heaven
+- Noone Love You
+- The Reverse Will
+- Laura Plays the Piano
+- Terror In the Depths of the Fog
+- True
+- Betrayal
+- Blank Fairy
+- Theme of Laura (Reprise)
+- Overdose Delusion
+- Pianissimo Epilogue
+- Promise
+
+## The Binding of Isaac Soundtrack (`the-binding-of-isaac`)
+Album: [The Binding of Isaac](https://music.youtube.com/browse/MPREb_8CL7n8Lwzsv) · current tracklist 40 tracks · found by older on 2026-12-13 · 1 titles would be lost:
+- $4Cr1f1c14_
 
 ## Tokyo Xtreme Racer ORIGINAL SOUNDTRACK (`tokyo-xtreme-racer`)
 Album: [Tokyo Xtreme Racer ORIGINAL SOUNDTRACK](https://music.youtube.com/browse/MPREb_EpOHdXb1lXW) · current tracklist 50 tracks · found by catch-up on 2026-12-13 · 28 titles would be lost:
@@ -122,84 +203,3 @@ Album: [Soviet Republic (Original Soundtrack)](https://music.youtube.com/browse/
 - Perestroika
 - The Vodka Waltz
 - Smychka
-
-## SILENT HILL2 （Original Soundtrack） (`silent-hill2-2024`)
-Album: [SILENT HILL 2 ORIGINAL SOUNDTRACK -2024-](https://music.youtube.com/browse/MPREb_9TEimeUhWBO) · current tracklist 30 tracks · found by older on 2026-12-13 · 30 titles would be lost:
-- Theme of Laura
-- White Noiz
-- Forest
-- A World of Madness
-- Ordinary Vanity
-- Promise (Reprise)
-- Ashes and Ghost
-- Null Moon
-- Heaven's Night
-- Alone In the Town
-- The Darkness That Lurks In Our Mind
-- Angel's Thanatos
-- The Day of Night
-- Block Mind
-- Magdalene
-- Fermata In Mistic Air
-- Prisonic Fairytale
-- Love Psalm
-- Silent Heaven
-- Noone Love You
-- The Reverse Will
-- Laura Plays the Piano
-- Terror In the Depths of the Fog
-- True
-- Betrayal
-- Blank Fairy
-- Theme of Laura (Reprise)
-- Overdose Delusion
-- Pianissimo Epilogue
-- Promise
-
-## Risk of Rain 2: Survivors of the Void - Soundtrack (`risk-of-rain-2-survivors-of-the-void`)
-Album: [Risk of Rain 2: Survivors of the Void](https://music.youtube.com/browse/MPREb_gWFNlx8sutC) · current tracklist 9 tracks · found by older on 2026-12-13 · 2 titles would be lost:
-- Prelude in D - Flat Major
-- Once in a Lullaby (feat. Kalliopi Mitropoulou & Christos Tsogias-Razakov)
-
-## Risk of Rain 2 Soundtrack (`risk-of-rain-2`)
-Album: [Risk of Rain 2](https://music.youtube.com/browse/MPREb_ATefeuMyANQ) · current tracklist 11 tracks · found by older on 2026-12-13 · 2 titles would be lost:
-- Evaportranspiration
-- The Dehydration of Risk of Rain 2’s Main Theme by the Composer Chris Christodoulou
-
-## God of War Soundtrack (`god-of-war`)
-Album: [God of War (PlayStation Soundtrack)](https://music.youtube.com/browse/MPREb_DntVb3d5hUW) · current tracklist 23 tracks · found by older on 2026-12-13 · 23 titles would be lost:
-- The Vengeful Spartan
-- Kratos and the Sea
-- The Splendor of Athens
-- Ares Destroys Athens
-- Mind the Cyclops
-- Athenian Battle
-- Exploring the Ruins
-- Athens Rooftops Fighting
-- Save The Oracle Challenge
-- Kratos' Evil Past
-- The Story of Chronos
-- Battle the Lethal Sirens
-- The Temple of Pandora
-- Pandoran Cyclopes Attack
-- The Architect's Mysteries
-- Zeus' Wrath Divine
-- The Underwater World of Poseidon
-- Minotaur Boss Battle
-- Pandora's Box
-- Hades, God of the Underworld
-- Duel with Ares
-- Enthroned on Mount Olympus
-- God of War End Title
-
-## The Binding of Isaac Soundtrack (`the-binding-of-isaac`)
-Album: [The Binding of Isaac](https://music.youtube.com/browse/MPREb_8CL7n8Lwzsv) · current tracklist 40 tracks · found by older on 2026-12-13 · 1 titles would be lost:
-- $4Cr1f1c14_
-
-## Mass Effect Soundtrack (`mass-effect`)
-Album: [Mass Effect (EA Games Soundtrack)](https://music.youtube.com/browse/MPREb_jHXqQCsFROl) · current tracklist 37 tracks · found by older on 2026-12-13 · 5 titles would be lost:
-- Liara’s World
-- Saren’s Base
-- Sovereign’s Theme
-- The End (reprise)
-- M4, Part II

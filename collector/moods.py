@@ -238,7 +238,8 @@ def tag_album(client, r, tracks, vocab, system=None, call=call_model, version=No
     Long albums go in chunks of CHUNK_TRACKS, each its own call with the
     album's own track numbers. A reply the parser rejects is tried once
     more; a chunk rejected twice leaves the whole album as it was, to be
-    picked up on a later run, so no album is ever half tagged."""
+    picked up on a later run, so no album is ever half tagged. A reply giving no track a
+    mood leaves it as it was too: an empty "moods" would count as tagged."""
     system = system or system_prompt(vocab)
     terms = [m for m, _ in vocab]
     if call is call_model:
@@ -263,6 +264,11 @@ def tag_album(client, r, tracks, vocab, system=None, call=call_model, version=No
             return {"ok": False, "in": used_in, "out": used_out, "tries": 2, "calls": calls,
                     "why": why, "reply": (text or "")[:160]}
         tags.update(got)
+    if not any(tags.get(i) for i in range(1, len(tracks) + 1)):
+        # a reply that gives no track a mood ("Track 1", "P1"...) is not a tagging: the row
+        # stays untagged and is tried again, rather than wearing an empty "moods" for good
+        return {"ok": False, "in": used_in, "out": used_out, "tries": tries, "calls": calls,
+                "why": "the reply gave no track a mood", "reply": (text or "")[:160]}
     for i, t in enumerate(tracks, 1):
         moods = tags.get(i) or []
         if moods:
@@ -610,6 +616,9 @@ def batch_collect(data_path=None, tracks_dir=None, batch_path=None, state_path=N
             continue
         path = tracks_dir / f"{rid}.json"
         tracks = json.loads(path.read_text(encoding="utf-8"))
+        if not any(tags.get(i) for i in range(1, len(tracks) + 1)):
+            unparsed += 1  # no track got a mood: left untagged, not tagged empty
+            continue
         for i, t in enumerate(tracks, 1):
             if tags.get(i):
                 t["moods"] = tags[i]

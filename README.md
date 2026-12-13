@@ -211,6 +211,13 @@ three most common across its tracks (ties by plays); a reply with a word
 outside the vocabulary is retried once, then the album waits for a later
 run. Every run's tokens and dollars go to `collector/moods-state.json`.
 
+
+A reply that gives no track a mood (track lists like "Track 1", "P1") is
+not a tagging: the row keeps no `moods` key and is tried again, instead of
+wearing an empty list that counted as tagged for good. The eleven rows that
+had been tagged empty before 2026-12-13 were cleared and put on the
+`retag` list in `collector/game-recheck-state.json`, which the daily step
+reads whatever a row's age.
 ## Playlists → your real YT Music account
 
 Track likes (the ♥ on any track row) and the Library's Playlists cards

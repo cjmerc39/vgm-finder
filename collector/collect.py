@@ -451,7 +451,7 @@ def tracklist_review_md(state):
              "catalog) has titles the album's tracklist lacks. ♥s and saved playlist tracks are kept "
              "by track title, so the row was left unchanged. Listed: the titles that would be lost.", "",
              f"{len(review)} rows.", ""]
-    for rid, e in sorted(review.items(), key=lambda kv: kv[1].get("since") or "", reverse=True):
+    for rid, e in sorted(sorted(review.items()), key=lambda kv: kv[1].get("since") or "", reverse=True):
         lines.append(f"## {e.get('title')} (`{rid}`)")
         lines.append(f"Album: [{e.get('albumTitle')}]({e.get('album')}) · current tracklist {e.get('tracksN')} "
                      f"tracks · found by {e.get('source')} on {e.get('since')} · {len(e.get('lost') or [])} "

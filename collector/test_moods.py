@@ -215,12 +215,14 @@ def test_untagged_deals_the_mediums_in_turn_newest_first():
         assert [r["id"] for r in moods.untagged(rows, d)] == ["g2", "f1", "t1", "g1", "f2"]
 
 
-def test_an_album_the_model_leaves_bare_still_counts_as_tagged():
+def test_an_album_the_model_leaves_bare_is_not_tagged():
+    # was "still counts as tagged" until 2026-12-13: an empty "moods" hid the album from every retry
     r = _row("bare", "Bare Soundtrack", 2)
     tracks = [{"title": "A"}, {"title": "B"}]
     fake = FakeModel({"Bare": [reply([(1, []), (2, [])])]})
-    assert moods.tag_album(None, r, tracks, VOCAB, call=fake)["ok"]
-    assert r["moods"] == [] and r["moodsN"] == [] and not any("moods" in t for t in tracks)
+    res = moods.tag_album(None, r, tracks, VOCAB, call=fake)
+    assert not res["ok"] and res["why"] == "the reply gave no track a mood"
+    assert "moods" not in r and "moodsN" not in r and not any("moods" in t for t in tracks)
 
 
 # ----------------------------------------------------------------------- run
@@ -430,3 +432,16 @@ def test_the_daily_set_takes_rebuilt_rows_by_name_whatever_their_age(tmp_path):
     now = datetime(2026, 9, 14, tzinfo=timezone.utc)
     assert [r["id"] for r in moods.new_albums(rows, tracks_dir, now, retag=["old"])] == ["old"]
     assert moods.new_albums(rows, tracks_dir, now, retag=[]) == []
+
+
+def test_a_reply_that_gives_no_track_a_mood_leaves_the_album_untagged(tmp_path):
+    rows = [_row("blank", "Blank Soundtrack", 2)]
+    data_path, tracks_dir, state_path = _setup(tmp_path, rows, {"blank": [{"title": "Track 1"}, {"title": "Track 2"}]})
+    fake = FakeModel({"Blank": [reply([(1, []), (2, [])]), reply([])]})
+    from datetime import datetime, timezone
+    now = datetime(2026, 9, 14, tzinfo=timezone.utc)
+    out = moods.run("backfill", vocab_path=V1_PATH, cap=5, data_path=data_path, tracks_dir=tracks_dir,
+                    state_path=state_path, client=object(), vocab=VOCAB, now=now, log=lambda s: None, call=fake)
+    saved = json.loads(data_path.read_text(encoding="utf-8"))["releases"][0]
+    assert out["tagged"] == 0 and "moods" not in saved and "moodsN" not in saved
+    assert [r["id"] for r in moods.untagged([saved], tracks_dir)] == ["blank"]  # still waiting: retried next run
