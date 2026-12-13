@@ -14,7 +14,9 @@ they match a YT Music album and wait in `collector/steam-waiting.json`
 until then; see the README. The same day the resolver went newest first with
 a per-row backoff, empty tracklists started a 30-day retry, Steam rows with
 no game name got one, and the one-time game album catch-up was built; its
-dry-run review waits on CJ before apply.)
+dry-run review waits on CJ before apply. Loading: the catalog fetches
+revalidate with no-cache instead of skipping the cache, and a network-first
+service worker keeps an offline copy, off with ?nosw.)
 
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once

@@ -2123,5 +2123,59 @@ const { w, d, errors } = makeDom(okFetch(FIXTURE),
   assert(mkTx.includes('network') && mkTx.includes('Apple TV+') && mkTx.includes('studio') && mkTx.includes('Red Hour'), 'a show lists network and studio');
   assert(mk.errors.length === 0, 'the made-by filters stay clean' + (mk.errors.length ? ' -> ' + mk.errors.join(' | ') : ''));
 
+  // ---- loading: revalidating fetches and the network-first service worker ----
+  assert(!html.includes("'no-store'") && (html.match(/cache: 'no-cache'/g) || []).length === 2,
+    'both catalog fetches revalidate (no-cache) instead of skipping the HTTP cache');
+  assert(/serviceWorker\.register\('sw\.js'\)/.test(html) && /nosw/.test(html), 'the worker registers, and ?nosw unregisters it');
+  {
+    const vm = require('vm');
+    const swSrc = fs.readFileSync('sw.js', 'utf8');
+    const BASE = 'https://cjmerc39.github.io/vgm-finder/';
+    const store = { 'scorekeep-offline-v1': new Map(), 'scorekeep-old': new Map(), 'food-diary-v2': new Map() };
+    const handlers = {}, calls = [];
+    let net = 'up';
+    const resp = (body, status = 200) => ({ ok: status < 400, status, body, clone(){ return resp(body, status); } });
+    const sb = {
+      URL, location: new URL(BASE + 'sw.js'),
+      self: { addEventListener: (k, f) => { handlers[k] = f; }, skipWaiting(){}, clients: { claim: async () => {} } },
+      caches: {
+        keys: async () => Object.keys(store),
+        delete: async k => delete store[k],
+        open: async k => ({ put: async (key, v) => { store[k].set(key, v); } }),
+        match: async (key, o) => store[o.cacheName].get(key),
+      },
+      fetch: async (u, opts) => { calls.push({ u: typeof u === 'string' ? u : u.url, opts }); if(net === 'down') throw new TypeError('offline');
+        return resp('fresh:' + (typeof u === 'string' ? u : u.url), net === '500' ? 500 : 200); },
+    };
+    sb.self.location = sb.location;
+    vm.createContext(sb); vm.runInContext(swSrc, sb);
+    const fire = async (url, mode = 'cors', method = 'GET') => {
+      let p = null; const waits = [];
+      handlers.fetch({ request: { url, mode, method }, respondWith: x => { p = x; }, waitUntil: w => waits.push(w) });
+      const out = p ? await p : 'not handled'; await Promise.all(waits); return out;
+    };
+    let w = []; handlers.activate({ waitUntil: x => w.push(x) }); await Promise.all(w);
+    assert(!store['scorekeep-old'] && store['food-diary-v2'] && store['scorekeep-offline-v1'], 'activate drops only old Scorekeep caches, never another app\'s');
+    store['scorekeep-offline-v1'].set(BASE, resp('stale page'));
+    const page = await fire(BASE + '?view=lib', 'navigate');
+    assert(page.body === 'fresh:' + BASE + '?view=lib' && calls[0].opts && calls[0].opts.cache === 'no-cache',
+      'online, the page comes from the network, revalidated, never the cached copy');
+    assert(store['scorekeep-offline-v1'].get(BASE).body === page.body, 'the fresh page replaces the offline copy');
+    const data = await fire(BASE + 'data/releases.json');
+    assert(data.body.startsWith('fresh:'), 'online, data comes from the network');
+    net = '500';
+    const err = await fire(BASE + 'data/releases.json');
+    assert(err.status === 500 && store['scorekeep-offline-v1'].get(BASE + 'data/releases.json').body.startsWith('fresh:'),
+      'a server error is passed through, not swapped for the cache, and never cached');
+    net = 'down';
+    assert((await fire(BASE + 'data/releases.json')).body === data.body && (await fire(BASE, 'navigate')).body === page.body,
+      'offline, the cache answers for data and the page');
+    let threw = false; try { await fire(BASE + 'data/tracks/never-seen.json'); } catch(e){ threw = true; }
+    assert(threw, 'offline with nothing cached fails like the network would');
+    assert(await fire(BASE + '?nosw', 'navigate') === 'not handled' && await fire('https://music.youtube.com/x') === 'not handled'
+      && await fire('https://cjmerc39.github.io/food-diary/') === 'not handled' && await fire(BASE + 'x', 'cors', 'POST') === 'not handled',
+      'the worker leaves ?nosw, other sites, other apps on the origin and non-GET requests alone');
+  }
+
   console.log(process.exitCode ? '\nSUITE FAILED' : '\nall green');
 })();

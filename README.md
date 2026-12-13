@@ -103,6 +103,31 @@ IGDB's top-rated games (200+ ratings) checked against YTM. Capped per run
 with a committed cursor (`collector/backfill-state.json`) — dispatch until
 it logs "backfill complete".
 
+## Loading and offline
+
+GitHub Pages sends `ETag`, `Last-Modified` and `Cache-Control: max-age=600`
+on every file (checked 2026-12-13 with `curl -I`), and answers a matching
+`If-None-Match` with `304 Not Modified`. Both catalog fetches
+(`data/releases.json` and `data/tracks/<id>.json`) use `cache: 'no-cache'`:
+the browser always asks, and an unchanged file costs a 304 instead of the
+12 MB download. Every deploy gives every file a new ETag, so the day's
+collect commit means one full download that day. Pages also gzips
+`releases.json` on the wire (about 2 MB).
+
+`sw.js` is a network-first service worker for offline use. Online, every
+request goes to the network, and the page itself is revalidated with
+`no-cache`, so a stale `index.html` never loads (an old page would
+overwrite newer diary state; see the comment above `fresh()`). The cache
+answers only when the network can't be reached, and only with what was
+fetched before: the page, the catalog and any tracklist already opened.
+It handles only GET requests under `/vgm-finder/` and deletes only caches
+named `scorekeep-*`, since the origin is shared with other apps.
+
+To turn it off, open `https://cjmerc39.github.io/vgm-finder/?nosw` once:
+that unregisters the worker and deletes its cache. To retire it for
+everyone, remove the `register` call from `index.html` (the `?nosw` branch
+can stay).
+
 ## Recap, follows and previews
 
 - **Year recap.** The Library opens on a card for the latest year with

@@ -910,7 +910,7 @@ function loadTracks(ids){
     if(!r || !needsTrackLoad(r)) continue;
     if(!TPEND[id]){
       TLOAD[id] = 'loading';
-      TPEND[id] = fetch('data/tracks/' + encodeURIComponent(id) + '.json', { cache: 'no-store' })
+      TPEND[id] = fetch('data/tracks/' + encodeURIComponent(id) + '.json', { cache: 'no-cache' })
         .then(resp => { if(!resp.ok) throw new Error('HTTP ' + resp.status); return resp.json(); })
         .then(list => { TRACKS[id] = Array.isArray(list) ? list : []; delete TLOAD[id]; })
         .catch(() => { TLOAD[id] = 'error'; })  // rendered as absent; the next tap retries
@@ -3124,7 +3124,16 @@ function applyImport(text){
 
 /* ============================ boot ============================= */
 renderAll();
-fetch('data/releases.json', { cache: 'no-store' })
+if('serviceWorker' in navigator){
+  // network first (sw.js); ?nosw unregisters it and drops its cache
+  if(/[?&]nosw\b/.test(location.search)){
+    navigator.serviceWorker.getRegistration().then(r => r && r.unregister()).catch(() => {});  // this app's only: the origin is shared
+    if(window.caches) caches.keys().then(ks => ks.filter(k => k.startsWith('scorekeep-')).forEach(k => caches.delete(k))).catch(() => {});
+  } else {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+}
+fetch('data/releases.json', { cache: 'no-cache' })
   .then(resp => { if(!resp.ok) throw new Error('HTTP ' + resp.status); return resp.json(); })
   .then(data => {
     if(!data || !Array.isArray(data.releases)) throw new Error('bad shape');
