@@ -59,14 +59,43 @@ Actions secrets; without it the two TMDb sources warn and skip.
 On equal dates the list ranks editorial picks above catalog rows above
 community rows (a few early community rows remain in the data from v1).
 A resolver also backfills direct YouTube Music album links (`ytmAlbumUrl`)
-for recent rows when an album title matches exactly after normalization —
-rows with one open the album; everything else opens a YTM search. IGDB needs
+for game rows from the last 60 days when an album title matches exactly
+after normalization — rows with one open the album; everything else opens a
+YTM search. It searches newest first, 40 lookups a run, and a row it keeps
+missing backs off (searched again after 1, 2, 4 and 8 days, then every 16),
+so the cap reaches new rows instead of the same old ones every day. A row
+that already has an Apple tracklist is not given the album: the diary keeps
+♥s and saved playlist tracks by track title, so the match is held in
+`collector/game-recheck-state.json` (`held`) for a person to decide. That
+file also keeps the backoff (`resolve`) and the empty-tracklist retry
+(`tracks`): a row whose tracklist check found nothing (`tracksN` 0) is
+looked up again every 30 days, 40 a run, never-retried rows first. All of
+it stays out of `releases.json`. IGDB needs
 `TWITCH_CLIENT_ID` / `TWITCH_CLIENT_SECRET` (free at dev.twitch.tv) in the
 environment; without them that source warns and the rest still run.
 
 Rows carry cover art (`art`): YTM album thumbnails when matched, Steam
 header images, IGDB game covers as fallback. Steam rows also derive the
-game name from the album title, so game/composer search actually hits.
+game name from the album title, so game/composer search actually hits: a
+trailing soundtrack suffix comes off, or else "The Music of X" gives X, a
+soundtrack word mid-title cuts there ("Kepler 186F Soundtrack - Battlecry"),
+or a spaced dash or colon does ("UNBEATABLE: DEMO TAPES"). Before
+2026-12-13 only the trailing suffix counted, which left 176 Steam rows with
+no game name and so no tracklist check; the daily run now names any such
+row it can.
+
+`collector/catchup.py` (dispatch `.github/workflows/catchup.yml`) is the
+one-time album catch-up for game rows of any age. `dry-run` queues every
+live game row without an album, newest first, and searches them with the
+resolver's matcher, 400 a run with a committed cursor in
+`collector/catchup/state.json`; it writes `collector/catchup/review.md`
+(row, proposed album, album artists, track count, plays, exact or
+title-inside match) and changes no row. Dispatch it until it logs "catch-up
+dry run complete", then stop for the review. `apply` attaches the reviewed
+proposals (row ids listed under `rejected` are skipped), rebuilds each
+tracklist from its album, clears the row's moods and runs the moods step to
+tag it again. Rows that already have an Apple tracklist are left alone
+unless the `replace_tracks` input is ticked, for the same ♥ reason.
 
 `collector/backfill.py` (dispatch `.github/workflows/backfill.yml`) walks
 the classics into the catalog: Steam's most-reviewed soundtracks plus

@@ -352,13 +352,24 @@ def fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP, playlist_fn=ytm_p
             continue
         if looked >= cap:
             break
+        n = _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins)
+        if n is None:
+            continue  # headline rows with no game name: nothing to look up
+        looked += n
+    return looked
+
+
+def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins):
+    """One row's tracklist: its YTM album's, else Apple's for the game name.
+    -> 1 for a lookup (written, or a transient failure left for later),
+    None when the row has nothing to look up."""
+    if True:
         url = r.get("ytmAlbumUrl") or ""
         if "/browse/" in url:
-            looked += 1
             try:
                 album = album_fn(url.rsplit("/", 1)[1])
             except Exception:
-                continue  # transient: retry on a later run
+                return 1  # transient: retry on a later run
             tracks = ytm_tracks_from(album)
             if _medium(r) != "game":
                 r["albumArtists"] = album_artists_of(album)
@@ -373,16 +384,60 @@ def fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP, playlist_fn=ytm_p
             judge_tracks(r, tracks, songs_pins)
             write_tracklist(r, tracks, tracks_dir)
         elif r.get("game"):
-            looked += 1
             try:
                 got = itunes_fn(_query(r["game"]))
             except Exception:
-                continue
+                return 1
             write_tracklist(r, got or [], tracks_dir)
         else:
-            continue  # headline rows with no game name: nothing to look up
+            return None
         r.pop("topTracks", None)
-    return looked
+        return 1
+
+
+TRACKS_RETRY_DAYS = 30   # a row whose tracklist check found nothing is checked again this often
+TRACKS_RETRY_CAP = 40    # rows the empty-tracklist retry may look up in one run
+
+
+def retry_empty_tracks(releases, state, now, album_fn, itunes_fn, cap=TRACKS_RETRY_CAP, playlist_fn=ytm_playlist,
+                       tracks_dir=None, songs_pins=None):
+    """tracksN 0 marks a check that found nothing, and nothing ever looked
+    again. Such rows are looked up again every TRACKS_RETRY_DAYS, at most
+    `cap` a run: never-retried rows first, then the longest waiting, newest
+    release first within each. `state["tracks"]` keeps each row's last
+    retry. -> (rows looked up, rows that gained tracks)."""
+    tracks_dir = Path(tracks_dir) if tracks_dir else DATA_PATH.parent / "tracks"
+    if songs_pins is None:
+        songs_pins = screen_override_sets(load_screen_overrides())["songs"]
+    last = state.setdefault("tracks", {})
+    today = now.date()
+    empty = [r for r in releases if r.get("tracksN") == 0 and not r.get("retired")]
+    live = {r["id"] for r in empty}
+    for rid in [k for k in last if k not in live]:
+        del last[rid]  # gained tracks, or retired
+    due = [r for r in empty if r["id"] not in last
+           or today >= datetime.fromisoformat(last[r["id"]]).date() + timedelta(days=TRACKS_RETRY_DAYS)]
+    due.sort(key=lambda r: (r["id"] in last, last.get(r["id"], ""), _neg_date(r.get("date"))))
+    looked = gained = 0
+    for r in due:
+        if looked >= cap:
+            break
+        if not (r.get("ytmAlbumUrl") or r.get("game")):
+            continue  # nothing to look up until it has a game name
+        looked += 1
+        last[r["id"]] = today.isoformat()
+        backup = r.get("tracksN")
+        del r["tracksN"]
+        if _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins) is None or "tracksN" not in r:
+            r["tracksN"] = backup  # a transient failure keeps the old marker
+        if r.get("tracksN"):
+            gained += 1
+    return looked, gained
+
+
+def _neg_date(d):
+    """Sort key putting the newest date first."""
+    return tuple(-ord(c) for c in (d or ""))
 
 
 def entry_categories(entry):
@@ -490,9 +545,35 @@ _GAME_SUFFIX = re.compile(
     re.IGNORECASE)
 
 
+_MUSIC_OF = re.compile(r"\b(?:the\s+)?music\s+(?:of|from|for)\s+(.+)$", re.IGNORECASE)
+_OST_WORD = re.compile(r"\s*[-–—:(+]*\s*(?:(?:original|official|complete|digital)\s+)*"
+                       r"(?:soundtracks?|sound\s*track|\bost\b|\bscore\b)", re.IGNORECASE)
+_STEAM_DASH = re.compile(r"\s+(?:-{1,2}|–|—)\s+")
+
+
 def _steam_game(title):
-    game = _GAME_SUFFIX.sub("", title).strip(" -–—:")
-    return game if game and game != title.strip() else None
+    """The game a Steam soundtrack belongs to, from its title: a trailing
+    soundtrack suffix comes off; failing that "The Music of X" gives X, a
+    soundtrack word mid-title cuts there ("Kepler 186F Soundtrack -
+    Battlecry"), and last a spaced dash does ("Brigador - Vol. I"), or,
+    with nothing else to go on, a colon ("UNBEATABLE: DEMO TAPES")."""
+    t = title.strip()
+    game = _GAME_SUFFIX.sub("", t).strip(" -–—:")
+    if game and game != t:
+        return game
+    m, cut = _MUSIC_OF.search(t), None
+    if m:
+        t = m.group(1).strip()
+    else:
+        cut = _OST_WORD.search(t)
+        if cut and cut.start() > 0:
+            t = t[:cut.start()]
+    if _STEAM_DASH.search(t):
+        t = _STEAM_DASH.split(t, maxsplit=1)[0]
+    elif not m and not (cut and cut.start() > 0) and ": " in t:
+        t = t.split(": ", 1)[0]
+    t = _GAME_SUFFIX.sub("", t).strip(" -–—:+(")
+    return t if len(t) >= 2 and t != title.strip() else None
 
 
 _STEAM_HASHED = re.compile(r"/apps/\d+/[0-9a-f]{40}/")
@@ -2601,21 +2682,44 @@ def steam_gate(items, releases, resolve, state, now, cap=STEAM_WAIT_SEARCH_CAP, 
     return out
 
 
-def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP):
-    """Fill ytmAlbumUrl for recent rows that lack one, with the same strict
-    matcher. Bounded per run; unresolved rows retry until they age out."""
+RESOLVE_BACKOFF_MAX = 16   # days: a row the resolver keeps missing is searched after 1, 2, 4, 8, then every 16 days
+
+
+def _resolve_due(entry, today):
+    if not entry:
+        return True
+    wait = min(2 ** max(entry.get("n", 1) - 1, 0), RESOLVE_BACKOFF_MAX)
+    return today >= datetime.fromisoformat(entry["last"]).date() + timedelta(days=wait)
+
+
+def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP, state=None):
+    """Fill ytmAlbumUrl for recent game rows that lack one (or lack art),
+    with the same strict matcher: newest first, at most `cap` lookups a run.
+    With `state` (game-recheck-state.json), a row that misses backs off
+    (searched again after 1, 2, 4, 8, then every 16 days) so the cap reaches
+    new rows instead of the same old ones every day. A row that already
+    has a tracklist from Apple's catalog is never given an album here: the
+    diary keys ♥s by track title, so a new tracklist could orphan them. The
+    match is held in state for a person to decide. Unresolved rows retry
+    until they age out of the window."""
+    today = now.date()
     cutoff = (now - timedelta(days=RESOLVE_WINDOW_DAYS)).strftime("%Y-%m-%d")
+    backoff = state.setdefault("resolve", {}) if state is not None else {}
+    held = state.setdefault("held", {}) if state is not None else {}
     claimed = claimed_albums(releases)
+    cands = [r for r in releases if _medium(r) == "game" and not r.get("retired")
+             and r.get("date") and r["date"] >= cutoff and not (r.get("ytmAlbumUrl") and r.get("art"))
+             and r["id"] not in held]
+    live = {r["id"] for r in cands}
+    for rid in [k for k in backoff if k not in live]:
+        del backoff[rid]  # found, held, or aged out of the window
+    cands.sort(key=lambda r: (r["date"], r["id"]), reverse=True)
     looked = filled = 0
-    for r in releases:
-        if _medium(r) != "game":
-            continue  # film and tv rows are born with an album or not at all
-        if not r.get("date") or r["date"] < cutoff:
-            continue
-        if r.get("ytmAlbumUrl") and r.get("art"):
-            continue
+    for r in cands:
         if looked >= cap:
             break
+        if not _resolve_due(backoff.get(r["id"]), today):
+            continue
         looked += 1
         norm = normalize_title(r["title"])
         year = None
@@ -2628,11 +2732,16 @@ def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP):
         except Exception:
             continue
         hit = _match_album(results, norm, year=year) or _match_album_within(results, norm)
-        if not hit:
+        if not hit or (not r.get("ytmAlbumUrl") and hit["url"] in claimed):
+            if state is not None:  # one album, one row: a claimed album counts as a miss
+                e = backoff.get(r["id"]) or {"n": 0}
+                backoff[r["id"]] = {"last": today.isoformat(), "n": e["n"] + 1}
             continue
+        backoff.pop(r["id"], None)
         if not r.get("ytmAlbumUrl"):
-            if hit["url"] in claimed:
-                continue  # one album, one row: never let a second row wear it
+            if (r.get("tracksN") or 0) > 0 and state is not None:
+                held[r["id"]] = {"album": hit["url"], "albumTitle": hit["title"], "since": today.isoformat()}
+                continue
             claimed.add(hit["url"])
             r["ytmAlbumUrl"] = hit["url"]
             r.pop("tracks", None)  # refresh with the album's own tracklist
@@ -2764,6 +2873,32 @@ def load_recheck_state(path):
     return {"films": {}, "runs": []}
 
 
+def load_game_recheck(path):
+    """game-recheck-state.json: the resolver's per-row backoff
+    {id: {last, n}}, the albums it held back {id: {album, albumTitle,
+    since}}, and the empty-tracklist retry's last look {id: date}."""
+    try:
+        d = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        d = {}
+    d = d if isinstance(d, dict) else {}
+    return {k: dict(d.get(k) or {}) for k in ("resolve", "held", "tracks")}
+
+
+def fill_steam_games(releases):
+    """Name the game on live Steam rows that have none, from the title
+    (_steam_game), so their tracklist check has something to look up."""
+    n = 0
+    for r in releases:
+        if (not r.get("game") and not r.get("retired") and _medium(r) == "game"
+                and any(s.get("name") == "steam" for s in r.get("sources") or [])):
+            game = _steam_game(r["title"])
+            if game:
+                r["game"] = game
+                n += 1
+    return n
+
+
 def load_steam_waiting(path):
     try:
         d = json.loads(Path(path).read_text(encoding="utf-8"))
@@ -2786,7 +2921,7 @@ def load_data(path):
 
 def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
         itunes_fn=catalog_tracks, data_path=DATA_PATH, now=None, date_fn=album_release_date,
-        window_path=None, recheck_path=None, waiting_path=None):
+        window_path=None, recheck_path=None, waiting_path=None, games_path=None):
     now = now or datetime.now(timezone.utc)
     seen_at = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     data = load_data(data_path)
@@ -2805,6 +2940,9 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
     waiting_path = Path(waiting_path) if waiting_path else collector_dir / "steam-waiting.json"
     waiting_state = load_steam_waiting(waiting_path)
     waiting_before = json.dumps(waiting_state, sort_keys=True)
+    games_path = Path(games_path) if games_path else collector_dir / "game-recheck-state.json"
+    games_state = load_game_recheck(games_path)
+    games_before = json.dumps(games_state, sort_keys=True)
     have = {screen_tmdb_id(r) for r in releases
             if r.get("medium") == "film" and r.get("ytmAlbumUrl") and not r.get("retired")} - {None}
     ok = 0
@@ -2845,13 +2983,23 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
         print(f"claimed-album guard: {len(dropped)} newcomer rows dropped: "
               + "; ".join(f"{d} (album worn by {o})" for d, o in dropped))
 
-    looked, filled = resolve_albums(releases, resolve_fn, now)
-    print(f"album resolver: {looked} lookups, {filled} filled")
+    named = fill_steam_games(releases)
+    if named:
+        print(f"steam game names: {named} rows named")
+    looked, filled = resolve_albums(releases, resolve_fn, now, state=games_state)
+    print(f"album resolver: {looked} lookups, {filled} filled, {len(games_state['resolve'])} backing off, "
+          f"{len(games_state['held'])} held (an album found for a row whose tracklist carries hearts' titles)")
     ga, gm = gaas_albums(releases, resolve_fn, seen_at)
     print(f"live-service albums: {ga} new, {gm} merged")
     fetched = fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP,
                           tracks_dir=Path(data_path).parent / "tracks")
     print(f"tracklists: {fetched} looked up")
+    retried, gained = retry_empty_tracks(releases, games_state, now, album_fn, itunes_fn,
+                                         tracks_dir=Path(data_path).parent / "tracks")
+    print(f"empty tracklists: {retried} looked up again, {gained} gained tracks")
+    if json.dumps(games_state, sort_keys=True) != games_before:
+        games_path.parent.mkdir(parents=True, exist_ok=True)
+        games_path.write_text(json.dumps(games_state, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     print(weak_match_summary(releases))
 
     if json.dumps(releases, sort_keys=True, ensure_ascii=False) != before:

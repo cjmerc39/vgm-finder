@@ -11,7 +11,10 @@ the Liked-songs view, the Playlists builder in Library, and
 
 (The Steam intake gate shipped 2026-12-13: Steam soundtracks join only once
 they match a YT Music album and wait in `collector/steam-waiting.json`
-until then; see the README.)
+until then; see the README. The same day the resolver went newest first with
+a per-row backoff, empty tracklists started a 30-day retry, Steam rows with
+no game name got one, and the one-time game album catch-up was built; its
+dry-run review waits on CJ before apply.)
 
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once

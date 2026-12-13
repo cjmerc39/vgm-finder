@@ -118,7 +118,12 @@ def test_steam_art_keeps_hashed_capsules():
     ("Ori and the Blind Forest (Additional Soundtrack)", "Ori and the Blind Forest"),
     ("Dying Light Original Soundtrack", "Dying Light"),
     ("Stardew Valley 1.6 Original Sound Track", "Stardew Valley 1.6"),
-    ("Fight Songs: The Music Of Team Fortress 2", None),  # no soundtrack suffix to strip
+    ("Fight Songs: The Music Of Team Fortress 2", "Team Fortress 2"),
+    ("Kepler 186F Soundtrack - Battlecry", "Kepler 186F"),  # a soundtrack word mid-title
+    ("Black Myth: Wukong Soundtrack Selection", "Black Myth: Wukong"),
+    ("Hunt: Showdown 1896 – Port Sulphur Band – The Testament", "Hunt: Showdown 1896"),
+    ("UNBEATABLE: DEMO TAPES", "UNBEATABLE"),  # nothing else to go on: the colon
+    ("Incredibox Tracks", None),
     ("OST", None),
 ])
 def test_steam_game_derivation(title, game):
@@ -781,7 +786,7 @@ def test_new_entry_shape_matches_schema():
 
 def test_run_collects_all_sources_and_is_stable(tmp_path, monkeypatch):
     monkeypatch.setattr(collect, "TRACKS_CAP", 100)  # settle every row in run one
-    data_path, waiting_path = tmp_path / "releases.json", tmp_path / "steam-waiting.json"
+    data_path, waiting_path = tmp_path / "data" / "releases.json", tmp_path / "steam-waiting.json"
     assert collect.run(fetch_fn=fixture_fetch, resolve_fn=fake_resolve, album_fn=no_album, itunes_fn=no_itunes,
                        data_path=data_path, now=NOW, waiting_path=waiting_path) == 0
     data = json.loads(data_path.read_text(encoding="utf-8"))
@@ -807,7 +812,7 @@ def test_run_survives_one_source_failing(tmp_path, capsys):
         if "steampowered" in url:
             raise OSError("simulated network failure")
         return fixture_fetch(url)
-    data_path = tmp_path / "releases.json"
+    data_path = tmp_path / "data" / "releases.json"  # its state files land in tmp_path / "collector"
     assert collect.run(fetch_fn=flaky, resolve_fn=fake_resolve, album_fn=no_album, itunes_fn=no_itunes,
                        data_path=data_path, now=NOW, waiting_path=tmp_path / "w.json") == 0
     out = capsys.readouterr().out
@@ -819,7 +824,7 @@ def test_run_fails_red_when_every_source_fails(tmp_path, capsys):
     def dead(url):
         raise OSError("nope")
     assert collect.run(fetch_fn=dead, resolve_fn=no_resolve, album_fn=no_album, itunes_fn=no_itunes,
-                       data_path=tmp_path / "releases.json", now=NOW) == 1
+                       data_path=tmp_path / "data" / "releases.json", now=NOW) == 1
     assert "::error::" in capsys.readouterr().out
 
 
