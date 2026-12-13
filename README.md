@@ -108,6 +108,20 @@ tag it again. Rows that already have an Apple tracklist follow the same
 keep-every-title rule as the resolver, and the ones that would lose a title
 go to `collector/tracklist-review.md`.
 
+`older` is a third step, a dry run only, for game rows dated before 2026
+that the strict matcher missed (God of War 2018's album is "God of War
+(PlayStation Soundtrack)"; Half-Life 2's is just "Half-Life 2" by Valve,
+uploaded in 2020). Its looser rule (`older_match` in `catchup.py`) wants the
+album's words, less platform and label words and any bracketed Japanese,
+Chinese or Korean copy, to equal the game's; refuses cover, tribute, remix,
+arrangement, piano, orchestrated, lo-fi, anime, film and fan albums; keeps
+a reboot's album with the row of its era; and needs evidence: a credited
+artist who is the row's composer, developer or publisher, or 1,000,000+
+plays with soundtrack wording. It keeps every search result in
+`collector/catchup/older-state.json`, so the rule can be judged again
+without searching, and writes `collector/catchup/review-older.md`, weakest
+evidence first. Nothing is applied from it yet.
+
 `collector/backfill.py` (dispatch `.github/workflows/backfill.yml`) walks
 the classics into the catalog: Steam's most-reviewed soundtracks plus
 IGDB's top-rated games (200+ ratings) checked against YTM. Capped per run

@@ -20,13 +20,21 @@
             was and listed in collector/tracklist-review.md with the titles
             that would be lost.
 
+  older     A dry run only, for rows dated before 2026: the looser rule in
+            older_match (see its docstring) over every such row still
+            without an album, results kept in collector/catchup/older-state.json
+            and the matches written to collector/catchup/review-older.md,
+            weakest evidence first. No row changes; there is no apply for it yet.
+
   python collector/catchup.py dry-run --cap 400
   python collector/catchup.py apply
+  python collector/catchup.py older --cap 1500
 """
 from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -197,15 +205,235 @@ def apply(releases, state, album_fn, itunes_fn, tracks_dir, games_state, playlis
     return applied
 
 
+# ---------------- the looser rule for older rows (dry run only) ----------------
+
+OLDER_BEFORE = "2026"
+OLDER_PLAYS_FLOOR = 1_000_000
+# words an older album title adds without naming different music: platform and label names
+_OLDER_IGNORE = collect._TOKENS_OK | {"playstation", "xbox", "nintendo", "switch", "ps1", "ps2", "ps3", "ps4",
+                                     "ps5", "pc", "steam", "ea", "games", "sound", "track", "tracks", "with"}
+_CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+_CJK_GROUP = re.compile(r"[「『【〔（(][^」』】〕）)]*[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af][^」』】〕）)]*[」』】〕）)]")
+_OLDER_BLOCK = re.compile(r"\b(covers?|tribute|remix(es|ed)?|medley|lullab\w*|lo-?fi|8-?bit|chill|movie|motion picture"
+                          r"|film|anime|animation|tv series|orchestrat\w*|piano|acoustic|unofficial|inspired"
+                          r"|playlist|arrange\w*|fan)\b", re.IGNORECASE)
+_CORP = re.compile(r"\b(corporation|corp|inc|ltd|llc|co|entertainment|studios?|games|interactive|software"
+                   r"|productions|music)\b")
+
+
+def _older_words(title, year=None):
+    t = _CJK_GROUP.sub(" ", title)
+    words = collect._numfold(collect.normalize_title(t)).split()
+    out = set()
+    for w in words:
+        if w in _OLDER_IGNORE or w == "i" or _CJK.search(w):
+            continue
+        if year and re.fullmatch(r"(19|20)\d\d", w) and abs(int(w) - year) <= 1:
+            continue  # "God of War (2005)" on the 2005 game names its year, not other music
+        out.add(w)
+    return out
+
+
+def _maker(name):
+    return " ".join(_CORP.sub(" ", collect.normalize_title(name or "")).split())
+
+
+def older_match(row, results, album_fn, taken, same_game_years=()):
+    """The looser rule for rows dated before 2026. Classic albums carry words
+    the strict rule refuses ("God of War (PlayStation Soundtrack)", "Mass
+    Effect (EA Games Soundtrack)"), a Japanese copy of the title (Breath of
+    the Wild), no soundtrack wording at all ("Half-Life 2" by Valve), and
+    upload years far from the game's. Accepted when all hold:
+      name      the album's words, less platform and label words and any
+                bracketed Japanese, Chinese or Korean copy, equal the game's;
+      clean     the collector's own album checks pass (covers acts, film and
+                stage wording, self-credits) and the title carries no cover,
+                tribute, remix, arrangement, piano, orchestrated, lo-fi,
+                anime, film or fan wording;
+      era       the album is not older than the game by more than 2 years,
+                an album naming a year in its title must name the game's,
+                and one uploaded long after goes to the row nearest its year
+                among rows of the same game (a reboot keeps its own);
+      evidence  a credited artist is one of the row's composers, or is the
+                row's developer or publisher, or the album has 1,000,000+
+                plays; an album without soundtrack wording needs one of the
+                first two.
+    -> a proposal dict, or (None, reasons by album title)."""
+    game = row.get("game") or row["title"]
+    year = int(row["date"][:4])
+    want = _older_words(game, year)
+    composers = {collect.normalize_title(c) for c in row.get("composers") or []}
+    makers = {_maker(m) for m in (row.get("company"), row.get("publisher")) if m} - {""}
+    why = {}
+    for r in results or []:
+        title = r.get("title", "")
+        if r.get("resultType") != "album" or not r.get("browseId"):
+            continue
+        url = "https://music.youtube.com/browse/" + r["browseId"]
+        if not want or _older_words(title, year) != want:
+            why[title] = "name"
+            continue
+        if url in taken:
+            why[title] = "album worn by another row"
+            continue
+        if _OLDER_BLOCK.search(title):
+            why[title] = "cover/tribute/arrangement/film wording"
+            continue
+        wording = bool(collect._SOUNDTRACKY.search(_CJK_GROUP.sub(" ", title)))
+        hit = collect._hit_from(r) if wording else collect._hit_from(dict(r, title=title + " (Original Soundtrack)"))
+        if not hit:
+            why[title] = "collector album checks (covers act, film wording or self-credit)"
+            continue
+        ay = int(r["year"]) if str(r.get("year") or "").isdigit() else None
+        if ay is not None and ay < year - 2:
+            why[title] = f"album ({ay}) older than the game"
+            continue
+        named = [int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", title)]
+        if named and not any(abs(y - year) <= 1 for y in named):
+            why[title] = f"album names another year ({named[0]})"
+            continue
+        if not named and ay is not None and ay > year + 2 and any(abs(y - ay) < abs(year - ay) for y in same_game_years):
+            why[title] = f"album ({ay}) nearer another row of the same game"
+            continue
+        artists = [a["name"] for a in r.get("artists", []) if a.get("name")]
+        ev = None
+        if any(collect.normalize_title(a) in composers for a in artists):
+            ev = "composer"
+        elif any(_maker(a) and _maker(a) in makers for a in artists):
+            ev = "developer/publisher"
+        album = album_fn(r["browseId"]) or {}
+        tracks = collect.ytm_tracks_from(album)
+        plays = collect._plays_total(tracks)
+        if ev is None and wording and (plays or 0) >= OLDER_PLAYS_FLOOR:
+            ev = "plays"
+        if ev is None:
+            why[title] = "no evidence (no known composer or maker credited, plays under 1M or no soundtrack wording)"
+            continue
+        return {"album": url, "albumTitle": title, "evidence": ev, "albumYear": ay,
+                "albumArtists": collect.album_artists_of(album) or artists, "composers": hit["composers"],
+                "art": hit["art"], "tracks": len(tracks), "plays": plays, "rowTitle": row["title"],
+                "rowDate": row.get("date"), "rowTracks": row.get("tracksN")}, why
+    return None, why
+
+
+def _slim(results):
+    return [{"title": r.get("title"), "browseId": r.get("browseId"), "year": r.get("year"),
+             "resultType": r.get("resultType"), "artists": [{"name": a.get("name")} for a in r.get("artists") or []],
+             "thumbnails": [{"url": t.get("url"), "width": t.get("width")} for t in (r.get("thumbnails") or [])[-1:]]}
+            for r in results or []]
+
+
+def older_dry_run(releases, ostate, resolve, album_fn, skip=(), cap=1500, log=print):
+    """Search every albumless game row dated before 2026 and judge it with
+    older_match. Search results are kept so the rule can be judged again
+    without searching. Changes no row."""
+    if not ostate.get("queue"):
+        ostate["queue"] = [rid for rid in candidates(releases)
+                           if (next(r for r in releases if r["id"] == rid).get("date") or "9") < OLDER_BEFORE]
+        ostate["cursor"] = 0
+    ostate.setdefault("results", {})
+    by_id = {r["id"]: r for r in releases}
+    years = {}
+    for r in releases:
+        if collect._medium(r) == "game" and not r.get("retired") and r.get("date"):
+            years.setdefault(collect.normalize_title(r.get("game") or r["title"]), []).append((r["id"], int(r["date"][:4])))
+    searched = errors = 0
+    while ostate["cursor"] < len(ostate["queue"]) and searched < cap:
+        rid = ostate["queue"][ostate["cursor"]]
+        r = by_id.get(rid)
+        if r is None or r.get("retired") or r.get("ytmAlbumUrl") or rid in skip:
+            ostate["cursor"] += 1
+            continue
+        searched += 1
+        try:
+            ostate["results"][rid] = _slim(resolve(collect._query(r["title"])))
+        except Exception as exc:
+            errors += 1
+            if errors >= 5:
+                log(f"::warning::older pass stopped after 5 search errors (last: {exc}); the cursor holds")
+                break
+            continue
+        ostate["cursor"] += 1
+    done = ostate["cursor"] >= len(ostate["queue"])
+    log(f"older pass: {searched} rows searched ({ostate['cursor']} of {len(ostate['queue'])})")
+    judge_older(releases, ostate, album_fn, years, skip, log)
+    if done:
+        log("older pass complete: review collector/catchup/review-older.md; nothing is applied")
+    return done
+
+
+def judge_older(releases, ostate, album_fn, years, skip=(), log=print):
+    by_id = {r["id"]: r for r in releases}
+    taken = set(collect.claimed_albums(releases))
+    props = {}
+    order = sorted(ostate["results"], key=lambda rid: ((by_id.get(rid) or {}).get("date") or "", rid), reverse=True)
+    for rid in order:
+        r = by_id.get(rid)
+        if r is None or r.get("retired") or r.get("ytmAlbumUrl") or rid in skip:
+            continue
+        same = [y for i, y in years.get(collect.normalize_title(r.get("game") or r["title"]), []) if i != rid]
+        try:
+            p, _ = older_match(r, ostate["results"][rid], album_fn, taken, same)
+        except Exception:
+            continue
+        if p:
+            props[rid] = p
+            taken.add(p["album"])
+    ostate["proposals"] = props
+    log(f"older pass: {len(props)} matches proposed from {len(ostate['results'])} rows searched")
+
+
+_EV_ORDER = {"plays": 0, "developer/publisher": 1, "composer": 2}
+
+
+def review_older_md(ostate, rejected=()):
+    props = ostate.get("proposals") or {}
+    by_ev = {}
+    for p in props.values():
+        by_ev[p["evidence"]] = by_ev.get(p["evidence"], 0) + 1
+    rows = sorted(props.items(), key=lambda kv: (_EV_ORDER[kv[1]["evidence"]], kv[1]["plays"] or 0))
+    lines = ["# Older albums: looser-rule dry run", "",
+             f"{len(ostate.get('results') or {})} game rows dated before 2026 without an album were searched; "
+             f"**{len(props)} matches proposed**: " + ", ".join(f"{n} on {k}" for k, n in
+                                                                sorted(by_ev.items(), key=lambda kv: _EV_ORDER[kv[0]])) + ".",
+             "", "Nothing is applied. The rule: the album's words, less platform and label words and any "
+             "bracketed Japanese, Chinese or Korean copy, equal the game's; no cover, tribute, remix, "
+             "arrangement, piano, orchestrated, lo-fi, anime, film or fan wording; not older than the "
+             "game; and evidence: a credited artist is the row's composer or its developer or publisher, "
+             "or 1,000,000+ plays. Looser matches come first: plays alone, then developer or publisher, "
+             "then composer.", "",
+             "| row id | row title | date | proposed album | album artists | album year | tracks | plays | evidence | row tracklist |",
+             "|---|---|---|---|---|---|---|---|---|---|"]
+    for rid, p in rows:
+        mark = " (rejected earlier)" if rid in rejected else ""
+        lines.append("| " + " | ".join(_cell(x) for x in (
+            rid + mark, p["rowTitle"], p["rowDate"], p["albumTitle"], ", ".join(p["albumArtists"] or []),
+            p["albumYear"], p["tracks"], f"{p['plays']:,}" if p["plays"] is not None else "", p["evidence"],
+            p["rowTracks"] if p.get("rowTracks") is not None else "never checked")) + " |")
+    return "\n".join(lines) + "\n"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["dry-run", "apply"])
+    ap.add_argument("step", choices=["dry-run", "apply", "older"])
     ap.add_argument("--cap", type=int, default=DRY_RUN_CAP)
     args = ap.parse_args(argv)
     state_path = CATCHUP_DIR / "state.json"
     state = load_state(state_path)
     data = collect.load_data(collect.DATA_PATH)
     releases = data["releases"]
+    if args.step == "older":
+        opath = CATCHUP_DIR / "older-state.json"
+        try:
+            ostate = json.loads(opath.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            ostate = {}
+        games = collect.load_game_recheck(collect.ROOT / "collector" / "game-recheck-state.json")
+        skip = set(games.get("review") or {})  # already matched, waiting on the track-title review
+        older_dry_run(releases, ostate, collect.ytm_resolve, collect.ytm_album, skip=skip, cap=args.cap)
+        opath.write_text(json.dumps(ostate, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        (CATCHUP_DIR / "review-older.md").write_text(review_older_md(ostate, state["rejected"]), encoding="utf-8")
+        return 0
     if args.step == "dry-run":
         dry_run(releases, state, collect.ytm_resolve, collect.ytm_album, cap=args.cap)
         save_state(state, state_path)

@@ -86,3 +86,94 @@ def test_apply_attaches_reviewed_albums_and_keeps_every_title_or_reviews(tmp_pat
     assert x["ytmAlbumUrl"] is None  # rejected in review
     assert "2 albums attached (1 rows had no tracklist, 1 kept every title" in logs[-1]
     assert catchup.apply(rels, state, page, lambda q: None, tmp_path, games, log=lambda m: None) == 0
+
+
+# ---- the looser rule for older rows ----
+
+def album(title, artists, year, bid="b"):
+    return {"resultType": "album", "browseId": bid, "title": title, "year": str(year),
+            "artists": [{"name": a} for a in artists], "thumbnails": [{"url": "https://yt3/x", "width": 544}]}
+
+
+def page(plays):
+    return lambda b: {"tracks": [{"title": "T", "videoId": "v", "views": f"{plays}", "artists": []}]}
+
+
+def old_row(rid, game, date, **kw):
+    return row(rid, f"{game} Soundtrack", date, game=game, **kw)
+
+
+def test_older_rule_takes_label_words_and_a_composer_credit():
+    r = old_row("god-of-war", "God of War", "2018-04-20", composers=["Bear McCreary"])
+    p, _ = catchup.older_match(r, [album("God of War (PlayStation Soundtrack)", ["Bear McCreary"], 2018)], page(10), set())
+    assert p and p["evidence"] == "composer"
+
+
+def test_older_rule_takes_a_bare_name_credited_to_the_developer_years_late():
+    r = old_row("half-life-2", "Half-Life 2", "2004-11-16", company="Valve", publisher="Valve Corporation")
+    p, _ = catchup.older_match(r, [album("Half-Life 2", ["Valve"], 2020)], page(10), set())
+    assert p and p["evidence"] == "developer/publisher"
+
+
+def test_older_rule_ignores_a_bracketed_japanese_copy_of_the_title():
+    r = old_row("botw", "The Legend of Zelda: Breath of the Wild", "2017-03-03", composers=["Manaka Kataoka"])
+    t = "The Legend of Zelda: Breath of the Wild (Original Soundtrack)「ゼルダの伝説 ブレス オブ ザ ワイルド（オリジナル・サウンドトラック）」"
+    p, _ = catchup.older_match(r, [album(t, ["maats", "Manaka Kataoka"], 2026)], page(10), set())
+    assert p and p["evidence"] == "composer"
+
+
+def test_older_rule_takes_plays_alone_only_with_soundtrack_wording():
+    r = old_row("mass-effect", "Mass Effect", "2007-11-20")
+    va = [album("Mass Effect (EA Games Soundtrack)", ["Various Artists"], 2007)]
+    assert catchup.older_match(r, va, page(2_000_000), set())[0]["evidence"] == "plays"
+    assert catchup.older_match(r, va, page(900_000), set())[0] is None
+    bare = [album("Mass Effect", ["Someone Else"], 2007)]
+    assert catchup.older_match(r, bare, page(50_000_000), set())[0] is None  # no wording: plays are not enough
+
+
+def test_older_rule_refuses_covers_tributes_film_and_the_anime_album():
+    r = old_row("botw", "The Legend of Zelda: Breath of the Wild", "2017-03-03", composers=["Manaka Kataoka"])
+    p, why = catchup.older_match(r, [album("The Legend of Zelda: Breath of the Wild", ["The Versions"], 2017)],
+                                 page(5_000_000), set())
+    assert p is None and "no evidence" in why["The Legend of Zelda: Breath of the Wild"]
+    p, why = catchup.older_match(r, [album("The Legend of Zelda: Breath of the Wild (Piano Covers)", ["Kataoka Fan"], 2017)],
+                                 page(5_000_000), set())
+    assert p is None
+    n = old_row("naruto", "Naruto Shippuden: Ultimate Ninja Storm 4", "2016-02-04")
+    p, why = catchup.older_match(n, [album("NARUTO SHIPPUDEN ORIGINAL SOUNDTRACK", ["Yasuharu Takanashi"], 2016)],
+                                 page(300_000_000), set())
+    assert p is None and why["NARUTO SHIPPUDEN ORIGINAL SOUNDTRACK"] == "name"
+    s = old_row("sa", "San Andreas", "2004-10-26")
+    p, _ = catchup.older_match(s, [album("San Andreas (Original Motion Picture Soundtrack)", ["Andrew Lockington"], 2015)],
+                               page(5_000_000), set())
+    assert p is None
+
+
+def test_older_rule_keeps_a_reboot_album_with_its_own_row():
+    old = old_row("god-of-war-2005", "God of War", "2005-03-22", composers=["Bear McCreary"])
+    reboot = album("God of War (PlayStation Soundtrack)", ["Bear McCreary"], 2018)
+    p, why = catchup.older_match(old, [reboot], page(10), set(), same_game_years=[2018])
+    assert p is None and "nearer another row" in why[reboot["title"]]
+    named = album("God of War (2005) (Original Soundtrack from the Video Game)", ["Gerard Marino"], 2025)
+    p, _ = catchup.older_match(dict(old, composers=["Gerard Marino"]), [named], page(10), set(), same_game_years=[2018])
+    assert p and p["evidence"] == "composer"  # the title names the game's year
+    new = old_row("god-of-war", "God of War", "2018-04-20", composers=["Gerard Marino"])
+    assert catchup.older_match(new, [named], page(10), set(), same_game_years=[2005])[0] is None
+
+
+def test_older_rule_never_takes_an_album_another_row_wears_or_an_older_album():
+    r = old_row("x", "Some Classic", "2010-01-01", composers=["A Composer"])
+    a = album("Some Classic (Original Soundtrack)", ["A Composer"], 2010, bid="worn")
+    assert catchup.older_match(r, [a], page(10), {"https://music.youtube.com/browse/worn"})[0] is None
+    assert catchup.older_match(r, [album("Some Classic (Original Soundtrack)", ["A Composer"], 2005)], page(10), set())[0] is None
+
+
+def test_the_older_dry_run_changes_no_row_and_writes_the_review():
+    rels = [old_row("half-life-2", "Half-Life 2", "2004-11-16", company="Valve"),
+            old_row("new", "Brand New", "2026-05-01")]
+    before = json.dumps(rels, sort_keys=True)
+    ostate, logs = {}, []
+    done = catchup.older_dry_run(rels, ostate, lambda q: [album("Half-Life 2", ["Valve"], 2020)], page(10), log=logs.append)
+    assert done and ostate["queue"] == ["half-life-2"] and json.dumps(rels, sort_keys=True) == before
+    md = catchup.review_older_md(ostate)
+    assert "**1 matches proposed**: 1 on developer/publisher" in md and "| half-life-2 |" in md

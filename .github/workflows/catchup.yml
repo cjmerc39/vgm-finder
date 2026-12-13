@@ -1,6 +1,7 @@
 name: Game album catch-up
 # One time. Dispatch dry-run until it reports "catch-up dry run complete",
 # then stop: collector/catchup/review.md is read and signed off before apply.
+# older is a dry run only for rows dated before 2026 (review-older.md).
 on:
   workflow_dispatch:
     inputs:
@@ -12,6 +13,7 @@ on:
         options:
           - dry-run
           - apply
+          - older
       cap:
         description: Rows searched per dry run
         required: false

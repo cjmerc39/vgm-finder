@@ -15,7 +15,8 @@ until then; see the README. The same day the resolver went newest first with
 a per-row backoff, empty tracklists started a 30-day retry, Steam rows with
 no game name got one, and the one-time game album catch-up was built; its
 dry-run review was signed off with 14 rejections. A row with an Apple
-tracklist takes an album only when every track title is kept. Loading: the catalog fetches
+tracklist takes an album only when every track title is kept. A looser
+rule for pre-2026 classics is in a dry-run review (review-older.md). Loading: the catalog fetches
 revalidate with no-cache instead of skipping the cache, and a network-first
 service worker keeps an offline copy, off with ?nosw.)
 
