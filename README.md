@@ -94,8 +94,10 @@ fits the row (the 1993 DOOM row had been credited to Mick Gordon).
 `collector/era_review.py` is the dry run that finds rows already wearing
 another era's list: any two live game rows whose track files share 80% or
 more of their titles, judged by which album the list came from, written to
-`collector/era-review.md` (and `collector/era-plan.json`) for sign-off. It
-changes no row. IGDB needs
+`collector/era-review.md` (and `collector/era-plan.json`) for sign-off,
+with a closing section on rows wearing another game's album, checked against
+the album itself (Evil Genius, Modern Warfare 3, Silent Hill 2). It changes
+no row. IGDB needs
 `TWITCH_CLIENT_ID` / `TWITCH_CLIENT_SECRET` (free at dev.twitch.tv) in the
 environment; without them that source warns and the rest still run.
 

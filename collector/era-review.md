@@ -116,3 +116,19 @@ Wikidata is now asked with a year check over every IGDB link a row carries. The 
 | row | date | now | would be | why | Wikidata links (years) |
 |---|---|---|---|---|---|
 | `doom` | 1993 | Mick Gordon | Aubrey Hodges, Robert Prince | same composers as doom-2016 (2016) | doom--2 (2016, 2017): Mick Gordon; doom (1993, 1994, 1995, 1996, 1997, 2001, 2006, 2012): Aubrey Hodges, Robert Prince |
+
+## Wrong album wearers
+
+### evil-genius (2004) wears the Evil Genius 2 album
+
+- Its album is "Evil Genius 2: World Domination (Original Soundtrack)" by James Hannigan (YouTube Music gives no year), 13 tracks; evil-genius-2-world-domination's own list shares 13 of its 13 titles with it.
+- **Proposal:** move the album link, album title and tracklist to `evil-genius-2-world-domination` (it has no album and no composer; it would gain James Hannigan from the album), and clear `evil-genius` back to unchecked so the 2004 game is looked up again with the era check. James Hannigan scored both games, so the 2004 row's composer stays.
+
+### Call of Duty: Modern Warfare 3
+
+- `call-of-duty-modern-warfare-3` (2011) is right: its album is "Call of Duty: Modern Warfare 3 (Original Game Soundtrack)" (2011, Brian Tyler), with the 2011 game's tracks ("Prague Hostilities" is on its list).
+- `call-of-duty-modern-warfare-3-2023` is a duplicate of `call-of-duty-modern-warfare-iii-2023`: same date (2023-11-10), same IGDB game (call-of-duty-modern-warfare-iii on both), and its 24 titles are 24 of the other row's 24. It has no album; its title, "Call of Duty: Modern Warfare 3 (Original Game Soundtrack)", is the 2011 album's wording, which is why it got its own id. **Confirmed.** It goes in the duplicates plan; its tracklist is the right game's, so the era review keeps it.
+
+### silent-hill-2 (2001)
+
+- Its album is "SILENT HILL2 （Original Soundtrack）", 2001, by AKIRA YAMAOKA, 30 tracks (White Noiz; Promise (Reprise); Theme of Laura among them), and its list is that album's (30 of 30 titles). **It is the 2001 original, not the remake**, so the 2001 row keeps it. The remake's album is "SILENT HILL 2 ORIGINAL SOUNDTRACK -2024-" (93 tracks), proposed above for `silent-hill2-2024`. The 2024 row's own title, "SILENT HILL2 （Original Soundtrack）", is the 2001 album's name, which is how its list was copied.

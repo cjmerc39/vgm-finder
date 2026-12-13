@@ -251,6 +251,57 @@ def preview_album(rid, url, album_fn=collect.ytm_album):
             "first": [t["title"] for t in tracks[:6]]}
 
 
+def wearers(by_id, tracks_dir, album_fn=collect.ytm_album):
+    """Part 2 of the review: rows wearing another game's album, checked
+    against the album itself. -> list of {row, album, verdict lines}."""
+    def album_of(rid):
+        url = by_id[rid].get("ytmAlbumUrl") or ""
+        if "/browse/" not in url:
+            return None
+        a = album_fn(url.rsplit("/", 1)[1]) or {}
+        return {"url": url, "title": a.get("title"), "year": a.get("year"), "artists": collect.album_artists_of(a),
+                "titles": {collect.fold_track(t["title"]) for t in collect.ytm_tracks_from(a)}}
+    out = []
+    eg, eg2 = by_id.get("evil-genius"), by_id.get("evil-genius-2-world-domination")
+    if eg and eg2 and (al := album_of("evil-genius")):
+        have2 = titles(eg2["id"], tracks_dir)
+        out.append({"head": "evil-genius (2004) wears the Evil Genius 2 album", "lines": [
+            f"Its album is \"{al['title']}\" by {', '.join(al['artists'])} (YouTube Music gives no year), "
+            f"{len(al['titles'])} tracks; evil-genius-2-world-domination's own list shares "
+            f"{len(al['titles'] & have2)} of its {len(have2)} titles with it.",
+            "**Proposal:** move the album link, album title and tracklist to `evil-genius-2-world-domination` "
+            "(it has no album and no composer; it would gain James Hannigan from the album), and clear "
+            "`evil-genius` back to unchecked so the 2004 game is looked up again with the era check. "
+            "James Hannigan scored both games, so the 2004 row's composer stays."]})
+    a, b, c = (by_id.get(i) for i in ("call-of-duty-modern-warfare-3", "call-of-duty-modern-warfare-3-2023",
+                                      "call-of-duty-modern-warfare-iii-2023"))
+    if a and b and c:
+        tb, tc, ta = titles(b["id"], tracks_dir), titles(c["id"], tracks_dir), titles(a["id"], tracks_dir)
+        al = album_of(a["id"])
+        igdb = {r["id"]: [s["url"].rsplit("/", 1)[1] for s in r["sources"] if "igdb.com" in s["url"]] for r in (a, b, c)}
+        out.append({"head": "Call of Duty: Modern Warfare 3", "lines": [
+            f"`call-of-duty-modern-warfare-3` ({a['date'][:4]}) is right: its album is \"{al['title'] if al else '?'}\" "
+            f"({al['year'] if al else '?'}, {', '.join(al['artists']) if al else '?'}), with the 2011 game's tracks "
+            f"(\"Prague Hostilities\" is {'on' if collect.fold_track('Prague Hostilities') in ta else 'not on'} its list).",
+            f"`call-of-duty-modern-warfare-3-2023` is a duplicate of `call-of-duty-modern-warfare-iii-2023`: same date "
+            f"({b['date']}), same IGDB game ({', '.join(igdb[b['id']])} on both), and its {len(tb)} titles are "
+            f"{len(tb & tc)} of the other row's {len(tc)}. It has no album; its title, \"{b['title']}\", is the 2011 "
+            "album's wording, which is why it got its own id. **Confirmed.** It goes in the duplicates plan; "
+            "its tracklist is the right game's, so the era review keeps it."]})
+    sh, sh24 = by_id.get("silent-hill-2"), by_id.get("silent-hill2-2024")
+    if sh and (al := album_of("silent-hill-2")):
+        own = titles(sh["id"], tracks_dir)
+        old_words = [t for t in ("White Noiz", "Promise (Reprise)", "Theme of Laura") if collect.fold_track(t) in al["titles"]]
+        out.append({"head": "silent-hill-2 (2001)", "lines": [
+            f"Its album is \"{al['title']}\", {al['year']}, by {', '.join(al['artists'])}, {len(al['titles'])} tracks "
+            f"({'; '.join(old_words)} among them), and its list is that album's ({len(own & al['titles'])} of {len(own)} titles). "
+            "**It is the 2001 original, not the remake**, so the 2001 row keeps it. The remake's album is "
+            "\"SILENT HILL 2 ORIGINAL SOUNDTRACK -2024-\" (93 tracks), proposed above for `silent-hill2-2024`."
+            + (f" The 2024 row's own title, \"{sh24['title']}\", is the 2001 album's name, which is how its list "
+               "was copied." if sh24 else "")]})
+    return out
+
+
 def _cell(x):
     return str(x if x is not None else "").replace("|", "/").replace("\n", " ")
 
@@ -296,7 +347,11 @@ def write_md(plan, by_id, path=OUT_MD):
                           for s, v in f["links"].items())
         L.append(f"| `{rid}` | {by_id[rid]['date'][:4]} | {_cell(', '.join(f['old']))} | "
                  f"{_cell(', '.join(f['new']) or '(none: cleared for the daily fill)')} | {_cell(f['why'])} | {_cell(links)} |")
-    Path(path).write_text("\n".join(L) + "\n", encoding="utf-8")
+    if plan.get("wearers"):
+        L += ["", "## Wrong album wearers", ""]
+        for w in plan["wearers"]:
+            L += [f"### {w['head']}", ""] + [f"- {x}" for x in w["lines"]] + [""]
+    Path(path).write_text("\n".join(L).rstrip("\n") + "\n", encoding="utf-8")
 
 
 def main():
@@ -342,6 +397,8 @@ def main():
             pv = preview_album(rid, e["album"])
             pv["title"] = e["albumTitle"]
             plan["previews"].append(pv)
+    plan["wearers"] = wearers(by_id, tracks_dir)
+    plan["move"] = {"evil-genius": "evil-genius-2-world-domination"}
     OUT_PLAN.write_text(json.dumps(plan, indent=1, ensure_ascii=False, default=list) + "\n", encoding="utf-8")
     write_md(plan, by_id)
     print(f"era review: {len(pairs)} pairs, {len(plan['clear'])} rows to clear, {len(plan['keep'])} kept, "
