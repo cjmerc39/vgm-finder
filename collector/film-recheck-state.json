@@ -3538,16 +3538,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-12",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 2,
-   "searched": 3,
-   "searches": 3,
-   "tracked": 139
-  },
-  {
    "date": "2026-11-13",
    "deferred": 0,
    "due": 4,
@@ -3835,6 +3825,16 @@
    "recorded": 5,
    "searched": 6,
    "searches": 9,
+   "tracked": 177
+  },
+  {
+   "date": "2026-12-13",
+   "deferred": 0,
+   "due": 0,
+   "found": 0,
+   "recorded": 0,
+   "searched": 0,
+   "searches": 0,
    "tracked": 177
   }
  ]
