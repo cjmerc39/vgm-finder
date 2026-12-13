@@ -17,9 +17,62 @@ Album: [1999 TOKOYO Building Original Soundtrack](https://music.youtube.com/brow
 Album: [Danchi Days (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_dzRL5HGhuzA) · current tracklist 1 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
 - Summer's Here (Danchi Days Original Game Soundtrack)
 
+## Doom II: Hell on Earth Soundtrack (`doom-ii-hell-on-earth`)
+Album: [DOOM II (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_kmdEJ0ZcAKL) · current tracklist 21 tracks · found by catch-up on 2026-12-13 · 4 titles would be lost:
+- The Ultimate Conquest
+- Title
+- Intermission
+- Endgame
+
 ## Golden Swirl Soundtrack (`golden-swirl`)
 Album: [Golden Swirl (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_4R30V7lgFjk) · current tracklist 1 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
 - Golden Ember (Golden Swirl Original Soundtrack)
+
+## Look Outside Soundtrack (`look-outside`)
+Album: [Look Outside (Original Soundtrack)](https://music.youtube.com/browse/MPREb_VlyU49m0Hbh) · current tracklist 72 tracks · found by catch-up on 2026-12-13 · 4 titles would be lost:
+- Welcome to Eugene's New Management
+- Paying Rent
+- Rent is Late
+- 4phidTra1l5
+
+## Overwatch Soundtrack (`overwatch-2023`)
+Album: [Overwatch (Original Soundtrack)](https://music.youtube.com/browse/MPREb_Ggh6wyCJmD7) · current tracklist 18 tracks · found by catch-up on 2026-12-13 · 18 titles would be lost:
+- Overwatch
+- Skirmish
+- Radioactive
+- Assault
+- Crossroads
+- Citadel
+- Fortress
+- Predicament
+- Escape
+- Strider
+- Core
+- Overload
+- Chopper
+- Breach
+- Echoes
+- Transgression
+- Odyssey
+- Prometheus
+
+## Samorost 2 Soundtrack (`samorost-2`)
+Album: [Samorost 2 (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_HTiOjLHRrFz) · current tracklist 14 tracks · found by catch-up on 2026-12-13 · 11 titles would be lost:
+- Intro
+- Poklop
+- Kompotarna-a
+- Kompotarna-b
+- Kompotarna-c
+- Boduar
+- Konec
+- Lesik-a
+- Lesik-b
+- Majak
+- Outro
+
+## Session Seven Soundtrack (`session-seven`)
+Album: [Session Seven Original Soundtrack](https://music.youtube.com/browse/MPREb_nCnjy05lbxM) · current tracklist 12 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
+- Main Theme
 
 ## Tokyo Xtreme Racer ORIGINAL SOUNDTRACK (`tokyo-xtreme-racer`)
 Album: [Tokyo Xtreme Racer ORIGINAL SOUNDTRACK](https://music.youtube.com/browse/MPREb_EpOHdXb1lXW) · current tracklist 50 tracks · found by catch-up on 2026-12-13 · 28 titles would be lost:
@@ -52,37 +105,9 @@ Album: [Tokyo Xtreme Racer ORIGINAL SOUNDTRACK](https://music.youtube.com/browse
 - Shadows
 - Reignite
 
-## Look Outside Soundtrack (`look-outside`)
-Album: [Look Outside (Original Soundtrack)](https://music.youtube.com/browse/MPREb_VlyU49m0Hbh) · current tracklist 72 tracks · found by catch-up on 2026-12-13 · 4 titles would be lost:
-- Welcome to Eugene's New Management
-- Paying Rent
-- Rent is Late
-- 4phidTra1l5
-
-## Overwatch Soundtrack (`overwatch-2023`)
-Album: [Overwatch (Original Soundtrack)](https://music.youtube.com/browse/MPREb_Ggh6wyCJmD7) · current tracklist 18 tracks · found by catch-up on 2026-12-13 · 18 titles would be lost:
-- Overwatch
-- Skirmish
-- Radioactive
-- Assault
-- Crossroads
-- Citadel
-- Fortress
-- Predicament
-- Escape
-- Strider
-- Core
-- Overload
-- Chopper
-- Breach
-- Echoes
-- Transgression
-- Odyssey
-- Prometheus
-
-## Session Seven Soundtrack (`session-seven`)
-Album: [Session Seven Original Soundtrack](https://music.youtube.com/browse/MPREb_nCnjy05lbxM) · current tracklist 12 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
-- Main Theme
+## Warcraft III: Reign of Chaos Soundtrack (`warcraft-iii-reign-of-chaos`)
+Album: [Warcraft III: Reign of Chaos (Original Soundtrack)](https://music.youtube.com/browse/MPREb_e9ujfV6CHJQ) · current tracklist 4 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
+- Return to Kalimdor
 
 ## Workers & Resources: Soviet Republic - Soundtrack (`workers-resources-soviet-republic`)
 Album: [Soviet Republic (Original Soundtrack)](https://music.youtube.com/browse/MPREb_HAWbPxpi4gt) · current tracklist 33 tracks · found by catch-up on 2026-12-13 · 11 titles would be lost:
@@ -97,28 +122,3 @@ Album: [Soviet Republic (Original Soundtrack)](https://music.youtube.com/browse/
 - Perestroika
 - The Vodka Waltz
 - Smychka
-
-## Samorost 2 Soundtrack (`samorost-2`)
-Album: [Samorost 2 (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_HTiOjLHRrFz) · current tracklist 14 tracks · found by catch-up on 2026-12-13 · 11 titles would be lost:
-- Intro
-- Poklop
-- Kompotarna-a
-- Kompotarna-b
-- Kompotarna-c
-- Boduar
-- Konec
-- Lesik-a
-- Lesik-b
-- Majak
-- Outro
-
-## Warcraft III: Reign of Chaos Soundtrack (`warcraft-iii-reign-of-chaos`)
-Album: [Warcraft III: Reign of Chaos (Original Soundtrack)](https://music.youtube.com/browse/MPREb_e9ujfV6CHJQ) · current tracklist 4 tracks · found by catch-up on 2026-12-13 · 1 titles would be lost:
-- Return to Kalimdor
-
-## Doom II: Hell on Earth Soundtrack (`doom-ii-hell-on-earth`)
-Album: [DOOM II (Original Game Soundtrack)](https://music.youtube.com/browse/MPREb_kmdEJ0ZcAKL) · current tracklist 21 tracks · found by catch-up on 2026-12-13 · 4 titles would be lost:
-- The Ultimate Conquest
-- Title
-- Intermission
-- Endgame
