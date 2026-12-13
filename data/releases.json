@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:29:12Z",
+  "updatedAt": "2026-12-13T04:54:46Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -4236,7 +4236,18 @@
       "composersFrom": "steam",
       "company": "Obb Studio Inc.",
       "publisher": "Paras Games",
-      "tracksN": 22
+      "tracksN": 22,
+      "moods": [
+        "peaceful",
+        "nostalgic",
+        "joyful"
+      ],
+      "moodsN": [
+        5,
+        5,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "world-of-goo",
@@ -4888,7 +4899,18 @@
         "Fantasy"
       ],
       "tracksN": 50,
-      "publisher": "Supergiant Games"
+      "publisher": "Supergiant Games",
+      "moods": [
+        "epic",
+        "intense",
+        "ominous"
+      ],
+      "moodsN": [
+        17,
+        16,
+        15
+      ],
+      "moodsV": 2
     },
     {
       "id": "nine-sols",
@@ -6194,7 +6216,18 @@
       "composersFrom": "steam",
       "company": "Ghost Ship Games",
       "publisher": "Coffee Stain Publishing",
-      "tracksN": 30
+      "tracksN": 30,
+      "moods": [
+        "driving",
+        "intense",
+        "suspenseful"
+      ],
+      "moodsN": [
+        26,
+        12,
+        10
+      ],
+      "moodsV": 2
     },
     {
       "id": "milk-outside-a-bag-of-milk-outside-a-bag-of-milk",
@@ -6516,7 +6549,18 @@
       "composersFrom": "steam",
       "company": "Game Science",
       "publisher": "Game Science",
-      "tracksN": 1
+      "tracksN": 1,
+      "moods": [
+        "intense",
+        "epic",
+        "heroic"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "ori-and-the-blind-forest",
@@ -6834,7 +6878,18 @@
       "composersFrom": "steam",
       "company": "Cyprus Games",
       "publisher": "Cyprus Games",
-      "tracksN": 5
+      "tracksN": 5,
+      "moods": [
+        "ominous",
+        "intense",
+        "eerie"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "samorost-2",
@@ -7098,7 +7153,18 @@
       "composersFrom": "steam",
       "company": "Dead Mage",
       "publisher": "11 bit studios",
-      "tracksN": 20
+      "tracksN": 20,
+      "moods": [
+        "mysterious",
+        "tender",
+        "ominous"
+      ],
+      "moodsN": [
+        4,
+        4,
+        3
+      ],
+      "moodsV": 2
     },
     {
       "id": "there-is-no-game-wrong-dimension",
@@ -8037,7 +8103,18 @@
       "composersFrom": "steam",
       "company": "Amanita Design",
       "publisher": "Amanita Design",
-      "tracksN": 14
+      "tracksN": 14,
+      "moods": [
+        "playful",
+        "mysterious",
+        "suspenseful"
+      ],
+      "moodsN": [
+        4,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "katana-zero",
@@ -17429,11 +17506,10 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=%E6%95%91%E5%9B%BD%E3%81%AE%E3%82%B9%E3%83%8D%E3%82%B8%E3%83%B3%E3%82%AB%3ASentinel+Girls2+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_hpJ876sWZ2E",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2845170/header.jpg",
       "notable": true,
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -17443,7 +17519,22 @@
       ],
       "composersFrom": "steam",
       "company": "hinyari9",
-      "publisher": "hinyari9"
+      "publisher": "hinyari9",
+      "albumTitle": "Sentinel Girls 2 (Original Soundtrack)",
+      "ytmPlaylistId": "OLAK5uy_mN88m-IHBZlyk-PRbCLCzCgXYw_2TFqaI",
+      "tracksN": 7,
+      "playsTotal": 746000,
+      "moods": [
+        "tender",
+        "driving",
+        "heroic"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "the-forgotten",
@@ -19106,7 +19197,7 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Retro+Rewind+-+Video+Store+Simulator+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_Q2Ei4Xpk5WK",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4453100/5f1b4704f692b8c8eacf08dab39c7116610cf373/capsule_231x87.jpg",
       "notable": true,
       "console": false,
@@ -19115,13 +19206,18 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Business"
       ],
       "composersFrom": "steam",
       "company": "Blood Pact Studios",
-      "publisher": "Blood Pact Studios"
+      "publisher": "Blood Pact Studios",
+      "ytmPlaylistId": "OLAK5uy_lR7DEK5ecqJCdukPhlEkfsALYHxR45jR4",
+      "tracksN": 10,
+      "playsTotal": 124,
+      "moods": [],
+      "moodsN": [],
+      "moodsV": 2
     },
     {
       "id": "creature-kitchen",
@@ -97402,7 +97498,18 @@
       "tracksN": 1,
       "playsTotal": 150,
       "company": "Madwreck",
-      "publisher": "Fonetap"
+      "publisher": "Fonetap",
+      "moods": [
+        "hopeful",
+        "tender",
+        "romantic"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "the-skin-stapler",
@@ -99446,7 +99553,18 @@
       "tracksN": 13,
       "playsTotal": 746,
       "company": "Blazing Planet Studio",
-      "publisher": "Blazing Planet Studio"
+      "publisher": "Blazing Planet Studio",
+      "moods": [
+        "intense",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        4,
+        3,
+        3
+      ],
+      "moodsV": 2
     },
     {
       "id": "duskfade",
@@ -99946,7 +100064,18 @@
       "tracksN": 14,
       "playsTotal": 28608,
       "company": "HazeDenki",
-      "publisher": ""
+      "publisher": "",
+      "moods": [
+        "intense",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        4,
+        3,
+        3
+      ],
+      "moodsV": 2
     },
     {
       "id": "wagotabi",
@@ -101836,7 +101965,18 @@
       "tracksN": 4,
       "playsTotal": 427,
       "company": "Wargaming Group Limited",
-      "publisher": "Wargaming Group Limited"
+      "publisher": "Wargaming Group Limited",
+      "moods": [
+        "ominous",
+        "intense",
+        "driving"
+      ],
+      "moodsN": [
+        4,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "lsdos",
@@ -106055,7 +106195,18 @@
       "tracksN": 10,
       "playsTotal": 92,
       "company": "Cristi G",
-      "publisher": "Cristi G"
+      "publisher": "Cristi G",
+      "moods": [
+        "joyful",
+        "nostalgic",
+        "laid-back"
+      ],
+      "moodsN": [
+        8,
+        4,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "四十四次日落",
@@ -106708,7 +106859,18 @@
       "tracksN": 11,
       "playsTotal": 535599,
       "company": "Randwerk",
-      "publisher": "Sidekick Publishing"
+      "publisher": "Sidekick Publishing",
+      "moods": [
+        "playful",
+        "intense",
+        "hopeful"
+      ],
+      "moodsN": [
+        3,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "faaast-penguin-original-soundtrack-vol-2",
@@ -107097,7 +107259,18 @@
       "tracksN": 37,
       "playsTotal": 501973,
       "company": "HIGH-END Games",
-      "publisher": "HIGH-END Games"
+      "publisher": "HIGH-END Games",
+      "moods": [
+        "joyful",
+        "playful",
+        "heroic"
+      ],
+      "moodsN": [
+        9,
+        8,
+        6
+      ],
+      "moodsV": 2
     },
     {
       "id": "嘉豪-原声集",
@@ -107316,7 +107489,18 @@
       "tracksN": 8,
       "playsTotal": 1575,
       "company": "Mheep",
-      "publisher": "Mheep"
+      "publisher": "Mheep",
+      "moods": [
+        "intense",
+        "transcendent",
+        "epic"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "tacos-the-adventurous-couple-s-original-story-season-1",
@@ -107532,7 +107716,18 @@
       "tracksN": 46,
       "playsTotal": 9478,
       "company": "Chris Cote",
-      "publisher": "Kwalee"
+      "publisher": "Kwalee",
+      "moods": [
+        "peaceful",
+        "mysterious",
+        "eerie"
+      ],
+      "moodsN": [
+        11,
+        10,
+        10
+      ],
+      "moodsV": 2
     },
     {
       "id": "code-terraform",
@@ -107734,7 +107929,18 @@
       "tracksN": 16,
       "playsTotal": 61,
       "company": "Iconic Games",
-      "publisher": ""
+      "publisher": "",
+      "moods": [
+        "driving",
+        "playful",
+        "joyful"
+      ],
+      "moodsN": [
+        6,
+        6,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "volley-guns",
@@ -403038,10 +403244,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=RIG+Riot+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_6DLiLaR8Z20",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5176640/43e5ebf68e0f10b5db2deba6f9651588af1a4d7a/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Survival"
@@ -403052,7 +403257,21 @@
       ],
       "composersFrom": "steam",
       "company": "Sage Boatman",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_lOmxam5RFxksMmnD13yPZYKH7j9RTtV90",
+      "tracksN": 14,
+      "playsTotal": 407,
+      "moods": [
+        "intense",
+        "driving",
+        "playful"
+      ],
+      "moodsN": [
+        5,
+        4,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "marvel-s-wolverine",
@@ -405548,7 +405767,18 @@
       "tracksN": 38,
       "playsTotal": 1015,
       "company": "Ice Goat Games",
-      "publisher": ""
+      "publisher": "",
+      "moods": [
+        "intense",
+        "epic",
+        "mysterious"
+      ],
+      "moodsN": [
+        7,
+        7,
+        6
+      ],
+      "moodsV": 2
     },
     {
       "id": "and-who-is-the-maiden",
@@ -410767,7 +410997,18 @@
       "tracksN": 22,
       "playsTotal": 187,
       "company": "Team Metacarpo",
-      "publisher": "Team Metacarpo"
+      "publisher": "Team Metacarpo",
+      "moods": [
+        "intense",
+        "ominous",
+        "suspenseful"
+      ],
+      "moodsN": [
+        6,
+        4,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "world-of-tanks-heat-season-2",
@@ -410802,7 +411043,18 @@
       "tracksN": 3,
       "playsTotal": 363,
       "company": "Wargaming Group Limited",
-      "publisher": ""
+      "publisher": "",
+      "moods": [
+        "intense",
+        "ominous",
+        "epic"
+      ],
+      "moodsN": [
+        2,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "minecraft-dungeons-ii",
@@ -411405,7 +411657,18 @@
       "tracksN": 18,
       "playsTotal": 470,
       "company": "jacoRPG",
-      "publisher": "Sokpop Collective"
+      "publisher": "Sokpop Collective",
+      "moods": [
+        "intense",
+        "mysterious",
+        "peaceful"
+      ],
+      "moodsN": [
+        5,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "holy-warriors-the-rift-soundtrack-cd-2-a-dream",
@@ -412019,7 +412282,18 @@
       "tracksN": 21,
       "playsTotal": 194024,
       "company": "Nikita Sozidar",
-      "publisher": "tinyBuild"
+      "publisher": "tinyBuild",
+      "moods": [
+        "intense",
+        "epic",
+        "heroic"
+      ],
+      "moodsN": [
+        9,
+        9,
+        5
+      ],
+      "moodsV": 2
     },
     {
       "id": "gamble-hunters",
@@ -412340,7 +412614,18 @@
       "tracksN": 53,
       "playsTotal": 157,
       "company": "Micah Venis Mckeithen",
-      "publisher": "Micah Venis Mckeithen"
+      "publisher": "Micah Venis Mckeithen",
+      "moods": [
+        "playful",
+        "mysterious",
+        "intense"
+      ],
+      "moodsN": [
+        16,
+        9,
+        9
+      ],
+      "moodsV": 2
     },
     {
       "id": "the-dream-of-a-cockspur",
@@ -413087,7 +413372,18 @@
       "tracksN": 3,
       "playsTotal": 155,
       "company": "BCVHS",
-      "publisher": "BCVHS"
+      "publisher": "BCVHS",
+      "moods": [
+        "ominous",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "film-doing-life",
@@ -417487,7 +417783,18 @@
       "tracksN": 18,
       "playsTotal": 46,
       "company": "CanOpener",
-      "publisher": "CanOpener"
+      "publisher": "CanOpener",
+      "moods": [
+        "eerie",
+        "intense",
+        "mysterious"
+      ],
+      "moodsN": [
+        6,
+        5,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "permafrost",
@@ -417924,7 +418231,18 @@
       "tracksN": 8,
       "playsTotal": 103,
       "company": "Periklis Ntrekis",
-      "publisher": "SAE Athens Labs"
+      "publisher": "SAE Athens Labs",
+      "moods": [
+        "eerie",
+        "mysterious",
+        "ominous"
+      ],
+      "moodsN": [
+        3,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "navy-island-confidential",
@@ -418341,7 +418659,18 @@
       "tracksN": 20,
       "playsTotal": 645,
       "company": "Chuhai Labs",
-      "publisher": "Balor Games"
+      "publisher": "Balor Games",
+      "moods": [
+        "intense",
+        "epic",
+        "heroic"
+      ],
+      "moodsN": [
+        10,
+        6,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "film-street-fighter",
@@ -419403,7 +419732,18 @@
       "tracksN": 21,
       "playsTotal": 457,
       "company": "Maru VR",
-      "publisher": "Maru VR"
+      "publisher": "Maru VR",
+      "moods": [
+        "intense",
+        "ominous",
+        "epic"
+      ],
+      "moodsN": [
+        5,
+        4,
+        3
+      ],
+      "moodsV": 2
     },
     {
       "id": "scam-line",
@@ -420606,10 +420946,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=BLOODVILLE+%28Original+Game+Soundtrack%29",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_EFcuhsBFnr7",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4956680/9574c0d5c6f2d6e56a0af936084287832f6c18b7/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -420620,7 +420959,21 @@
       ],
       "composersFrom": "steam",
       "company": "Horia Andrei",
-      "publisher": "Horia Andrei"
+      "publisher": "Horia Andrei",
+      "ytmPlaylistId": "OLAK5uy_m4NHw_F0DPOLCuhqe0_fDBXpx1nWL70iw",
+      "tracksN": 11,
+      "playsTotal": 420,
+      "moods": [
+        "intense",
+        "driving",
+        "peaceful"
+      ],
+      "moodsN": [
+        4,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "puzzle-rain",
@@ -420895,10 +421248,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=WOIM+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_yNvbaQMRjiA",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5445110/b70cfb5a9896613ca3eefd5b4f4baf193c9ce8b4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Puzzle",
@@ -420907,7 +421259,21 @@
       ],
       "composersFrom": "steam",
       "company": "dogspawn.net",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_kmlBygm_dlTapV-Qp4iVQSnu7nfce4eKs",
+      "tracksN": 9,
+      "playsTotal": 259,
+      "moods": [
+        "peaceful",
+        "wonder",
+        "laid-back"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "film-le-roi-du-game",
@@ -423017,10 +423383,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=1453%3A+Fall+of+Constantinople+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_b9p5M57pGhq",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5308710/c20440028ef4fbe03af2df3666f5a1d7ba678111/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Adventure",
@@ -423029,7 +423394,21 @@
       ],
       "composersFrom": "steam",
       "company": "3Cats Studio",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_mLZGp7iIuJj8Kt4T54RVGn-G11QcU1lvY",
+      "tracksN": 6,
+      "playsTotal": 185,
+      "moods": [
+        "intense",
+        "epic",
+        "tender"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "anomalith-digital-select-mini",
@@ -424406,10 +424785,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Rat+Game+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_ugdSuICjMiK",
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5472970/e3dffa142c169c354564286a62e85ed99e1b5ae5/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -424418,7 +424796,21 @@
       ],
       "composersFrom": "steam",
       "company": "Tumult Kollektiv",
-      "publisher": "Sokpop Collective"
+      "publisher": "Sokpop Collective",
+      "ytmPlaylistId": "OLAK5uy_kqtgtJZ6gC4NJASKbF-i0bnAjacwGXlHU",
+      "tracksN": 7,
+      "playsTotal": 119,
+      "moods": [
+        "playful",
+        "intense",
+        "eerie"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "battle-nap",
@@ -425001,10 +425393,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Baby+Peak+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_UxA2ytfl4Tt",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5465660/b74cb9b2de798d8418c6a95e895995f82b076e97/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "themes": [],
       "genres": [
@@ -425013,7 +425404,21 @@
         "Simulator"
       ],
       "company": "Analiz Games",
-      "publisher": "Analiz Games"
+      "publisher": "Analiz Games",
+      "ytmPlaylistId": "OLAK5uy_kHuk03YcMndr6tEHKqdVG0nDZjP5uKIV0",
+      "tracksN": 9,
+      "playsTotal": 25,
+      "moods": [
+        "playful",
+        "joyful",
+        "intense"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "cyberdeck",
@@ -427549,10 +427954,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Astra+Bestiary+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_0lBJkWQg9q9",
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304610/8c19c3228c345a2050041f23bbf565ea7bacf286/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Role-playing (RPG)",
@@ -427561,7 +427965,21 @@
       ],
       "composersFrom": "steam",
       "company": "Bicho Feo",
-      "publisher": "Bicho Feo"
+      "publisher": "Bicho Feo",
+      "ytmPlaylistId": "OLAK5uy_kh6__Ex06RltCu5sqLvx1Xk3WnWyGTXQU",
+      "tracksN": 23,
+      "playsTotal": 135,
+      "moods": [
+        "intense",
+        "heroic",
+        "epic"
+      ],
+      "moodsN": [
+        5,
+        5,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "pulse-drive",
@@ -428011,10 +428429,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Neon+Rhythm+%2B+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_gygvqsyaaWJ",
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5381940/107111f5b2ebb89b8675a917f3e4b579d9661989/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -428024,7 +428441,21 @@
       ],
       "composersFrom": "steam",
       "company": "Figburn",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_kpzCw-AAyVSFn02kE3HMEL5jaBriNvySg",
+      "tracksN": 4,
+      "playsTotal": 9355,
+      "moods": [
+        "mysterious",
+        "dreamy",
+        "ominous"
+      ],
+      "moodsN": [
+        1,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "100-cafe-cats",
@@ -430435,7 +430866,7 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Takeover+2+Original+Soundtrack+Volume+1%3A+Francisco+Cerda",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_VLMcNQtO8TS",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5408630/b23b2abeb236e7a95745c93e379bc24802760512/capsule_231x87.jpg",
       "notable": true,
       "themes": [
@@ -430448,7 +430879,21 @@
       ],
       "composersFrom": "steam",
       "company": "Francisco Cerda",
-      "publisher": "Francisco Cerda"
+      "publisher": "Francisco Cerda",
+      "ytmPlaylistId": "OLAK5uy_kc-GYiv1wN99HIwfVZoGVCrLF-0K8xJNI",
+      "tracksN": 18,
+      "playsTotal": 6392,
+      "moods": [
+        "intense",
+        "driving",
+        "epic"
+      ],
+      "moodsN": [
+        6,
+        5,
+        3
+      ],
+      "moodsV": 2
     },
     {
       "id": "takeover-2-original-soundtrack-volume-2-gonzalo-varela",
@@ -434102,10 +434547,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=KAZ+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_8f7aroxA2ju",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5307480/0903c121032cb33be060aafe50956a4fd30238b4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Survival"
@@ -434116,7 +434560,21 @@
       ],
       "composersFrom": "steam",
       "company": "Kalinarm",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_lmgXIxGOkBbjz4tHUTDEIxkq4ibYqNTJU",
+      "tracksN": 7,
+      "playsTotal": 52,
+      "moods": [
+        "playful",
+        "intense",
+        "driving"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "funeral-for-the-sun",
@@ -434136,10 +434594,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Funeral+for+the+Sun+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_Wpp5iKg0lNc",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5490900/19d7aff5a59604fe444904a1406aeb9ca1bc5ab8/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Mystery"
       ],
@@ -434150,7 +434607,21 @@
       ],
       "composersFrom": "steam",
       "company": "Nicolás Cid Delgado",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_ltz2GAh7MZKb3yXViUhh_TNvzjYvP67v8",
+      "tracksN": 30,
+      "playsTotal": 3406,
+      "moods": [
+        "peaceful",
+        "nostalgic",
+        "mysterious"
+      ],
+      "moodsN": [
+        8,
+        5,
+        5
+      ],
+      "moodsV": 2
     },
     {
       "id": "melvor-idle-2-a-runescape-adventure",
@@ -434232,7 +434703,9 @@
       "title": "Crimson Desert Original Soundtrack Volume 2",
       "medium": "game",
       "game": "Crimson Desert",
-      "composers": [],
+      "composers": [
+        "PearlAbyssMusic"
+      ],
       "date": "2026-11-16",
       "sources": [
         {
@@ -434243,7 +434716,7 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Crimson+Desert+Original+Soundtrack+Volume+2",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_0yso8mszsEg",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5555930/da40c552dfbb9a8ad0de4d47c6b70d46561bb343/capsule_231x87.jpg",
       "notable": true,
       "themes": [
@@ -434255,7 +434728,21 @@
         "Adventure"
       ],
       "company": "Pearl Abyss",
-      "publisher": "Pearl Abyss"
+      "publisher": "Pearl Abyss",
+      "ytmPlaylistId": "OLAK5uy_n4UKCjiUyMljQThL0cQU31cjNaAc2T0jk",
+      "tracksN": 42,
+      "playsTotal": 173733,
+      "moods": [
+        "tender",
+        "nostalgic",
+        "heroic"
+      ],
+      "moodsN": [
+        13,
+        6,
+        6
+      ],
+      "moodsV": 2
     },
     {
       "id": "morimens-ost-vivian-ep-a-cuckoo-and-her-sparrows-nest",
@@ -434447,10 +434934,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Tied+to+the+Beat%3A+Song+Survivors+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_DP9TqRnMwcd",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5544100/d9dad950558423e71ea4ed57ad7a0531e9b096b5/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -434461,7 +434947,22 @@
       ],
       "composersFrom": "steam",
       "company": "Lianes8 Studio",
-      "publisher": "Lianes8 Studio"
+      "publisher": "Lianes8 Studio",
+      "albumTitle": "Tied to the Beat (Original Game Soundtrack)",
+      "ytmPlaylistId": "OLAK5uy_khSBQ0n0tFyB30UCH5mbkCelSsQ4eLKDI",
+      "tracksN": 15,
+      "playsTotal": 94,
+      "moods": [
+        "joyful",
+        "epic",
+        "heroic"
+      ],
+      "moodsN": [
+        4,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "you",
@@ -439030,10 +439531,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=The+Artisan+of+Glimmith+-+Official+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_L61Ml81xBao",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5617920/cbe05d5a2b7de55a7e9f7c80550d3fc975e1e766/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Puzzle",
@@ -439041,7 +439541,21 @@
       ],
       "composersFrom": "steam",
       "company": "Lunarch Studios",
-      "publisher": "Lunarch Studios"
+      "publisher": "Lunarch Studios",
+      "ytmPlaylistId": "OLAK5uy_mXF6BRMm8ShPF24awscSEbwow0iJS50IA",
+      "tracksN": 42,
+      "playsTotal": 1137,
+      "moods": [
+        "peaceful",
+        "tender",
+        "dreamy"
+      ],
+      "moodsN": [
+        18,
+        10,
+        9
+      ],
+      "moodsV": 2
     },
     {
       "id": "am-i-nima",
@@ -440805,13 +441319,26 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=CRYMACHINA+COMPLETE+SOUNDTRACK",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_X9WE89V119N",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5665970/d681f8a808f1f6d0fb124539ea9ddceb5d23c876/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "Sakuzyo",
-      "publisher": "sakuzyo.com"
+      "publisher": "sakuzyo.com",
+      "ytmPlaylistId": "OLAK5uy_m_gSsnMhLs40yioe_QDy95callYKj_u_w",
+      "tracksN": 46,
+      "playsTotal": 4343000,
+      "moods": [
+        "intense",
+        "epic",
+        "peaceful"
+      ],
+      "moodsN": [
+        13,
+        12,
+        8
+      ],
+      "moodsV": 2
     },
     {
       "id": "scholar-of-the-arcane-arts",
@@ -443537,10 +444064,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Golden+Trivia+Show+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_84tEfR2ZXfH",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5629630/4d51a2b5034d2a585e4ac6e1e3b1be6bb6dad2f0/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Comedy"
       ],
@@ -443550,7 +444076,21 @@
       ],
       "composersFrom": "steam",
       "company": "Majorariatto",
-      "publisher": "Majorariatto"
+      "publisher": "Majorariatto",
+      "ytmPlaylistId": "OLAK5uy_kK1P2RaetZUcjiwKJNs9EgjDgBUUgDyjw",
+      "tracksN": 8,
+      "playsTotal": 94,
+      "moods": [
+        "playful",
+        "wonder",
+        "heroic"
+      ],
+      "moodsN": [
+        4,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "walkers-soundtrack-supporter-pack",
@@ -443669,10 +444209,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=The+Lantern+Spirits+Original+Soundtrack",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_kuVPP6kwPBS",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5692630/ae2856ef8c22db6ac9e250d3822cbd7d21747bb3/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "themes": [
         "Action",
@@ -443683,7 +444222,21 @@
         "Indie"
       ],
       "company": "Risque Royalty",
-      "publisher": "Risque Royalty"
+      "publisher": "Risque Royalty",
+      "ytmPlaylistId": "OLAK5uy_kj-ji-qk1h59aNTJJ-JkTToge0llF9kdE",
+      "tracksN": 27,
+      "playsTotal": 49,
+      "moods": [
+        "ominous",
+        "intense",
+        "peaceful"
+      ],
+      "moodsN": [
+        6,
+        5,
+        5
+      ],
+      "moodsV": 2
     },
     {
       "id": "town-of-tinysville",
