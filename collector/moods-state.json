@@ -1,20 +1,9 @@
 {
- "tagged": 14795,
- "inputTokens": 15768077,
- "outputTokens": 5635976,
- "cost": 33.3194,
+ "tagged": 14845,
+ "inputTokens": 15820138,
+ "outputTokens": 5650086,
+ "cost": 33.442,
  "runs": [
-  {
-   "at": "2026-10-15T14:45:02Z",
-   "kind": "daily",
-   "tagged": 3,
-   "skipped": 0,
-   "failed": 0,
-   "inputTokens": 2883,
-   "outputTokens": 434,
-   "cost": 0.0051,
-   "remaining": 0
-  },
   {
    "at": "2026-10-16T14:35:39Z",
    "kind": "daily",
@@ -662,6 +651,17 @@
    "inputTokens": 50198,
    "outputTokens": 13989,
    "cost": 0.1201,
+   "remaining": 0
+  },
+  {
+   "at": "2026-12-13T04:59:11Z",
+   "kind": "backfill",
+   "tagged": 50,
+   "skipped": 0,
+   "failed": 0,
+   "inputTokens": 52061,
+   "outputTokens": 14110,
+   "cost": 0.1226,
    "remaining": 0
   }
  ]
