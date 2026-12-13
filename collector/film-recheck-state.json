@@ -80,6 +80,27 @@
     "vote_count": 9
    }
   },
+  "1090025": {
+   "aliases": [
+    "Chassol"
+   ],
+   "checked": [],
+   "composers": [
+    "Christophe Chassol"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     36
+    ],
+    "id": 1090025,
+    "original_title": "Le Faux Soir",
+    "poster_path": "/3axgXkTI7msWu29esAlEk3BL2Qq.jpg",
+    "release_date": "2026-12-02",
+    "title": "Le Faux Soir",
+    "vote_count": 5
+   }
+  },
   "1131943": {
    "aliases": [
     "Marcelo Uchoa Zarvos",
@@ -200,7 +221,8 @@
   "1241803": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Christophe Julien"
@@ -310,7 +332,9 @@
   },
   "1314786": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Manuel Riveiro"
    ],
@@ -1085,6 +1109,25 @@
     "vote_count": 5
    }
   },
+  "1532610": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Daniel Pemberton"
+   ],
+   "entry": {
+    "genre_ids": [
+     18,
+     36
+    ],
+    "id": 1532610,
+    "original_title": "INK",
+    "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+    "release_date": "2026-12-10",
+    "title": "INK",
+    "vote_count": 8
+   }
+  },
   "1532997": {
    "aliases": [],
    "checked": [
@@ -1226,6 +1269,23 @@
     "vote_count": 5
    }
   },
+  "1563891": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     18,
+     35
+    ],
+    "id": 1563891,
+    "original_title": "Mariage au go\u00fbt d'orange",
+    "poster_path": "/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+    "release_date": "2026-12-09",
+    "title": "Orange-Flavoured Wedding",
+    "vote_count": 7
+   }
+  },
   "1568060": {
    "aliases": [],
    "checked": [],
@@ -1344,6 +1404,22 @@
     "release_date": "2026-10-30",
     "title": "Collision Course",
     "vote_count": 6
+   }
+  },
+  "1584720": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1584720,
+    "original_title": "Recep \u0130vedik 8 - B\u00f6l\u00fcm 1: Veresiye",
+    "poster_path": "/ceBi43r8lBssQ59hFqWxzN1tJ0s.jpg",
+    "release_date": "2026-12-11",
+    "title": "Recep Ivedik 8 - Part 1: On Tab",
+    "vote_count": 11
    }
   },
   "1585239": {
@@ -2935,7 +3011,8 @@
   "1796883": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3196,7 +3273,9 @@
   },
   "1823907": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Nainita Desai"
    ],
@@ -3313,6 +3392,22 @@
     "vote_count": 9
    }
   },
+  "1841136": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10402
+    ],
+    "id": 1841136,
+    "original_title": "the eternal sunshine tour",
+    "poster_path": "/o3tdDiS2Fkvs0Ci54ZZph2e5vNt.jpg",
+    "release_date": "2026-12-12",
+    "title": "the eternal sunshine tour",
+    "vote_count": 5
+   }
+  },
   "1841173": {
    "aliases": [],
    "checked": [],
@@ -3376,7 +3471,8 @@
     "Evgueni Gasperine"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Evgueni Galperine",
@@ -3421,7 +3517,8 @@
   "947493": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3440,16 +3537,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-11",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 2,
-   "searched": 3,
-   "searches": 3,
-   "tracked": 137
-  },
   {
    "date": "2026-11-12",
    "deferred": 0,
@@ -3739,6 +3826,16 @@
    "searched": 7,
    "searches": 9,
    "tracked": 172
+  },
+  {
+   "date": "2026-12-13",
+   "deferred": 0,
+   "due": 6,
+   "found": 0,
+   "recorded": 5,
+   "searched": 6,
+   "searches": 9,
+   "tracked": 177
   }
  ]
 }

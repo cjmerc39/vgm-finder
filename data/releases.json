@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:10:15Z",
+  "updatedAt": "2026-12-13T01:55:26Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -419489,10 +419489,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=DROWSE+%28Original+Soundtrack%29",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_j5WJ4VOWsuX",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5347550/509ff2980d829ae6e6f9978d10dca2abd1c467e5/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 10,
       "themes": [
         "Thriller"
       ],
@@ -419512,7 +419511,10 @@
       ],
       "moodsV": 2,
       "company": "MILKY COCO GAMES",
-      "publisher": ""
+      "publisher": "",
+      "ytmPlaylistId": "OLAK5uy_m6U2QRJFwcAakY5kzac45ieToRC8FpptA",
+      "tracksN": 10,
+      "playsTotal": 2145
     },
     {
       "id": "nest-rivals",
@@ -419530,10 +419532,9 @@
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Nest+Rivals+%28Original+Game+Soundtrack%29",
-      "ytmAlbumUrl": null,
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_Ha81G11vwHR",
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5369560/528b60b549bf0ff2b242d25372a2745d9ab1946b/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 12,
       "moods": [
         "intense",
         "mysterious",
@@ -419546,7 +419547,10 @@
       ],
       "moodsV": 2,
       "company": "Turning Rook Games",
-      "publisher": "Turning Rook Games"
+      "publisher": "Turning Rook Games",
+      "ytmPlaylistId": "OLAK5uy_kIrOVAgJ3DUUf_4l25MGSgcZQk5t90Zpw",
+      "tracksN": 12,
+      "playsTotal": 144
     },
     {
       "id": "escape-everlit",
@@ -447267,6 +447271,217 @@
       "moodsN": [
         1,
         1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "arcana-gas-waterworks-inc",
+      "title": "Arcana, Gas & Waterworks Inc. Soundtrack",
+      "medium": "game",
+      "game": "Arcana, Gas & Waterworks Inc.",
+      "composers": [],
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5699590/Arcana_Gas_Waterworks_Inc_Soundtrack/",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Arcana%2C+Gas+%26+Waterworks+Inc.+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5699590/2499c4db1ba687132692101a677376902caaefca/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "company": "Shawn Rider",
+      "publisher": "Shawn Rider"
+    },
+    {
+      "id": "elysian-realms",
+      "title": "Elysian Realms Soundtrack",
+      "medium": "game",
+      "game": "Elysian Realms",
+      "composers": [
+        "Promethean Ventures"
+      ],
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5680680/Elysian_Realms_Soundtrack/",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Elysian+Realms+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5680680/97db08921134ee95138c9bea8421afea1eced5f7/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "company": "Promethean Ventures",
+      "publisher": "Promethean Ventures",
+      "composersFrom": "steam"
+    },
+    {
+      "id": "project-neunleben-alpha-defence-force",
+      "title": "Project NEUNLEBEN Alpha Defence Force Soundtrack",
+      "medium": "game",
+      "game": "Project NEUNLEBEN Alpha Defence Force",
+      "composers": [
+        "Messiah Inc."
+      ],
+      "date": "2026-12-12",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5706170/Project_NEUNLEBEN_Alpha_Defence_Force_Soundtrack/",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Project+NEUNLEBEN+Alpha+Defence+Force+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5706170/ddefbed4f0b0a9018d85ed9234cdbfd29c0e4fe5/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "company": "Fail Round Games",
+      "publisher": "Fail Round Games",
+      "composersFrom": "steam"
+    },
+    {
+      "id": "project-deepweb-eternal-nightmare",
+      "title": "Project DeepWeb: Eternal Nightmare Original Soundtrack",
+      "medium": "game",
+      "game": "Project DeepWeb: Eternal Nightmare",
+      "composers": [
+        "Ilya Petrovsky"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5064660/Project_DeepWeb_Eternal_Nightmare_Original_Soundtrack/",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Project+DeepWeb%3A+Eternal+Nightmare+Original+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5064660/e7d5abe05e8545339b112ca8e9501924dd40f3cc/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 17,
+      "themes": [
+        "Horror"
+      ],
+      "genres": [
+        "Point-and-click",
+        "Puzzle",
+        "Simulator"
+      ],
+      "company": "NightCat Studios",
+      "publisher": "NightCat Studios",
+      "composersFrom": "steam",
+      "moods": [
+        "intense",
+        "eerie",
+        "mysterious"
+      ],
+      "moodsN": [
+        4,
+        4,
+        4
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "die-asche-von-dornhain",
+      "title": "Die Asche von Dornhain Soundtrack",
+      "medium": "game",
+      "game": "Die Asche von Dornhain",
+      "composers": [
+        "Crooked Seal Games"
+      ],
+      "date": "2026-12-11",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5407880/Die_Asche_von_Dornhain_Soundtrack/",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Die+Asche+von+Dornhain+Soundtrack",
+      "ytmAlbumUrl": null,
+      "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5407880/24dfb0294c9360574250734f283f423faf78d8a1/capsule_231x87.jpg",
+      "notable": true,
+      "tracksN": 0,
+      "company": "Crooked Seal Games",
+      "publisher": "Crooked Seal Games",
+      "composersFrom": "steam"
+    },
+    {
+      "id": "tv-extraordinary-attorney-minami",
+      "title": "Extraordinary Attorney Minami Soundtrack",
+      "medium": "tv",
+      "game": "Extraordinary Attorney Minami",
+      "composers": [
+        "Kenichiro Suehiro",
+        "MAYUKO"
+      ],
+      "date": "2026-10-19",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/332713",
+          "seenAt": "2026-12-13T01:46:22Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Extraordinary+Attorney+Minami+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_JAnggiZdph7",
+      "art": "https://yt3.googleusercontent.com/zj8ExXReZtZR-V_jK-NaXZXeh-KmiiG65xg4rTEuhMgUMmzac-MWjRWcgRVPkkY-cI3fZOfg0igc_6Du=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Extraordinary Attorney Minami (Original Soundtrack)",
+      "genres": [
+        "Drama"
+      ],
+      "composerAliases": [
+        "Ken'ichirô Suehiro",
+        "Ken'ichirou Suehiro",
+        "Ken'ichirō Suehiro",
+        "末廣 健一郎",
+        "Yumao",
+        "MAYUKO@ゆうまお",
+        "マユコ@ゆうまお",
+        "Yūmao",
+        "ゆうまお"
+      ],
+      "albumArtists": [
+        "MAYUKO",
+        "Kenichirou Suehiro"
+      ],
+      "ytmPlaylistId": "OLAK5uy_mz6ev7vsHqkNZ9B-73gjNH81ko6H3Jl4k",
+      "scoresN": 28,
+      "tracksN": 28,
+      "playsTotal": 1783,
+      "studios": [
+        "Kansai Television",
+        "Media Mix Japan"
+      ],
+      "networks": [
+        "Fuji TV",
+        "Kansai TV"
+      ],
+      "moods": [
+        "tender",
+        "hopeful",
+        "playful"
+      ],
+      "moodsN": [
+        10,
+        6,
+        5
       ],
       "moodsV": 2
     }
