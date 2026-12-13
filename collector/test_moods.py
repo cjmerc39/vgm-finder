@@ -418,3 +418,15 @@ def test_the_batch_retags_every_album_whose_chunks_all_came_back(tmp_path, monke
     assert abs(summary["cost"] - moods.cost(4000, 800) * 0.5) < 1e-9     # four replies came back, billed at half price
     assert json.loads(batch_path.read_text(encoding="utf-8"))["applied"] is True
     assert "2 not yet on v2" in logs[0]
+
+
+def test_the_daily_set_takes_rebuilt_rows_by_name_whatever_their_age(tmp_path):
+    from datetime import datetime, timezone
+    rows = [_row("old", "Old Soundtrack", 1, date="2015-01-01",
+                 sources=[{"name": "igdb", "type": "catalog", "url": "https://x/old", "seenAt": "2026-01-01T10:00:00Z"}]),
+            _row("older", "Older Soundtrack", 1, date="2014-01-01",
+                 sources=[{"name": "igdb", "type": "catalog", "url": "https://x/o2", "seenAt": "2026-01-01T10:00:00Z"}])]
+    data_path, tracks_dir, state_path = _setup(tmp_path, rows, {rid: [{"title": "T"}] for rid in ("old", "older")})
+    now = datetime(2026, 9, 14, tzinfo=timezone.utc)
+    assert [r["id"] for r in moods.new_albums(rows, tracks_dir, now, retag=["old"])] == ["old"]
+    assert moods.new_albums(rows, tracks_dir, now, retag=[]) == []

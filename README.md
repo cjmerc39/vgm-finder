@@ -64,13 +64,18 @@ after normalization — rows with one open the album; everything else opens a
 YTM search. It searches newest first, 40 lookups a run, and a row it keeps
 missing backs off (searched again after 1, 2, 4 and 8 days, then every 16),
 so the cap reaches new rows instead of the same old ones every day. A row
-that already has an Apple tracklist is not given the album: the diary keeps
-♥s and saved playlist tracks by track title, so the match is held in
-`collector/game-recheck-state.json` (`held`) for a person to decide. That
-file also keeps the backoff (`resolve`) and the empty-tracklist retry
-(`tracks`): a row whose tracklist check found nothing (`tracksN` 0) is
-looked up again every 30 days, 40 a run, never-retried rows first. All of
-it stays out of `releases.json`. IGDB needs
+that already has an Apple tracklist takes the album only when every title
+on that list is also on the album's, compared the way the app compares
+track titles (lower case, accents stripped): the diary keeps ♥s and saved
+playlist tracks by track title, so then nothing is lost. If any title would
+be lost the row is left as it was and listed, with those titles, in
+`collector/tracklist-review.md`. The state behind it is
+`collector/game-recheck-state.json`: the backoff (`resolve`), the review
+(`review`), rows whose tracklist was rebuilt and wait for mood tags
+(`retag`, which the daily moods step reads whatever the row's age), and
+the empty-tracklist retry (`tracks`): a row whose tracklist check found
+nothing (`tracksN` 0) is looked up again every 30 days, 40 a run,
+never-retried rows first. All of it stays out of `releases.json`. IGDB needs
 `TWITCH_CLIENT_ID` / `TWITCH_CLIENT_SECRET` (free at dev.twitch.tv) in the
 environment; without them that source warns and the rest still run.
 
@@ -94,8 +99,9 @@ title-inside match) and changes no row. Dispatch it until it logs "catch-up
 dry run complete", then stop for the review. `apply` attaches the reviewed
 proposals (row ids listed under `rejected` are skipped), rebuilds each
 tracklist from its album, clears the row's moods and runs the moods step to
-tag it again. Rows that already have an Apple tracklist are left alone
-unless the `replace_tracks` input is ticked, for the same ♥ reason.
+tag it again. Rows that already have an Apple tracklist follow the same
+keep-every-title rule as the resolver, and the ones that would lose a title
+go to `collector/tracklist-review.md`.
 
 `collector/backfill.py` (dispatch `.github/workflows/backfill.yml`) walks
 the classics into the catalog: Steam's most-reviewed soundtracks plus

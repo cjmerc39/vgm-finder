@@ -64,15 +64,66 @@ def test_a_match_clears_the_backoff_and_fills_the_row():
     assert (looked, filled) == (1, 1) and r["ytmAlbumUrl"].endswith("MPREb_new") and state["resolve"] == {}
 
 
-def test_a_row_whose_tracklist_could_carry_hearts_is_held_not_changed():
-    r = row("Newest Game Soundtrack", "2026-12-10", tracksN=12, game="Newest Game")
+PAGE = {"audioPlaylistId": None, "tracks": [
+    {"title": "Pokémon Theme", "videoId": "v1", "views": "2M", "artists": [{"name": "A Composer"}]},
+    {"title": "battle!", "videoId": "v2", "views": "1M", "artists": [{"name": "A Composer"}]},
+    {"title": "Ending", "videoId": "v3", "views": "5K", "artists": [{"name": "A Composer"}]}]}
+
+
+def _apple(tmp_path, rid, titles):
+    (tmp_path / f"{rid}.json").write_text(json.dumps([{"title": t, "plays": None} for t in titles]), encoding="utf-8")
+
+
+def test_a_tracklist_whose_every_title_is_kept_takes_the_album(tmp_path):
+    r = row("Newest Game Soundtrack", "2026-12-10", tracksN=2, game="Newest Game", moods=["tense"])
+    _apple(tmp_path, r["id"], ["POKEMON THEME", "Battle!"])  # case and accents differ: the app's fold() matches them
     state = {}
-    looked, filled = collect.resolve_albums([r], asking([], [ALBUM]), NOW, state=state)
-    assert filled == 0 and r["ytmAlbumUrl"] is None and r["tracksN"] == 12
-    assert state["held"][r["id"]]["album"].endswith("MPREb_new")
+    looked, filled = collect.resolve_albums([r], asking([], [ALBUM]), NOW, state=state, album_fn=lambda b: PAGE,
+                                            tracks_dir=tmp_path, songs_pins={})
+    assert filled == 1 and r["ytmAlbumUrl"].endswith("MPREb_new") and r["tracksN"] == 3 and "moods" not in r
+    assert [t["title"] for t in json.loads((tmp_path / f"{r['id']}.json").read_text(encoding="utf-8"))][0] == "Pokémon Theme"
+    assert state["retag"] == [r["id"]] and state["review"] == {}
+
+
+def test_a_tracklist_that_would_lose_a_title_is_left_and_reviewed(tmp_path):
+    r = row("Newest Game Soundtrack", "2026-12-10", tracksN=2, game="Newest Game")
+    _apple(tmp_path, r["id"], ["Pokemon Theme", "Hidden Track"])
+    state = {}
+    looked, filled = collect.resolve_albums([r], asking([], [ALBUM]), NOW, state=state, album_fn=lambda b: PAGE,
+                                            tracks_dir=tmp_path, songs_pins={})
+    assert filled == 0 and r["ytmAlbumUrl"] is None and r["tracksN"] == 2
+    e = state["review"][r["id"]]
+    assert e["lost"] == ["Hidden Track"] and e["album"].endswith("MPREb_new") and e["source"] == "resolver"
+    assert "Hidden Track" in collect.tracklist_review_md(state)
     asked = []
-    collect.resolve_albums([r], asking(asked, [ALBUM]), NOW + timedelta(days=5), state=state)
-    assert asked == []  # held rows wait for a person, not the resolver
+    collect.resolve_albums([r], asking(asked, [ALBUM]), NOW + timedelta(days=5), state=state, album_fn=lambda b: PAGE,
+                           tracks_dir=tmp_path)
+    assert asked == []  # a reviewed row waits for a person, not the resolver
+
+
+def test_without_an_album_reader_a_tracklist_is_never_swapped_blind():
+    r = row("Newest Game Soundtrack", "2026-12-10", tracksN=12, game="Newest Game")
+    collect.resolve_albums([r], asking([], [ALBUM]), NOW)
+    assert r["ytmAlbumUrl"] is None and r["tracksN"] == 12
+
+
+def test_rows_held_by_the_old_rule_get_the_title_rule_once(tmp_path):
+    keep = row("Keep Soundtrack", "2026-12-01", tracksN=1)
+    lose = row("Lose Soundtrack", "2026-12-01", tracksN=1)
+    _apple(tmp_path, keep["id"], ["Ending"])
+    _apple(tmp_path, lose["id"], ["Gone"])
+    state = {"held": {keep["id"]: {"album": "https://music.youtube.com/browse/MPREb_k", "albumTitle": "Keep (OST)"},
+                      lose["id"]: {"album": "https://music.youtube.com/browse/MPREb_l", "albumTitle": "Lose (OST)"}}}
+    assert collect.settle_held([keep, lose], state, lambda b: PAGE, "2026-12-13", tmp_path, songs_pins={}) == (1, 1)
+    assert keep["ytmAlbumUrl"].endswith("MPREb_k") and keep["tracksN"] == 3 and lose["ytmAlbumUrl"] is None
+    assert state["held"] == {} and state["review"][lose["id"]]["lost"] == ["Gone"] and state["retag"] == [keep["id"]]
+
+
+def test_fold_track_matches_the_app():
+    # index.html: s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    assert collect.fold_track("Pokémon THEME") == "pokemon theme"
+    assert collect.fold_track("Ōkami – Été") == "okami – ete"
+    assert collect.fold_track("Battle!") != collect.fold_track("Battle")  # punctuation counts, as in the app
 
 
 def _empty(rid, date, game="Some Game"):
@@ -101,7 +152,7 @@ def test_the_retry_writes_tracks_it_finds_and_forgets_the_row(tmp_path):
     tracks = [{"title": "Theme", "plays": None, "videoId": None}]
     looked, gained = collect.retry_empty_tracks([r], state, NOW, None, lambda q: tracks, tracks_dir=tmp_path,
                                                 songs_pins={})
-    assert (looked, gained) == (1, 1) and r["tracksN"] == 1
+    assert (looked, gained) == (1, 1) and r["tracksN"] == 1 and state["retag"] == ["b"]  # old: tagged by name
     assert json.loads((tmp_path / "b.json").read_text(encoding="utf-8"))[0]["title"] == "Theme"
     collect.retry_empty_tracks([r], state, NOW + timedelta(days=1), None, lambda q: [], tracks_dir=tmp_path,
                                songs_pins={})

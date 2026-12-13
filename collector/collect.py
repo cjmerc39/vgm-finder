@@ -359,17 +359,19 @@ def fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP, playlist_fn=ytm_p
     return looked
 
 
-def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins):
-    """One row's tracklist: its YTM album's, else Apple's for the game name.
-    -> 1 for a lookup (written, or a transient failure left for later),
-    None when the row has nothing to look up."""
+def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins, album=None):
+    """One row's tracklist: its YTM album's (`album` when already read),
+    else Apple's for the game name. -> 1 for a lookup (written, or a
+    transient failure left for later), None when the row has nothing to
+    look up."""
     if True:
         url = r.get("ytmAlbumUrl") or ""
         if "/browse/" in url:
-            try:
-                album = album_fn(url.rsplit("/", 1)[1])
-            except Exception:
-                return 1  # transient: retry on a later run
+            if album is None:
+                try:
+                    album = album_fn(url.rsplit("/", 1)[1])
+                except Exception:
+                    return 1  # transient: retry on a later run
             tracks = ytm_tracks_from(album)
             if _medium(r) != "game":
                 r["albumArtists"] = album_artists_of(album)
@@ -393,6 +395,99 @@ def _track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins):
             return None
         r.pop("topTracks", None)
         return 1
+
+
+def fold_track(title):
+    """The app's fold() for track titles, which ♥s and saved playlist tracks
+    are matched by: lower case, accents stripped."""
+    s = unicodedata.normalize("NFD", (title or "").lower())
+    return "".join(c for c in s if not 0x300 <= ord(c) <= 0x36F)
+
+
+def lost_titles(current, incoming):
+    """Titles on the current tracklist with no match on the incoming one."""
+    have = {fold_track(t.get("title")) for t in incoming}
+    return [t.get("title") for t in current if fold_track(t.get("title")) not in have]
+
+
+def read_tracklist(rid, tracks_dir):
+    try:
+        got = json.loads((Path(tracks_dir) / f"{rid}.json").read_text(encoding="utf-8"))
+        return got if isinstance(got, list) else []
+    except (OSError, ValueError):
+        return []
+
+
+def attach_album_keeping_titles(r, url, album_title, album_fn, tracks_dir, playlist_fn=None, songs_pins=None):
+    """Attach a matched album to a row that may already have a tracklist.
+    The album's tracklist replaces the old one only when every old title is
+    on it (the diary matches ♥s and saved playlist tracks by folded title),
+    so nothing a listener marked is lost. -> [] when attached, else the
+    titles that would be lost (the row is left as it was)."""
+    album = album_fn(url.rsplit("/", 1)[1]) or {}
+    lost = lost_titles(read_tracklist(r["id"], tracks_dir), ytm_tracks_from(album)) if r.get("tracksN") else []
+    if lost:
+        return lost
+    r["ytmAlbumUrl"] = url
+    if album_title and normalize_title(album_title) != normalize_title(r["title"]):
+        r["albumTitle"] = album_title
+    for k in ("tracks", "tracksN", "playsTotal", "ytmPlaylistId", "moods", "moodsN", "moodsV"):
+        r.pop(k, None)  # the album's own tracklist, then the moods step tags it again
+    _track_lookup(r, album_fn, None, playlist_fn, tracks_dir, songs_pins or {}, album=album)
+    return []
+
+
+def note_review(state, r, url, album_title, lost, source, today):
+    state.setdefault("review", {})[r["id"]] = {
+        "title": r["title"], "album": url, "albumTitle": album_title, "lost": lost,
+        "tracksN": r.get("tracksN"), "source": source, "since": today}
+
+
+def tracklist_review_md(state):
+    review = state.get("review") or {}
+    lines = ["# Albums held back to keep track titles", "",
+             "Each row below matched a YouTube Music album, but its current tracklist (from Apple's "
+             "catalog) has titles the album's tracklist lacks. ♥s and saved playlist tracks are kept "
+             "by track title, so the row was left unchanged. Listed: the titles that would be lost.", "",
+             f"{len(review)} rows.", ""]
+    for rid, e in sorted(review.items(), key=lambda kv: kv[1].get("since") or "", reverse=True):
+        lines.append(f"## {e.get('title')} (`{rid}`)")
+        lines.append(f"Album: [{e.get('albumTitle')}]({e.get('album')}) · current tracklist {e.get('tracksN')} "
+                     f"tracks · found by {e.get('source')} on {e.get('since')} · {len(e.get('lost') or [])} "
+                     f"titles would be lost:")
+        lines.extend(f"- {t}" for t in e.get("lost") or [])
+        lines.append("")
+    return "\n".join(lines)
+
+
+def settle_held(releases, state, album_fn, today, tracks_dir, playlist_fn=None, songs_pins=None):
+    """Rows the resolver used to hold forever get the title rule once:
+    attached when every title is kept, else moved to the review. -> (attached, reviewed)."""
+    held = state.get("held") or {}
+    by_id = {r["id"]: r for r in releases}
+    claimed = claimed_albums(releases)
+    attached = reviewed = 0
+    for rid, h in list(held.items()):
+        r = by_id.get(rid)
+        if r is None or r.get("retired") or r.get("ytmAlbumUrl") or h["album"] in claimed:
+            del held[rid]
+            continue
+        try:
+            lost = attach_album_keeping_titles(r, h["album"], h.get("albumTitle"), album_fn, tracks_dir,
+                                               playlist_fn, songs_pins)
+        except Exception:
+            continue  # transient: tried again next run
+        del held[rid]
+        if lost:
+            note_review(state, r, h["album"], h.get("albumTitle"), lost, "resolver", today)
+            reviewed += 1
+        else:
+            claimed.add(h["album"])
+            state.setdefault("retag", [])
+            if rid not in state["retag"]:
+                state["retag"].append(rid)
+            attached += 1
+    return attached, reviewed
 
 
 TRACKS_RETRY_DAYS = 30   # a row whose tracklist check found nothing is checked again this often
@@ -432,6 +527,8 @@ def retry_empty_tracks(releases, state, now, album_fn, itunes_fn, cap=TRACKS_RET
             r["tracksN"] = backup  # a transient failure keeps the old marker
         if r.get("tracksN"):
             gained += 1
+            if r["id"] not in state.setdefault("retag", []):
+                state["retag"].append(r["id"])  # older than the moods step's window: tag it by name
     return looked, gained
 
 
@@ -2692,24 +2789,27 @@ def _resolve_due(entry, today):
     return today >= datetime.fromisoformat(entry["last"]).date() + timedelta(days=wait)
 
 
-def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP, state=None):
+def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP, state=None, album_fn=None, tracks_dir=None,
+                   playlist_fn=None, songs_pins=None):
     """Fill ytmAlbumUrl for recent game rows that lack one (or lack art),
     with the same strict matcher: newest first, at most `cap` lookups a run.
     With `state` (game-recheck-state.json), a row that misses backs off
     (searched again after 1, 2, 4, 8, then every 16 days) so the cap reaches
     new rows instead of the same old ones every day. A row that already
-    has a tracklist from Apple's catalog is never given an album here: the
-    diary keys ♥s by track title, so a new tracklist could orphan them. The
-    match is held in state for a person to decide. Unresolved rows retry
-    until they age out of the window."""
+    has a tracklist from Apple's catalog takes the album only when every
+    title on that list is also on the album's (attach_album_keeping_titles:
+    the diary keys ♥s and saved playlist tracks by track title); otherwise
+    it is left as it was and written to the review in state. Unresolved
+    rows retry until they age out of the window."""
     today = now.date()
+    tracks_dir = Path(tracks_dir) if tracks_dir else DATA_PATH.parent / "tracks"
     cutoff = (now - timedelta(days=RESOLVE_WINDOW_DAYS)).strftime("%Y-%m-%d")
     backoff = state.setdefault("resolve", {}) if state is not None else {}
-    held = state.setdefault("held", {}) if state is not None else {}
+    review = state.setdefault("review", {}) if state is not None else {}
     claimed = claimed_albums(releases)
     cands = [r for r in releases if _medium(r) == "game" and not r.get("retired")
              and r.get("date") and r["date"] >= cutoff and not (r.get("ytmAlbumUrl") and r.get("art"))
-             and r["id"] not in held]
+             and r["id"] not in review]
     live = {r["id"] for r in cands}
     for rid in [k for k in backoff if k not in live]:
         del backoff[rid]  # found, held, or aged out of the window
@@ -2738,10 +2838,22 @@ def resolve_albums(releases, resolve, now, cap=RESOLVE_CAP, state=None):
                 backoff[r["id"]] = {"last": today.isoformat(), "n": e["n"] + 1}
             continue
         backoff.pop(r["id"], None)
-        if not r.get("ytmAlbumUrl"):
-            if (r.get("tracksN") or 0) > 0 and state is not None:
-                held[r["id"]] = {"album": hit["url"], "albumTitle": hit["title"], "since": today.isoformat()}
+        if not r.get("ytmAlbumUrl") and (r.get("tracksN") or 0) > 0 and state is not None and album_fn:
+            try:
+                lost = attach_album_keeping_titles(r, hit["url"], hit["title"], album_fn, tracks_dir,
+                                                   playlist_fn, songs_pins)
+            except Exception:
+                continue  # the album page failed to load: searched again next time
+            if lost:
+                note_review(state, r, hit["url"], hit["title"], lost, "resolver", today.isoformat())
                 continue
+            claimed.add(hit["url"])
+            if r["id"] not in state.setdefault("retag", []):
+                state["retag"].append(r["id"])
+            filled += 1
+        elif not r.get("ytmAlbumUrl"):
+            if (r.get("tracksN") or 0) > 0:
+                continue  # no album reader: never swap out a tracklist blind
             claimed.add(hit["url"])
             r["ytmAlbumUrl"] = hit["url"]
             r.pop("tracks", None)  # refresh with the album's own tracklist
@@ -2875,14 +2987,28 @@ def load_recheck_state(path):
 
 def load_game_recheck(path):
     """game-recheck-state.json: the resolver's per-row backoff
-    {id: {last, n}}, the albums it held back {id: {album, albumTitle,
-    since}}, and the empty-tracklist retry's last look {id: date}."""
+    {id: {last, n}}, the empty-tracklist retry's last look {id: date}, the
+    albums held back to keep track titles (`review`, rendered to
+    collector/tracklist-review.md), rows whose tracklist was rebuilt and
+    wait for mood tags (`retag`), and `held`, the old hold-forever list,
+    emptied by settle_held."""
     try:
         d = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         d = {}
     d = d if isinstance(d, dict) else {}
-    return {k: dict(d.get(k) or {}) for k in ("resolve", "held", "tracks")}
+    out = {k: dict(d.get(k) or {}) for k in ("resolve", "held", "tracks", "review")}
+    out["retag"] = [x for x in d.get("retag") or [] if isinstance(x, str)]
+    return out
+
+
+def save_game_recheck(state, path):
+    """Write the state and its review file beside it."""
+    if not state.get("held"):
+        state.pop("held", None)
+    Path(path).parent.mkdir(parents=True, exist_ok=True)
+    Path(path).write_text(json.dumps(state, indent=1, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+    (Path(path).parent / "tracklist-review.md").write_text(tracklist_review_md(state), encoding="utf-8")
 
 
 def fill_steam_games(releases):
@@ -2986,9 +3112,14 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
     named = fill_steam_games(releases)
     if named:
         print(f"steam game names: {named} rows named")
-    looked, filled = resolve_albums(releases, resolve_fn, now, state=games_state)
+    tracks_dir = Path(data_path).parent / "tracks"
+    if games_state.get("held"):
+        ok_n, rev_n = settle_held(releases, games_state, album_fn, now.date().isoformat(), tracks_dir)
+        print(f"held albums: {ok_n} attached (every track title kept), {rev_n} to the tracklist review")
+    looked, filled = resolve_albums(releases, resolve_fn, now, state=games_state, album_fn=album_fn,
+                                    tracks_dir=tracks_dir)
     print(f"album resolver: {looked} lookups, {filled} filled, {len(games_state['resolve'])} backing off, "
-          f"{len(games_state['held'])} held (an album found for a row whose tracklist carries hearts' titles)")
+          f"{len(games_state['review'])} in the tracklist review (an album whose tracklist would drop titles)")
     ga, gm = gaas_albums(releases, resolve_fn, seen_at)
     print(f"live-service albums: {ga} new, {gm} merged")
     fetched = fill_tracks(releases, album_fn, itunes_fn, cap=TRACKS_CAP,
@@ -2997,9 +3128,11 @@ def run(fetch_fn=fetch_any, resolve_fn=ytm_resolve, album_fn=ytm_album,
     retried, gained = retry_empty_tracks(releases, games_state, now, album_fn, itunes_fn,
                                          tracks_dir=Path(data_path).parent / "tracks")
     print(f"empty tracklists: {retried} looked up again, {gained} gained tracks")
+    live = {r["id"]: r for r in releases}
+    games_state["retag"] = [x for x in games_state["retag"]
+                            if x in live and "moods" not in live[x] and (live[x].get("tracksN") or 0) > 0]
     if json.dumps(games_state, sort_keys=True) != games_before:
-        games_path.parent.mkdir(parents=True, exist_ok=True)
-        games_path.write_text(json.dumps(games_state, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+        save_game_recheck(games_state, games_path)
     print(weak_match_summary(releases))
 
     if json.dumps(releases, sort_keys=True, ensure_ascii=False) != before:

@@ -59,25 +59,30 @@ def test_a_search_error_leaves_the_row_for_the_next_run():
     assert state["cursor"] == 0
 
 
-def test_apply_attaches_reviewed_albums_rebuilds_tracks_and_clears_moods(tmp_path):
+def test_apply_attaches_reviewed_albums_and_keeps_every_title_or_reviews(tmp_path):
     rels = [row("old-game", "Old Game Soundtrack", "2019-03-01", tracksN=0, moods=[], moodsN=[]),
-            row("hearted", "Hearted Soundtrack", "2019-03-01", tracksN=9),
+            row("kept", "Kept Soundtrack", "2019-03-01", tracksN=1, moods=["tense"]),
+            row("hearted", "Hearted Soundtrack", "2019-03-01", tracksN=2),
             row("nope", "Nope Soundtrack", "2019-03-01")]
+    (tmp_path / "kept.json").write_text(json.dumps([{"title": "MAIN THEME"}]), encoding="utf-8")
+    (tmp_path / "hearted.json").write_text(json.dumps([{"title": "Main Theme"}, {"title": "Secret Song"}]), encoding="utf-8")
     page = lambda b: ALBUM_PAGE  # noqa: E731
-    state = catchup.load_state("missing.json")
-    for rid in ("old-game", "hearted", "nope"):
+    state, games = catchup.load_state("missing.json"), {}
+    for rid in ("old-game", "kept", "hearted", "nope"):
         state["proposals"][rid] = {"album": f"https://music.youtube.com/browse/MPREb_{rid}",
                                    "albumTitle": "Old Game (Original Soundtrack)", "how": "exact",
                                    "albumArtists": ["Real Composer"], "composers": ["Real Composer"], "art": "a",
                                    "tracks": 2, "plays": 1, "rowTitle": rid, "rowDate": "2019", "rowTracks": None}
     state["rejected"] = ["nope"]
-    n = catchup.apply(rels, state, page, lambda q: None, tmp_path, log=lambda m: None)
-    a, h, x = rels
-    assert n == 1 and a["ytmAlbumUrl"].endswith("MPREb_old-game") and a["tracksN"] == 2
-    assert "moods" not in a and "moodsN" not in a  # the moods step tags it again
+    logs = []
+    n = catchup.apply(rels, state, page, lambda q: None, tmp_path, games, log=logs.append)
+    a, k, h, x = rels
+    assert n == 2 and a["ytmAlbumUrl"].endswith("MPREb_old-game") and a["tracksN"] == 2
+    assert "moods" not in a and "moodsN" not in a and "moods" not in k  # the moods step tags them again
     assert (tmp_path / "old-game.json").exists() and a["composers"] == ["Real Composer"]
-    assert h["ytmAlbumUrl"] is None and h["tracksN"] == 9  # a tracklist that may carry hearts stays
+    assert k["ytmAlbumUrl"].endswith("MPREb_kept") and k["tracksN"] == 2  # its one title is on the album
+    assert h["ytmAlbumUrl"] is None and h["tracksN"] == 2  # "Secret Song" would be lost
+    assert games["review"]["hearted"]["lost"] == ["Secret Song"] and games["review"]["hearted"]["source"] == "catch-up"
     assert x["ytmAlbumUrl"] is None  # rejected in review
-    assert catchup.apply(rels, state, page, lambda q: None, tmp_path, log=lambda m: None) == 0  # applied once
-    assert catchup.apply(rels, state, page, lambda q: None, tmp_path, replace_tracks=True, log=lambda m: None) == 1
-    assert h["tracksN"] == 2
+    assert "2 albums attached (1 rows had no tracklist, 1 kept every title" in logs[-1]
+    assert catchup.apply(rels, state, page, lambda q: None, tmp_path, games, log=lambda m: None) == 0

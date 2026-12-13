@@ -14,12 +14,14 @@
             ids listed under "rejected" in collector/catchup/state.json,
             rebuilds the row's tracklist from the album and clears its moods
             so the moods step tags it again. A row that already has a
-            tracklist (from Apple's catalog) is skipped unless
-            --replace-tracks is given: the diary keys ♥s and saved playlist
-            tracks by track title, and a new tracklist can lose the match.
+            tracklist (from Apple's catalog) takes the album only when every
+            title on it is also on the album's, since the diary keys ♥s and
+            saved playlist tracks by track title; otherwise it is left as it
+            was and listed in collector/tracklist-review.md with the titles
+            that would be lost.
 
   python collector/catchup.py dry-run --cap 400
-  python collector/catchup.py apply [--replace-tracks]
+  python collector/catchup.py apply
 """
 from __future__ import annotations
 
@@ -150,13 +152,19 @@ def review_md(state):
     return "\n".join(lines) + "\n"
 
 
-def apply(releases, state, album_fn, itunes_fn, tracks_dir, replace_tracks=False, playlist_fn=None,
-          songs_pins=None, log=print):
+def apply(releases, state, album_fn, itunes_fn, tracks_dir, games_state, playlist_fn=None, songs_pins=None,
+          log=print):
+    """Attach each reviewed proposal still standing. A row with no tracklist
+    takes the album outright; a row that has one (from Apple's catalog)
+    takes it only when every title on its list is on the album's
+    (collect.attach_album_keeping_titles), else it goes to the tracklist
+    review in `games_state` with the titles that would be lost."""
     by_id = {r["id"]: r for r in releases}
     claimed = collect.claimed_albums(releases)
     rejected = set(state["rejected"])
     done = set(state["applied"])
-    applied = skipped_tracks = stale = 0
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    applied = kept = reviewed = stale = 0
     for rid, p in state["proposals"].items():
         if rid in rejected or rid in done:
             continue
@@ -164,25 +172,28 @@ def apply(releases, state, album_fn, itunes_fn, tracks_dir, replace_tracks=False
         if r is None or r.get("retired") or r.get("ytmAlbumUrl") or p["album"] in claimed:
             stale += 1
             continue
-        if (r.get("tracksN") or 0) > 0 and not replace_tracks:
-            skipped_tracks += 1
+        had = (r.get("tracksN") or 0) > 0
+        try:
+            lost = collect.attach_album_keeping_titles(r, p["album"], p["albumTitle"], album_fn, tracks_dir,
+                                                       playlist_fn, songs_pins)
+        except Exception as exc:
+            log(f"::warning::{rid}: album page failed ({exc}); left for the next apply")
             continue
-        r["ytmAlbumUrl"] = p["album"]
-        if collect.normalize_title(p["albumTitle"]) != collect.normalize_title(r["title"]):
-            r["albumTitle"] = p["albumTitle"]
+        if lost:
+            collect.note_review(games_state, r, p["album"], p["albumTitle"], lost, "catch-up", today)
+            reviewed += 1
+            continue
         if not r.get("art") and p.get("art"):
             r["art"] = p["art"]
         if not r.get("composers") and p.get("composers"):
             r["composers"] = list(p["composers"])
-        for k in ("tracks", "tracksN", "playsTotal", "ytmPlaylistId", "moods", "moodsN", "moodsV"):
-            r.pop(k, None)  # the album's own tracklist, then the moods step tags it again
-        collect._track_lookup(r, album_fn, itunes_fn, playlist_fn, tracks_dir, songs_pins or {})
         claimed.add(p["album"])
         state["applied"].append(rid)
         applied += 1
-    log(f"catch-up apply: {applied} albums attached, {skipped_tracks} left alone (they have a tracklist "
-        f"and --replace-tracks was not given), {stale} stale (row or album changed since the review), "
-        f"{len(rejected)} rejected")
+        kept += had
+    log(f"catch-up apply: {applied} albums attached ({applied - kept} rows had no tracklist, {kept} kept every "
+        f"title of their Apple tracklist), {reviewed} to the tracklist review (titles would be lost), "
+        f"{stale} stale (row or album changed since the review), {len(rejected)} rejected")
     return applied
 
 
@@ -190,7 +201,6 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["dry-run", "apply"])
     ap.add_argument("--cap", type=int, default=DRY_RUN_CAP)
-    ap.add_argument("--replace-tracks", action="store_true")
     args = ap.parse_args(argv)
     state_path = CATCHUP_DIR / "state.json"
     state = load_state(state_path)
@@ -202,10 +212,13 @@ def main(argv=None):
         (CATCHUP_DIR / "review.md").write_text(review_md(state), encoding="utf-8")
         return 0
     before = json.dumps(releases, sort_keys=True, ensure_ascii=False)
+    games_path = collect.ROOT / "collector" / "game-recheck-state.json"
+    games_state = collect.load_game_recheck(games_path)
     apply(releases, state, collect.ytm_album, collect.catalog_tracks, collect.DATA_PATH.parent / "tracks",
-          replace_tracks=args.replace_tracks, playlist_fn=collect.ytm_playlist,
+          games_state, playlist_fn=collect.ytm_playlist,
           songs_pins=collect.screen_override_sets(collect.load_screen_overrides())["songs"])
     save_state(state, state_path)
+    collect.save_game_recheck(games_state, games_path)
     if json.dumps(releases, sort_keys=True, ensure_ascii=False) != before:
         data["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         collect.DATA_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

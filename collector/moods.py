@@ -302,11 +302,23 @@ def untagged(releases, tracks_dir, retag=False, version=1):
     return out
 
 
-def new_albums(releases, tracks_dir, now=None, days=DAILY_WINDOW_DAYS, version=1):
-    """The daily step's set: untagged rows first seen within the window."""
+def retag_ids(path=None):
+    """Rows the collector rebuilt a tracklist for (game-recheck-state.json
+    `retag`): tagged by the daily step whatever their age."""
+    path = Path(path) if path else Path(__file__).resolve().parent / "game-recheck-state.json"
+    try:
+        return set(json.loads(path.read_text(encoding="utf-8")).get("retag") or [])
+    except (OSError, ValueError, AttributeError):
+        return set()
+
+
+def new_albums(releases, tracks_dir, now=None, days=DAILY_WINDOW_DAYS, version=1, retag=None):
+    """The daily step's set: untagged rows first seen within the window,
+    and rows whose tracklist the collector rebuilt (`retag`)."""
     now = now or datetime.now(timezone.utc)
     since = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    return [r for r in untagged(releases, tracks_dir, version=version) if first_seen(r) >= since]
+    retag = retag_ids() if retag is None else set(retag)
+    return [r for r in untagged(releases, tracks_dir, version=version) if first_seen(r) >= since or r["id"] in retag]
 
 
 def cost(tin, tout):

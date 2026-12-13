@@ -16,11 +16,6 @@ on:
         description: Rows searched per dry run
         required: false
         default: '400'
-      replace_tracks:
-        description: Apply also to rows that already have an Apple tracklist (hearts are kept by track title)
-        required: false
-        default: false
-        type: boolean
 permissions:
   contents: write
 concurrency:
@@ -36,7 +31,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r collector/requirements.txt
-      - run: python collector/catchup.py "$STEP" --cap "$CAP" ${{ inputs.replace_tracks && '--replace-tracks' || '' }}
+      - run: python collector/catchup.py "$STEP" --cap "$CAP"
         env:
           STEP: ${{ inputs.step }}
           CAP: ${{ inputs.cap }}
@@ -47,7 +42,7 @@ jobs:
       - run: |
           git config user.name vgm-bot
           git config user.email actions@users.noreply.github.com
-          git add collector/catchup data collector/moods-state.json
+          git add collector/catchup data collector/moods-state.json collector/game-recheck-state.json collector/tracklist-review.md
           git diff --cached --quiet || (git commit -m "catch-up $STEP" && git pull --rebase && git push)
         env:
           STEP: ${{ inputs.step }}
