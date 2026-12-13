@@ -445,3 +445,45 @@ def test_a_reply_that_gives_no_track_a_mood_leaves_the_album_untagged(tmp_path):
     saved = json.loads(data_path.read_text(encoding="utf-8"))["releases"][0]
     assert out["tagged"] == 0 and "moods" not in saved and "moodsN" not in saved
     assert [r["id"] for r in moods.untagged([saved], tracks_dir)] == ["blank"]  # still waiting: retried next run
+
+
+def test_an_empty_reply_backs_off_weekly_stops_after_four_and_a_new_tracklist_starts_over(tmp_path):
+    from datetime import datetime, timedelta, timezone
+    rows = [_row("blank", "Blank Soundtrack", 2,
+                 sources=[{"name": "igdb", "type": "catalog", "url": "https://x/blank", "seenAt": "2026-09-14T10:00:00Z"}])]
+    data_path, tracks_dir, state_path = _setup(tmp_path, rows, {"blank": [{"title": "Track 1"}, {"title": "Track 2"}]})
+    day0 = datetime(2026, 9, 14, tzinfo=timezone.utc)
+
+    def go(day, script=None):
+        fake = FakeModel({"Blank": [script or reply([(1, []), (2, [])])]})
+        moods.run("daily", vocab_path=V1_PATH, cap=5, data_path=data_path, tracks_dir=tracks_dir, state_path=state_path,
+                  client=object(), vocab=VOCAB, now=day, log=lambda s: None, call=fake)
+        return len(fake.calls), json.loads(state_path.read_text(encoding="utf-8"))["empty"].get("blank")
+
+    # first seen 2026-09-14: inside the 30-day daily window for every step below
+    asked, e = go(day0)
+    assert asked == 1 and e["n"] == 1 and e["last"] == "2026-09-14" and not e.get("stopped")
+    assert go(day0 + timedelta(days=1))[0] == 0   # held: not a week yet
+    assert go(day0 + timedelta(days=6))[0] == 0
+    asked, e = go(day0 + timedelta(days=7))        # a week on: asked again
+    assert asked == 1 and e["n"] == 2
+    go(day0 + timedelta(days=14))
+    asked, e = go(day0 + timedelta(days=21))
+    assert asked == 1 and e["n"] == 4 and e["stopped"] is True
+    assert go(day0 + timedelta(days=28))[0] == 0   # stopped: the daily run skips it for good...
+    (tracks_dir / "blank.json").write_text(json.dumps([{"title": "Dawn"}, {"title": "Dusk"}]), encoding="utf-8")
+    asked, e = go(day0 + timedelta(days=29), reply([(1, ["joyful"]), (2, ["joyful"])]))   # ...until its tracklist changes
+    saved = json.loads(data_path.read_text(encoding="utf-8"))["releases"][0]
+    assert asked == 1 and e is None and saved["moods"] == ["joyful"]   # tagged: off the backoff list
+
+
+def test_a_changed_tracklist_is_asked_at_once_and_its_count_starts_over():
+    from datetime import datetime, timezone
+    now = datetime(2026, 9, 15, tzinfo=timezone.utc)
+    empty = {}
+    moods.note_empty(empty, "x", "aaa", now)
+    moods.note_empty(empty, "x", "aaa", now)
+    assert empty["x"]["n"] == 2 and not moods.empty_due(empty["x"], "aaa", now)
+    assert moods.empty_due(empty["x"], "bbb", now)   # a new tracklist: asked the same day
+    moods.note_empty(empty, "x", "bbb", now)
+    assert empty["x"]["n"] == 1                      # and counted from one again

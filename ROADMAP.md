@@ -22,7 +22,9 @@ service worker keeps an offline copy, off with ?nosw. The tracklist
 fallbacks and the Wikidata composer step now check the game's era; the rows
 already wearing another era's list are in a dry-run review, era-review.md.
 How to merge duplicate rows without losing diary entries is planned in
-MERGE-PLAN.md, not built.)
+MERGE-PLAN.md, not built. Albums whose mood reply tags no track are asked
+again weekly, or at once when their tracklist changes, and stop after four
+empty replies.)
 
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once

@@ -9,7 +9,10 @@ data/tracks/<id>.json, and the row in releases.json carries the album's top
 three moods by track count (ties by those tracks' plays) as "moods", with
 how many tracks carry each as "moodsN". A row with a "moods" key (even
 empty) is tagged and never touched again unless --retag is passed; a row
-without one is picked up next time.
+without one is picked up next time. A reply giving no track a mood is not
+a tagging: the album is asked again a week later, at once if its tracklist
+changes, and after four empty replies it is marked stopped (the `empty`
+list in moods-state.json) until its tracklist changes.
 
   python collector/moods.py daily                        # new albums only, capped (the daily workflow)
   python collector/moods.py backfill --cap N --workers 4 # the one-time backfill, dispatched until "moods complete"
@@ -59,6 +62,8 @@ MAX_TAGS = 3
 ALBUM_MOODS = 3                         # the row carries its album's top three moods, not every mood a track has
 CHUNK_TRACKS = 100                      # tracks per call: about 14 output tokens a track keeps a reply near 1,500
 RUNS_KEPT = 60
+EMPTY_RETRY_DAYS = 7                    # an album whose reply gave no track a mood is asked again weekly...
+EMPTY_GIVE_UP = 4                       # ...and after this many empty replies not at all, until its tracklist changes
 
 
 def load_vocab(path=MOODS_PATH):
@@ -267,7 +272,7 @@ def tag_album(client, r, tracks, vocab, system=None, call=call_model, version=No
     if not any(tags.get(i) for i in range(1, len(tracks) + 1)):
         # a reply that gives no track a mood ("Track 1", "P1"...) is not a tagging: the row
         # stays untagged and is tried again, rather than wearing an empty "moods" for good
-        return {"ok": False, "in": used_in, "out": used_out, "tries": tries, "calls": calls,
+        return {"ok": False, "empty": True, "in": used_in, "out": used_out, "tries": tries, "calls": calls,
                 "why": "the reply gave no track a mood", "reply": (text or "")[:160]}
     for i, t in enumerate(tracks, 1):
         moods = tags.get(i) or []
@@ -327,6 +332,58 @@ def new_albums(releases, tracks_dir, now=None, days=DAILY_WINDOW_DAYS, version=1
     return [r for r in untagged(releases, tracks_dir, version=version) if first_seen(r) >= since or r["id"] in retag]
 
 
+def tracks_sig(tracks):
+    """A short fingerprint of a tracklist's titles, compared the way the app
+    compares them: a changed list means a fresh try at moods."""
+    import hashlib
+    joined = "\n".join(collect.fold_track(t.get("title")) for t in tracks)
+    return hashlib.sha1(joined.encode("utf-8")).hexdigest()[:12]
+
+
+def empty_due(entry, sig, now):
+    """Whether an album with earlier empty replies is asked again now: always
+    when its tracklist changed since, never after EMPTY_GIVE_UP empty replies
+    (the `stopped` marker), otherwise once EMPTY_RETRY_DAYS have passed."""
+    if not entry or entry.get("sig") != sig:
+        return True
+    if entry.get("stopped") or entry.get("n", 0) >= EMPTY_GIVE_UP:
+        return False
+    try:
+        last = datetime.strptime(entry["last"], "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    except (KeyError, ValueError):
+        return True
+    return now - last >= timedelta(days=EMPTY_RETRY_DAYS)
+
+
+def note_empty(empty, rid, sig, now):
+    """One more empty reply for the album; the count starts over when its tracklist changed."""
+    e = empty.get(rid)
+    n = (e.get("n", 0) if e and e.get("sig") == sig else 0) + 1
+    empty[rid] = {"n": n, "last": now.strftime("%Y-%m-%d"), "sig": sig}
+    if n >= EMPTY_GIVE_UP:
+        empty[rid]["stopped"] = True
+
+
+def due_rows(rows, empty, tracks_dir, now):
+    """The rows not held back by the empty-reply backoff. -> (due, held, stopped)."""
+    out, held, stopped = [], 0, 0
+    for r in rows:
+        e = empty.get(r["id"])
+        if e:
+            try:
+                sig = tracks_sig(json.loads((Path(tracks_dir) / f"{r['id']}.json").read_text(encoding="utf-8")))
+            except (OSError, ValueError):
+                sig = None
+            if not empty_due(e, sig, now):
+                if e.get("stopped") and e.get("sig") == sig:
+                    stopped += 1
+                else:
+                    held += 1
+                continue
+        out.append(r)
+    return out, held, stopped
+
+
 def cost(tin, tout):
     return tin / 1e6 * PRICE_IN + tout / 1e6 * PRICE_OUT
 
@@ -337,21 +394,24 @@ def load_state(path=STATE_PATH):
         if isinstance(d, dict):
             return {"tagged": int(d.get("tagged", 0)), "inputTokens": int(d.get("inputTokens", 0)),
                     "outputTokens": int(d.get("outputTokens", 0)), "cost": float(d.get("cost", 0.0)),
-                    "runs": list(d.get("runs", []))}
+                    "runs": list(d.get("runs", [])), "empty": dict(d.get("empty") or {})}
     except (OSError, ValueError):
         pass
-    return {"tagged": 0, "inputTokens": 0, "outputTokens": 0, "cost": 0.0, "runs": []}
+    return {"tagged": 0, "inputTokens": 0, "outputTokens": 0, "cost": 0.0, "runs": [], "empty": {}}
 
 
 def save_state(state, path=STATE_PATH):
     Path(path).write_text(json.dumps(state, indent=1) + "\n", encoding="utf-8")
 
 
-def tag_rows(rows, tracks_dir, client, vocab, workers=1, log=print, call=call_model, version=None):
-    """Tag each row, writing its tracks file as it lands. -> summary."""
+def tag_rows(rows, tracks_dir, client, vocab, workers=1, log=print, call=call_model, version=None,
+             empty=None, now=None):
+    """Tag each row, writing its tracks file as it lands. An empty reply is
+    noted in `empty` (the backoff); a tagged row leaves it. -> summary."""
     tracks_dir = Path(tracks_dir)
     system = system_prompt(vocab)
-    summary = {"tagged": 0, "skipped": 0, "failed": 0, "inputTokens": 0, "outputTokens": 0, "retried": 0}
+    now = now or datetime.now(timezone.utc)
+    summary = {"tagged": 0, "skipped": 0, "failed": 0, "inputTokens": 0, "outputTokens": 0, "retried": 0, "empty": 0}
 
     def one(r):
         path = tracks_dir / f"{r['id']}.json"
@@ -366,7 +426,7 @@ def tag_rows(rows, tracks_dir, client, vocab, workers=1, log=print, call=call_mo
         return r, res, tracks
 
     with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
-        for r, res, _ in pool.map(one, rows):
+        for r, res, tracks in pool.map(one, rows):
             if res is None:
                 summary["failed"] += 1
                 continue
@@ -375,6 +435,16 @@ def tag_rows(rows, tracks_dir, client, vocab, workers=1, log=print, call=call_mo
             summary["retried"] += res["tries"] > 1
             if res["ok"]:
                 summary["tagged"] += 1
+                if empty is not None:
+                    empty.pop(r["id"], None)
+            elif res.get("empty"):
+                summary["skipped"] += 1
+                summary["empty"] += 1
+                if empty is not None:
+                    note_empty(empty, r["id"], tracks_sig(tracks), now)
+                    e = empty[r["id"]]
+                    log(f"  empty {r['id']}: no track got a mood (empty reply {e['n']} of {EMPTY_GIVE_UP}"
+                        f"{'; stopped until its tracklist changes' if e.get('stopped') else '; asked again in a week'})")
             else:
                 summary["skipped"] += 1
                 log(f"  skip {r['id']}: rejected twice, last because {res.get('why')}: {res.get('reply')!r}")
@@ -432,17 +502,28 @@ def run(kind="daily", cap=DAILY_CAP, workers=1, retag=False, data_path=None, tra
     version = vocab_version(vocab_path or MOODS_PATH)
     data = collect.load_data(data_path)
     releases = data["releases"]
+    now = now or datetime.now(timezone.utc)
+    state = load_state(state_path)
+    empty = state["empty"]
+    live = {r["id"] for r in releases if not r.get("retired") and "moods" not in r}
+    for rid in [k for k in empty if k not in live]:
+        del empty[rid]  # tagged since, or gone: nothing to back off
     pool = (new_albums(releases, tracks_dir, now, version=version) if kind == "daily"
             else untagged(releases, tracks_dir, retag, version=version))
+    pool, held, stopped = due_rows(pool, empty, tracks_dir, now)
+    if held or stopped:
+        log(f"moods: {held} albums with an empty reply wait for their weekly retry, "
+            f"{stopped} stopped after {EMPTY_GIVE_UP} empty replies")
     rows = pool[:cap]
-    summary = tag_rows(rows, tracks_dir, client, vocab, workers=workers, log=log, call=call, version=version)
+    summary = tag_rows(rows, tracks_dir, client, vocab, workers=workers, log=log, call=call, version=version,
+                       empty=empty, now=now)
     remaining = (len(untagged(releases, tracks_dir, version=version)) if kind == "backfill"
                  else len(pool) - summary["tagged"])
     summary["remaining"] = remaining
     if summary["tagged"]:
         data["updatedAt"] = (now or datetime.now(timezone.utc)).strftime("%Y-%m-%dT%H:%M:%SZ")
         data_path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    state = record_run(load_state(state_path), kind, summary, remaining, now)
+    state = record_run(state, kind, summary, remaining, now)
     save_state(state, state_path)
     log(f"moods ({kind}): {summary['tagged']} albums tagged, {summary['skipped']} skipped, {summary['failed']} failed, "
         f"{summary['retried']} retried; {summary['inputTokens']} in / {summary['outputTokens']} out tokens, "

@@ -235,6 +235,15 @@ wearing an empty list that counted as tagged for good. The eleven rows that
 had been tagged empty before 2026-12-13 were cleared and put on the
 `retag` list in `collector/game-recheck-state.json`, which the daily step
 reads whatever a row's age.
+
+Such an album is not asked every day forever. `moods-state.json` keeps an
+`empty` list: each album's count of empty replies, the date of the last,
+and a fingerprint of its tracklist's titles. It is asked again a week
+after an empty reply. After four empty replies it is marked `stopped`, and
+the daily and backfill runs skip it. A change to its tracklist (the
+collector found a real album, say) makes it due at once and starts the
+count over; a successful tagging takes it off the list.
+
 ## Playlists → your real YT Music account
 
 Track likes (the ♥ on any track row) and the Library's Playlists cards
