@@ -20,7 +20,9 @@ rule for pre-2026 classics is in a dry-run review (review-older.md). Loading: th
 revalidate with no-cache instead of skipping the cache, and a network-first
 service worker keeps an offline copy, off with ?nosw. The tracklist
 fallbacks and the Wikidata composer step now check the game's era; the rows
-already wearing another era's list are in a dry-run review, era-review.md.)
+already wearing another era's list are in a dry-run review, era-review.md.
+How to merge duplicate rows without losing diary entries is planned in
+MERGE-PLAN.md, not built.)
 
 ## Themed lists
 User-curated lists (per CATALOG-SPEC's "not in this pass"). Cheap once
