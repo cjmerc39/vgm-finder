@@ -120,7 +120,9 @@ artist who is the row's composer, developer or publisher, or 1,000,000+
 plays with soundtrack wording. It keeps every search result in
 `collector/catchup/older-state.json`, so the rule can be judged again
 without searching, and writes `collector/catchup/review-older.md`, weakest
-evidence first. Nothing is applied from it yet.
+evidence first. `older-apply` applies only the row ids listed under
+`approved` in that state file, by the same rules as `apply` (tracklist
+rebuilt, moods tagged again, track titles kept or the tracklist review).
 
 `collector/backfill.py` (dispatch `.github/workflows/backfill.yml`) walks
 the classics into the catalog: Steam's most-reviewed soundtracks plus

@@ -24,11 +24,15 @@
             older_match (see its docstring) over every such row still
             without an album, results kept in collector/catchup/older-state.json
             and the matches written to collector/catchup/review-older.md,
-            weakest evidence first. No row changes; there is no apply for it yet.
+            weakest evidence first. No row changes.
+  older-apply  After sign-off: applies the older proposals whose ids are
+            listed under "approved" in older-state.json, by the same rules
+            as apply (track titles kept or the tracklist review).
 
   python collector/catchup.py dry-run --cap 400
   python collector/catchup.py apply
   python collector/catchup.py older --cap 1500
+  python collector/catchup.py older-apply
 """
 from __future__ import annotations
 
@@ -161,20 +165,22 @@ def review_md(state):
 
 
 def apply(releases, state, album_fn, itunes_fn, tracks_dir, games_state, playlist_fn=None, songs_pins=None,
-          log=print):
+          log=print, proposals=None, only=None, label="catch-up"):
     """Attach each reviewed proposal still standing. A row with no tracklist
     takes the album outright; a row that has one (from Apple's catalog)
     takes it only when every title on its list is on the album's
     (collect.attach_album_keeping_titles), else it goes to the tracklist
-    review in `games_state` with the titles that would be lost."""
+    review in `games_state` with the titles that would be lost.
+    `proposals` defaults to the dry run's; `only`, when given, limits the
+    apply to those row ids (the older pass applies only what was approved)."""
     by_id = {r["id"]: r for r in releases}
     claimed = collect.claimed_albums(releases)
     rejected = set(state["rejected"])
     done = set(state["applied"])
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     applied = kept = reviewed = stale = 0
-    for rid, p in state["proposals"].items():
-        if rid in rejected or rid in done:
+    for rid, p in (state["proposals"] if proposals is None else proposals).items():
+        if rid in rejected or rid in done or (only is not None and rid not in only):
             continue
         r = by_id.get(rid)
         if r is None or r.get("retired") or r.get("ytmAlbumUrl") or p["album"] in claimed:
@@ -188,7 +194,7 @@ def apply(releases, state, album_fn, itunes_fn, tracks_dir, games_state, playlis
             log(f"::warning::{rid}: album page failed ({exc}); left for the next apply")
             continue
         if lost:
-            collect.note_review(games_state, r, p["album"], p["albumTitle"], lost, "catch-up", today)
+            collect.note_review(games_state, r, p["album"], p["albumTitle"], lost, label, today)
             reviewed += 1
             continue
         if not r.get("art") and p.get("art"):
@@ -199,7 +205,7 @@ def apply(releases, state, album_fn, itunes_fn, tracks_dir, games_state, playlis
         state["applied"].append(rid)
         applied += 1
         kept += had
-    log(f"catch-up apply: {applied} albums attached ({applied - kept} rows had no tracklist, {kept} kept every "
+    log(f"{label} apply: {applied} albums attached ({applied - kept} rows had no tracklist, {kept} kept every "
         f"title of their Apple tracklist), {reviewed} to the tracklist review (titles would be lost), "
         f"{stale} stale (row or album changed since the review), {len(rejected)} rejected")
     return applied
@@ -419,13 +425,28 @@ def review_older_md(ostate, rejected=()):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["dry-run", "apply", "older"])
+    ap.add_argument("step", choices=["dry-run", "apply", "older", "older-apply"])
     ap.add_argument("--cap", type=int, default=DRY_RUN_CAP)
     args = ap.parse_args(argv)
     state_path = CATCHUP_DIR / "state.json"
     state = load_state(state_path)
     data = collect.load_data(collect.DATA_PATH)
     releases = data["releases"]
+    if args.step == "older-apply":
+        ostate = json.loads((CATCHUP_DIR / "older-state.json").read_text(encoding="utf-8"))
+        games_path = collect.ROOT / "collector" / "game-recheck-state.json"
+        games_state = collect.load_game_recheck(games_path)
+        before = json.dumps(releases, sort_keys=True, ensure_ascii=False)
+        apply(releases, state, collect.ytm_album, collect.catalog_tracks, collect.DATA_PATH.parent / "tracks",
+              games_state, playlist_fn=collect.ytm_playlist,
+              songs_pins=collect.screen_override_sets(collect.load_screen_overrides())["songs"],
+              proposals=ostate.get("proposals") or {}, only=set(ostate.get("approved") or []), label="older")
+        save_state(state, state_path)
+        collect.save_game_recheck(games_state, games_path)
+        if json.dumps(releases, sort_keys=True, ensure_ascii=False) != before:
+            data["updatedAt"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            collect.DATA_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        return 0
     if args.step == "older":
         opath = CATCHUP_DIR / "older-state.json"
         try:

@@ -188,3 +188,14 @@ def test_older_rule_compares_words_in_order_so_numbers_stay_put():
     assert p is None and why[mw4["title"]] == "name"
     right = album("Call of Duty 4: Modern Warfare (Original Soundtrack)", ["Stephen Barton"], 2007)
     assert catchup.older_match(r, [right], page(10), set())[0]["evidence"] == "composer"
+
+
+def test_apply_can_be_limited_to_approved_ids_from_another_proposal_set(tmp_path):
+    rels = [row("a", "A Soundtrack", "2010-01-01"), row("b", "B Soundtrack", "2010-01-01")]
+    props = {rid: {"album": f"https://music.youtube.com/browse/MPREb_{rid}", "albumTitle": f"{rid.upper()} (OST)",
+                   "composers": [], "art": None} for rid in ("a", "b")}
+    state, games, logs = catchup.load_state("missing.json"), {}, []
+    n = catchup.apply(rels, state, lambda b: ALBUM_PAGE, lambda q: None, tmp_path, games, log=logs.append,
+                      proposals=props, only={"a"}, label="older")
+    assert n == 1 and rels[0]["ytmAlbumUrl"].endswith("MPREb_a") and rels[1]["ytmAlbumUrl"] is None
+    assert logs[-1].startswith("older apply: 1 albums attached") and state["applied"] == ["a"]

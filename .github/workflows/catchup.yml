@@ -14,6 +14,7 @@ on:
           - dry-run
           - apply
           - older
+          - older-apply
       cap:
         description: Rows searched per dry run
         required: false
@@ -37,7 +38,7 @@ jobs:
         env:
           STEP: ${{ inputs.step }}
           CAP: ${{ inputs.cap }}
-      - if: inputs.step == 'apply'
+      - if: inputs.step == 'apply' || inputs.step == 'older-apply'
         run: python collector/moods.py backfill --cap 1000
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
