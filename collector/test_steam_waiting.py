@@ -44,14 +44,65 @@ def test_after_the_last_check_an_item_is_dropped_and_named():
     assert any("dropped after the 90-day check" in m and "Old Game Soundtrack" in m for m in logs)
 
 
-def test_due_items_are_searched_newest_first_under_the_cap():
-    state, asked, logs = {}, [], []
+def test_due_checks_run_most_overdue_first_under_the_cap():
+    late = item("Late Game Soundtrack", "2026-11-28", 99)
+    state = {"items": {late["url"]: {**late, "firstSeen": "2026-11-28", "checked": [1, 3, 7]}}}
+    asked, logs = [], []
     items = [item(f"Game {n} Soundtrack", f"2026-12-{n:02d}", n) for n in range(1, 11)]
     collect.steam_gate(items, [], resolver(log=asked), state, NOW, cap=3, log=logs.append)
-    assert asked == [collect._query(f"Game {n} Soundtrack") for n in (12 - 2, 12 - 3, 12 - 4)]  # Dec 10, 9, 8
-    assert len(state["items"]) == 10
-    assert "3 searched of 3" in logs[0] and "7 left for the next run by the cap" in logs[0]
-    assert state["runs"][-1]["deferred"] == 7
+    # first seen today, Dec 1's day-1 check fell due Dec 2, Dec 2's on Dec 3 and so on;
+    # the late item's 14-day check, due Dec 12, waits behind them
+    assert asked == [collect._query(f"Game {n} Soundtrack") for n in (1, 2, 3)]
+    assert len(state["items"]) == 11
+    assert "3 searched of 3" in logs[0] and "8 left for the next run by the cap" in logs[0]
+    assert state["runs"][-1]["deferred"] == 8
+
+
+def test_a_120_day_simulation_levels_off_and_the_cap_stops_binding():
+    """Ten new Steam soundtracks a day for 120 days, none ever reaching YT
+    Music (the worst case: nothing leaves early). Every check runs on its
+    day, every item leaves after its 90-day check, and the list levels off."""
+    from datetime import timedelta
+    start = datetime(2027, 1, 1, 10, 0, 0, tzinfo=timezone.utc)
+    state, ages, born = {}, {}, {}
+
+    def resolve(query):
+        ages.setdefault(query, []).append((today - born[query]).days)
+        return []
+    sizes = []
+    for day in range(120):
+        now = start + timedelta(days=day)
+        today = now.date()
+        new = []
+        for i in range(10):
+            it = item(f"Sim {day} {i} Soundtrack", today.isoformat(), day * 100 + i)
+            born[collect._query(it["title"])] = today
+            new.append(it)
+        collect.steam_gate(new, [], resolve, state, now, log=lambda m: None)
+        sizes.append(len(state["items"]))
+    runs = state["runs"]
+    assert all(r["deferred"] == 0 for r in runs)  # the cap never binds, so nothing falls behind
+    assert max(r["searched"] for r in runs) <= 70 < collect.STEAM_WAIT_SEARCH_CAP
+    assert sizes[-1] == sizes[100] == sizes[95] == 900  # levelled off: ten a day for the 90 days they wait
+    finished = [a for a in ages.values() if len(a) == len(collect.STEAM_RECHECK_DAYS)]
+    assert len(finished) == 10 * (120 - 90)  # every item old enough left after its last check
+    assert all(a == list(collect.STEAM_RECHECK_DAYS) for a in ages.values() if len(a) == 7)  # each on its day
+    assert sum(r["dropped"] for r in runs) == len(finished)
+
+
+def test_at_the_old_cap_of_40_the_list_falls_behind_for_good():
+    """Why the cap went up: at 40 a day against about 70 due, the cap binds
+    every day and the list keeps growing past the 900 it levels at."""
+    from datetime import timedelta
+    start = datetime(2027, 1, 1, 10, 0, 0, tzinfo=timezone.utc)
+    state, sizes = {}, []
+    for day in range(150):
+        now = start + timedelta(days=day)
+        new = [item(f"Old {day} {i} Soundtrack", now.date().isoformat(), day * 100 + i) for i in range(10)]
+        collect.steam_gate(new, [], lambda q: [], state, now, cap=40, log=lambda m: None)
+        sizes.append(len(state["items"]))
+    assert all(r["deferred"] > 0 for r in state["runs"][-60:])
+    assert sizes[-1] > sizes[-31] > 900
 
 
 def test_a_match_joins_as_a_new_row_dated_by_steam_and_first_seen_today():

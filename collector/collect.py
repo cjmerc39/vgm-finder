@@ -32,7 +32,8 @@ IGDB_LIMIT = 25
 RESOLVE_WINDOW_DAYS = 60
 RESOLVE_CAP = 40
 STEAM_RECHECK_DAYS = (1, 3, 7, 14, 30, 60, 90)  # a Steam soundtrack with no YT Music album is searched again at these ages
-STEAM_WAIT_SEARCH_CAP = 40   # YouTube Music searches the Steam waiting list may spend in one run
+# about 10 Steam soundtracks a day x 7 checks = about 70 searches due a day: the cap sits above that
+STEAM_WAIT_SEARCH_CAP = 80   # YouTube Music searches the Steam waiting list may spend in one run
 STEAM_WAIT_RUNS_KEPT = 30    # recent runs kept to say how often the cap binds
 
 
@@ -2714,9 +2715,10 @@ def steam_gate(items, releases, resolve, state, now, cap=STEAM_WAIT_SEARCH_CAP, 
     Music, so a Steam item joins the catalog only once it matches an album.
     Items that already have a row pass straight to merge. The rest wait in
     `state` (steam-waiting.json) and are searched at 1, 3, 7, 14, 30, 60 and
-    90 days after their Steam release date, newest first, at most `cap`
-    searches a run; after the last check an item is dropped and named in the
-    log. A match comes back as an item carrying its album, so merge adds it
+    90 days after their Steam release date, at most `cap` searches a run,
+    the most overdue check first, so a check the cap defers runs next time
+    ahead of the day's new ones; a late check covers every milestone it
+    passed. After the last check an item is dropped and named in the log. A match comes back as an item carrying its album, so merge adds it
     as a normal row first seen today, which the app shows as NEW. Returns
     the items to merge."""
     waiting = state.setdefault("items", {})
@@ -2737,8 +2739,10 @@ def steam_gate(items, releases, resolve, state, now, cap=STEAM_WAIT_SEARCH_CAP, 
 
     def milestones(w):
         return [m for m in STEAM_RECHECK_DAYS if m not in w["checked"] and age(w) >= m]
+    def due_on(w):  # the day its earliest unrun milestone fell due
+        return datetime.fromisoformat(w["date"]).date() + timedelta(days=milestones(w)[0])
     due = sorted((u for u, w in waiting.items() if milestones(w)),
-                 key=lambda u: (waiting[u]["date"], u), reverse=True)
+                 key=lambda u: (due_on(waiting[u]), _neg_date(waiting[u]["date"]), u))
     claimed = claimed_albums(releases)
     searched = found = 0
     dropped = []

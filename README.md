@@ -36,9 +36,14 @@ joins the catalog only once the resolver's strict matcher finds its album
 wears). Until then it waits in `collector/steam-waiting.json` with what
 merge needs (title, store link, release date, game, header art), the day
 it was first seen and the checks done. It is searched again 1, 3, 7, 14,
-30, 60 and 90 days after its Steam release date, newest first, at most 40
-searches a run; after the 90-day check it is dropped and named in the run
-log. A match joins as a normal row dated by Steam and first seen the day it
+30, 60 and 90 days after its Steam release date, at most 80 searches a run,
+the most overdue check first; after the 90-day check it is dropped and
+named in the run log. About ten Steam soundtracks arrive a day, so about 70
+checks fall due a day: the cap sits above that, so every check runs on its
+day and the list levels off near 900 (a 120-day simulation in
+`collector/test_steam_waiting.py` shows it). At the first cap of 40 the
+list fell behind for good. A check that does run late covers every
+milestone it passed. A match joins as a normal row dated by Steam and first seen the day it
 was found, so the app shows it as NEW. Steam rows added before the gate
 (2026-12-13) stay: the diary keys ratings, listens and ♥s by row id.
 
