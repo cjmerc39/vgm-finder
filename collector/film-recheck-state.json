@@ -519,6 +519,24 @@
     "vote_count": 6
    }
   },
+  "1389765": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     16,
+     28,
+     12
+    ],
+    "id": 1389765,
+    "original_title": "Batman: Knightfall Part 2: Knightquest",
+    "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+    "release_date": "2026-12-14",
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "vote_count": 11
+   }
+  },
   "1391239": {
    "aliases": [],
    "checked": [],
@@ -671,7 +689,8 @@
   "1438966": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1716,7 +1735,8 @@
   "1623256": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1853,32 +1873,6 @@
     "poster_path": "/dS2EUbnMyfv1bWsGa6GBgzwp5cF.jpg",
     "release_date": "2026-11-04",
     "title": "The Last Temptation of Becky",
-    "vote_count": 5
-   }
-  },
-  "1643135": {
-   "aliases": [
-    "Mondo Boys",
-    "Mondo Boys"
-   ],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Mike Griffin",
-    "Mike Schanzlin"
-   ],
-   "entry": {
-    "genre_ids": [
-     28,
-     53
-    ],
-    "id": 1643135,
-    "original_title": "Run Hide Fight: Infidels",
-    "poster_path": "/gkVq1Pd46NF7AP5XQZfRHjQfCXX.jpg",
-    "release_date": "2026-09-15",
-    "title": "Run Hide Fight: Infidels",
     "vote_count": 5
    }
   },
@@ -2373,27 +2367,6 @@
     "vote_count": 5
    }
   },
-  "1751701": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     878,
-     18,
-     53
-    ],
-    "id": 1751701,
-    "original_title": "After Impact",
-    "poster_path": "/yzDuAQCY2n6zzOlBkn6JzhLhY3k.jpg",
-    "release_date": "2026-09-15",
-    "title": "After Impact",
-    "vote_count": 5
-   }
-  },
   "1755291": {
    "aliases": [],
    "checked": [
@@ -2608,25 +2581,6 @@
     "release_date": "2026-09-29",
     "title": "The Nice Ones",
     "vote_count": 7
-   }
-  },
-  "1770859": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     35
-    ],
-    "id": 1770859,
-    "original_title": "Jo Koy: Blue in the Face",
-    "poster_path": "/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
-    "release_date": "2026-09-15",
-    "title": "Jo Koy: Blue in the Face",
-    "vote_count": 5
    }
   },
   "1771323": {
@@ -2856,7 +2810,9 @@
   },
   "1791730": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3424,6 +3380,26 @@
     "vote_count": 5
    }
   },
+  "1866031": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Joby Talbot"
+   ],
+   "entry": {
+    "genre_ids": [
+     10749,
+     16,
+     10751
+    ],
+    "id": 1866031,
+    "original_title": "Sing: Holiday Dance-Off",
+    "poster_path": "/kDSK6gv47Z4WbZNqyZ5gSsM9lvb.jpg",
+    "release_date": "2026-12-09",
+    "title": "Sing: Holiday Dance-Off",
+    "vote_count": 9
+   }
+  },
   "656908": {
    "aliases": [
     "\u0425\u0430\u043d\u0441 \u0426\u0438\u043c\u043c\u0435\u0440",
@@ -3537,16 +3513,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-14",
-   "deferred": 0,
-   "due": 5,
-   "found": 0,
-   "recorded": 2,
-   "searched": 5,
-   "searches": 6,
-   "tracked": 142
-  },
   {
    "date": "2026-11-15",
    "deferred": 0,
@@ -3836,6 +3802,16 @@
    "searched": 0,
    "searches": 0,
    "tracked": 177
+  },
+  {
+   "date": "2026-12-14",
+   "deferred": 0,
+   "due": 6,
+   "found": 0,
+   "recorded": 2,
+   "searched": 6,
+   "searches": 7,
+   "tracked": 176
   }
  ]
 }

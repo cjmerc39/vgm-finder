@@ -1,7 +1,11 @@
 [
   {
     "title": "Left For Dead (Intro)",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "ominous",
+      "suspenseful"
+    ]
   },
   {
     "title": "Lessons Learned",
@@ -17,11 +21,18 @@
   },
   {
     "title": "Odds Against Me",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "intense"
+    ]
   },
   {
     "title": "Trapped In",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "suspenseful",
+      "ominous"
+    ]
   },
   {
     "title": "Mud2Money (feat. FastcashCmoney)",
@@ -57,7 +68,10 @@
   },
   {
     "title": "Shop W/Me (feat. Otm Dlee)",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "laid-back"
+    ]
   },
   {
     "title": "What It Cost",
@@ -69,14 +83,23 @@
   },
   {
     "title": "Miami Vibes (feat. DeeMula)",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "laid-back"
+    ]
   },
   {
     "title": "2MyGrave",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "ominous"
+    ]
   },
   {
     "title": "Gone Ride (Outro)",
-    "plays": null
+    "plays": null,
+    "moods": [
+      "driving"
+    ]
   }
 ]

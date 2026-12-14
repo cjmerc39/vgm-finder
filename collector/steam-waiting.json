@@ -1,5 +1,28 @@
 {
- "items": {},
+ "items": {
+  "https://store.steampowered.com/app/5672450/Nonet_Ensemble_Soundtrack/": {
+   "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672450/fed26aafce5f9ad10ef052e8699d48f766a7984c/capsule_231x87.jpg",
+   "checked": [
+    1
+   ],
+   "date": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "game": "Nonet Ensemble",
+   "title": "Nonet Ensemble - Soundtrack",
+   "url": "https://store.steampowered.com/app/5672450/Nonet_Ensemble_Soundtrack/"
+  },
+  "https://store.steampowered.com/app/5796380/Guardian_Beast_Original_Soundtrack/": {
+   "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5796380/1f6004fa40f54b447d8ab7aeef950565a3043320/capsule_231x87.jpg",
+   "checked": [
+    1
+   ],
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "game": "Guardian Beast",
+   "title": "Guardian Beast Original Soundtrack",
+   "url": "https://store.steampowered.com/app/5796380/Guardian_Beast_Original_Soundtrack/"
+  }
+ },
  "runs": [
   {
    "date": "2026-12-13",
@@ -20,6 +43,16 @@
    "new": 0,
    "searched": 0,
    "waiting": 0
+  },
+  {
+   "date": "2026-12-14",
+   "deferred": 0,
+   "dropped": 0,
+   "due": 2,
+   "found": 0,
+   "new": 2,
+   "searched": 2,
+   "waiting": 2
   }
  ]
 }

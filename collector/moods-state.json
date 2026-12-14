@@ -1,20 +1,9 @@
 {
- "tagged": 14864,
- "inputTokens": 15840922,
- "outputTokens": 5656696,
- "cost": 33.4958,
+ "tagged": 14868,
+ "inputTokens": 15852740,
+ "outputTokens": 5658427,
+ "cost": 33.5163,
  "runs": [
-  {
-   "at": "2026-10-18T13:51:47Z",
-   "kind": "daily",
-   "tagged": 5,
-   "skipped": 0,
-   "failed": 0,
-   "inputTokens": 4839,
-   "outputTokens": 843,
-   "cost": 0.0091,
-   "remaining": 0
-  },
   {
    "at": "2026-10-19T16:52:28Z",
    "kind": "daily",
@@ -663,6 +652,59 @@
    "outputTokens": 6610,
    "cost": 0.0538,
    "remaining": 0
+  },
+  {
+   "at": "2026-12-14T01:42:56Z",
+   "kind": "daily",
+   "tagged": 4,
+   "skipped": 8,
+   "failed": 0,
+   "inputTokens": 11818,
+   "outputTokens": 1731,
+   "cost": 0.0205,
+   "remaining": 8
   }
- ]
+ ],
+ "empty": {
+  "tv-the-pitt-season-1": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "0c969c7388d0"
+  },
+  "blaster-2026": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "9c43a7865ae1"
+  },
+  "retro-rewind-video-store-simulator": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "b7d4f50e6c2a"
+  },
+  "blaster": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "9c43a7865ae1"
+  },
+  "ostriv": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "e1f9de3e90b4"
+  },
+  "nba-2k13": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "618c31fad937"
+  },
+  "pok\u00e9mon-puzzle-league": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "9c19de738231"
+  },
+  "tony-hawk-s-pro-skater": {
+   "n": 1,
+   "last": "2026-12-14",
+   "sig": "f9d56208448d"
+  }
+ }
 }

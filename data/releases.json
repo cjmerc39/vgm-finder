@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:03:58Z",
+  "updatedAt": "2026-12-14T01:42:56Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -19292,7 +19292,8 @@
       ],
       "composersFrom": "steam",
       "company": "Orange_Juice",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "retro-rewind-video-store-simulator",
@@ -19460,7 +19461,8 @@
       ],
       "composersFrom": "steam",
       "company": "Atomic Wolf",
-      "publisher": "Walkabout"
+      "publisher": "Walkabout",
+      "tracksN": 1
     },
     {
       "id": "mycorrhiza",
@@ -20123,7 +20125,8 @@
       ],
       "composersFrom": "steam",
       "company": "hako life",
-      "publisher": "yokaze"
+      "publisher": "yokaze",
+      "tracksN": 0
     },
     {
       "id": "isonzo",
@@ -20407,7 +20410,8 @@
       ],
       "composersFrom": "steam",
       "company": "RAZAR s.r.o.",
-      "publisher": "RAZAR s.r.o."
+      "publisher": "RAZAR s.r.o.",
+      "tracksN": 0
     },
     {
       "id": "与神相伴的末日",
@@ -21184,7 +21188,8 @@
       ],
       "composersFrom": "steam",
       "company": "埋月山枯",
-      "publisher": "埋月山枯"
+      "publisher": "埋月山枯",
+      "tracksN": 0
     },
     {
       "id": "war-mongrels",
@@ -21531,7 +21536,8 @@
       ],
       "composersFrom": "steam",
       "company": "VEOM Studio",
-      "publisher": "Crytivo"
+      "publisher": "Crytivo",
+      "tracksN": 0
     },
     {
       "id": "bad-end-theater",
@@ -21787,7 +21793,8 @@
       ],
       "composersFrom": "steam",
       "company": "Brace Yourself Games",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "phoenotopia-awakening",
@@ -22494,7 +22501,8 @@
       "medium": "game",
       "composersFrom": "steam",
       "company": "Pi-Dev Bulgaria",
-      "publisher": "Pi-Dev Bulgaria"
+      "publisher": "Pi-Dev Bulgaria",
+      "tracksN": 0
     },
     {
       "id": "marimoth",
@@ -23035,7 +23043,8 @@
       ],
       "composersFrom": "steam",
       "company": "Amanita Design",
-      "publisher": "Amanita Design"
+      "publisher": "Amanita Design",
+      "tracksN": 21
     },
     {
       "id": "mouthwashing",
@@ -23155,7 +23164,8 @@
       ],
       "composersFrom": "steam",
       "company": "二色幽紫蝶",
-      "publisher": "二色幽紫蝶"
+      "publisher": "二色幽紫蝶",
+      "tracksN": 0
     },
     {
       "id": "a-space-for-the-unbound",
@@ -23715,7 +23725,8 @@
       ],
       "composersFrom": "steam",
       "company": "The Disc Jockeys",
-      "publisher": "USC Games"
+      "publisher": "USC Games",
+      "tracksN": 3
     },
     {
       "id": "rocket-smash",
@@ -24122,7 +24133,8 @@
       ],
       "composersFrom": "steam",
       "company": "Havishamone Games",
-      "publisher": "Havishamone Games"
+      "publisher": "Havishamone Games",
+      "tracksN": 0
     },
     {
       "id": "squids-odyssey-official-game",
@@ -24919,7 +24931,8 @@
       ],
       "composersFrom": "steam",
       "company": "Stellar Jockeys",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "little-misfortune",
@@ -24999,7 +25012,8 @@
       ],
       "composersFrom": "steam",
       "company": "Orange_Juice",
-      "publisher": "Fruitbat Factory"
+      "publisher": "Fruitbat Factory",
+      "tracksN": 0
     },
     {
       "id": "sunrider-liberation-day-theme-song",
@@ -25029,7 +25043,8 @@
         "Strategy"
       ],
       "company": "Love in Space",
-      "publisher": "Love in Space"
+      "publisher": "Love in Space",
+      "tracksN": 0
     },
     {
       "id": "hoa",
@@ -25406,7 +25421,8 @@
         "Adventure"
       ],
       "company": "YEARS",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "the-one-who-pulls-out-the-sword-will-be-crowned-king",
@@ -25670,7 +25686,8 @@
       ],
       "composersFrom": "steam",
       "company": "RGG Studio",
-      "publisher": "SEGA"
+      "publisher": "SEGA",
+      "tracksN": 0
     },
     {
       "id": "straimium-immortaly",
@@ -26074,7 +26091,8 @@
       ],
       "composersFrom": "steam",
       "company": "The Midworld",
-      "publisher": "The Midworld"
+      "publisher": "The Midworld",
+      "tracksN": 0
     },
     {
       "id": "grand-theft-auto-v",
@@ -35166,7 +35184,18 @@
         "Survival"
       ],
       "composersFrom": "wikidata",
-      "publisher": "Valve"
+      "publisher": "Valve",
+      "moods": [
+        "ominous",
+        "suspenseful",
+        "laid-back"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "doom-eternal",
@@ -95453,7 +95482,8 @@
       "medium": "game",
       "composersFrom": "steam",
       "company": "Mokomuku",
-      "publisher": "Mokomuku"
+      "publisher": "Mokomuku",
+      "tracksN": 0
     },
     {
       "id": "bonehold",
@@ -96536,7 +96566,8 @@
       ],
       "composersFrom": "steam",
       "company": "Tom Reason",
-      "publisher": "SHADA GAMES"
+      "publisher": "SHADA GAMES",
+      "tracksN": 0
     },
     {
       "id": "genshin-impact-the-stellar-moments-vol-6",
@@ -98686,7 +98717,8 @@
       ],
       "composersFrom": "steam",
       "company": "SuiKa Soft",
-      "publisher": "LoveStoryProject"
+      "publisher": "LoveStoryProject",
+      "tracksN": 0
     },
     {
       "id": "chirax-s-fortress",
@@ -99423,7 +99455,18 @@
       ],
       "composersFrom": "steam",
       "company": "Manawave",
-      "publisher": "Manawave Games"
+      "publisher": "Manawave Games",
+      "moods": [
+        "intense",
+        "suspenseful",
+        "ominous"
+      ],
+      "moodsN": [
+        2,
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "everglen",
@@ -99831,7 +99874,8 @@
       ],
       "composersFrom": "steam",
       "company": "Project Anthem",
-      "publisher": "Project Anthem"
+      "publisher": "Project Anthem",
+      "tracksN": 0
     },
     {
       "id": "puzzles-frogs",
@@ -101247,7 +101291,8 @@
       ],
       "composersFrom": "steam",
       "company": "Stellar Jockeys",
-      "publisher": "Stellar Jockeys"
+      "publisher": "Stellar Jockeys",
+      "tracksN": 43
     },
     {
       "id": "brigador-killers",
@@ -102490,7 +102535,8 @@
       ],
       "composersFrom": "steam",
       "company": "B.I.A.V. Studio",
-      "publisher": "B.I.A.V. Studio"
+      "publisher": "B.I.A.V. Studio",
+      "tracksN": 0
     },
     {
       "id": "glitched-matrix-prototype-lab",
@@ -102705,7 +102751,8 @@
       ],
       "composersFrom": "steam",
       "company": "Ongakken",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "elementalist",
@@ -425488,7 +425535,16 @@
       "notable": true,
       "ytmPlaylistId": "OLAK5uy_llaTBUB2GftTbFmeUAeeDUQPV6xo4U-7c",
       "tracksN": 1,
-      "playsTotal": 8800000
+      "playsTotal": 8800000,
+      "moods": [
+        "intense",
+        "driving"
+      ],
+      "moodsN": [
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "cc-bianca-s-sigils",
@@ -439666,14 +439722,14 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5512220/db73c2fcbcc46c75b4ec62478d722054e80209ce/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Music",
         "Indie"
       ],
       "company": "Indierama",
-      "publisher": "Indierama"
+      "publisher": "Indierama",
+      "tracksN": 0
     },
     {
       "id": "exorcismus-vade-retro-satana",
@@ -439694,7 +439750,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4915220/e2f6702d8f9f5fd075f96db87c0f280a4ca00ff9/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Horror"
@@ -439704,7 +439759,8 @@
         "Indie"
       ],
       "company": "Airem",
-      "publisher": "Airem"
+      "publisher": "Airem",
+      "tracksN": 0
     },
     {
       "id": "the-artisan-of-glimmith",
@@ -439826,7 +439882,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4727970/25f0cfa0a616c1e0d56dbe6254c664a17f9964ed/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "themes": [],
       "genres": [
@@ -439835,7 +439890,8 @@
         "Visual Novel"
       ],
       "company": "ST Sinovar",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "goobies-2",
@@ -439858,7 +439914,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891870/dd6ac64c087f67a66cc5d04873d3144560d0b7e4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -439867,7 +439922,8 @@
       ],
       "composersFrom": "steam",
       "company": "Dennis Rados",
-      "publisher": "Höganäs Spel"
+      "publisher": "Höganäs Spel",
+      "tracksN": 0
     },
     {
       "id": "rivage",
@@ -439890,7 +439946,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5516720/0bdf81c92d4ae4daedce00e33a05c5f2aa506873/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Science fiction",
         "Mystery"
@@ -439902,7 +439957,8 @@
       ],
       "composersFrom": "steam",
       "company": "Exnilo Studio",
-      "publisher": "Raw Fury"
+      "publisher": "Raw Fury",
+      "tracksN": 0
     },
     {
       "id": "cross-product-multiplayer-vol-2",
@@ -440596,10 +440652,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5568270/d4b585d5f960ff6bfbe17a9d36895d2bcf09fe57/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "AnotherWayStudio",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "memory-games-ants",
@@ -440620,9 +440676,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5646550/b5ef5dbfc3e7b4c78b0ff4fd1cd8c1881b3b3bdf/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-apple",
@@ -440643,9 +440699,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647080/fca66068bd0e02697f66c9a41921ba6711496ac4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-dragonflies",
@@ -440666,9 +440722,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647240/fa6ddaca4c85f0601cfbf190841d9d70c7523b3a/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-islands",
@@ -440689,9 +440745,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647710/c2aa637b6b7ca252cf09f1db98a67ed3443ae04f/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-rabbits",
@@ -440712,9 +440768,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648070/c5395c243bd38c6b3eeedabaabe128834b37ca26/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-wolves",
@@ -440735,9 +440791,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648160/dbbb6e379da055fdf1f5ccfc931b1d5a2caea755/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-ferrets",
@@ -440758,9 +440814,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648250/c522185641f8702f6ff18ae2823dc5f4658675a7/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-flies",
@@ -440781,9 +440837,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648300/8d9b533fcd601c56be38813dd4ac16076ef2d4f5/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-squirrels",
@@ -440804,9 +440860,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648360/6109756358f713aed0d2f98a72635ddcbcf5f0ce/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-horses",
@@ -440827,9 +440883,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648480/defcd69aa6b37de80c06642c4088d066c3cf2388/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-cacti",
@@ -440850,9 +440906,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648610/f815f6f5073283305a3fc6b2ccf0ff7ae757498d/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-food",
@@ -440873,9 +440929,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648660/305251fdb6f4569e31336421a1a4b65155e9ac52/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-shrubs",
@@ -440896,9 +440952,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648820/c86af8af7d0339bab44809dba545e2b981faa90e/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-pets",
@@ -440919,9 +440975,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5648990/0ee56d72180ac301000e0efb694062aba38640ae/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-poultry",
@@ -440942,9 +440998,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5649050/01a42a7bb2883e2b1a28f12552bf3a630ad4cfd2/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-winter",
@@ -440965,9 +441021,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5649110/11903f20eaf410b4e83101482b810f78caac6e71/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-summer",
@@ -440988,9 +441044,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5649680/3d6d90b4be50cd1a02e0f5fe27e8848f8b2d16e8/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-autumn",
@@ -441011,9 +441067,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5649760/4b412e492b6893e33a82752e5d6a1f1a5bd69029/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-drinks",
@@ -441034,9 +441090,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5649850/eff46333453b2b687671f117988db190870afed4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-ice-cream",
@@ -441057,9 +441113,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5646470/7803e8d0808763f80c27e60576793048c2ed325b/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-trains",
@@ -441080,9 +441136,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647150/0ca5d37c3d6c7adf89046aea6e5c9a3b325d57ed/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-geese",
@@ -441103,9 +441159,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647440/54b77ac69fb209d50dab91cffff77ea0ebec7603/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "memory-games-fairytale-birds",
@@ -441126,9 +441182,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647500/2d1f9bfed45fc6aa3616c77173950fcf706dcd25/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "memory-games-cows",
@@ -441149,9 +441205,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5647590/17c8ef639c7af62056efbbd689e38e6072c59b34/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "IR Studio",
-      "publisher": "IR Studio"
+      "publisher": "IR Studio",
+      "tracksN": 0
     },
     {
       "id": "tv-batwheels-season-1",
@@ -441363,7 +441419,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5613640/7a8231e53ac467c3d38e8bea5665ab11910d3fdb/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Strategy",
@@ -441372,7 +441427,8 @@
       ],
       "composersFrom": "steam",
       "company": "Semicollon",
-      "publisher": "Semicollon Sound Team"
+      "publisher": "Semicollon Sound Team",
+      "tracksN": 0
     },
     {
       "id": "light-up-the-town",
@@ -441438,7 +441494,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589150/138a9fc7246804fe1d5338871b13d1900396380e/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -441449,7 +441504,8 @@
       ],
       "composersFrom": "steam",
       "company": "Trevron",
-      "publisher": "Pretty Soon"
+      "publisher": "Pretty Soon",
+      "tracksN": 0
     },
     {
       "id": "please-confirm-the-deceased",
@@ -441731,7 +441787,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5268690/e5049829b03c905e75f8b563bb8a88175f614a0b/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Historical",
         "Mystery"
@@ -441742,7 +441797,8 @@
         "Adventure"
       ],
       "company": "ZeroTick Studio",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "quarter-note-cafe",
@@ -441765,10 +441821,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5268420/94c2bfc07693a9499c04360f1368e0d373e95424/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "Grimm End Studios",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "when-life-gives-you-lemons",
@@ -441791,10 +441847,19 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5601160/a7cc2f851344975aa2bde14edd4504754e450d0f/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "DamianDevz",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 1,
+      "moods": [
+        "joyful",
+        "hopeful"
+      ],
+      "moodsN": [
+        1,
+        1
+      ],
+      "moodsV": 2
     },
     {
       "id": "own-the-map",
@@ -441815,9 +441880,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5635810/ba35dfca75f93acd42c1cf8090cb06816f4e377b/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "Own The Map",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "crymelight-complete-soundtrack-53-tracks",
@@ -441903,7 +441968,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5294540/596ec31da13ab30813a5801e6b2b7d7e46fb2afa/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Strategy",
@@ -441912,7 +441976,8 @@
       ],
       "composersFrom": "steam",
       "company": "NEON AURELIUS",
-      "publisher": "NEON AURELIUS"
+      "publisher": "NEON AURELIUS",
+      "tracksN": 0
     },
     {
       "id": "muritura",
@@ -441935,7 +442000,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5474250/f0bea132c3d1ccb712ea86c2cafab5071affaee8/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Adventure",
@@ -441943,7 +442007,8 @@
       ],
       "composersFrom": "steam",
       "company": "Spidermouse",
-      "publisher": "Spidermouse"
+      "publisher": "Spidermouse",
+      "tracksN": 0
     },
     {
       "id": "im-bann-der-dunklen-jagd",
@@ -441966,7 +442031,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5509490/e69dbdfbbef8ae975c1d4e0247525b3192aff19c/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Horror"
       ],
@@ -441977,7 +442041,8 @@
       ],
       "composersFrom": "steam",
       "company": "SmiWare",
-      "publisher": "SmiWare"
+      "publisher": "SmiWare",
+      "tracksN": 0
     },
     {
       "id": "hela-of-mice-magic",
@@ -442677,7 +442742,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3244050/556a7bf9af79b7dad454dac84003c54e25dd403e/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Role-playing (RPG)",
@@ -442686,7 +442750,8 @@
       ],
       "composersFrom": "steam",
       "company": "Orcward Games",
-      "publisher": "Orcward Games"
+      "publisher": "Orcward Games",
+      "tracksN": 0
     },
     {
       "id": "rayman-legends-retold",
@@ -448362,6 +448427,69 @@
         9
       ],
       "moodsV": 2
+    },
+    {
+      "id": "tv-all-the-love-our-hearts-carry",
+      "title": "All the Love Our Hearts Carry Soundtrack",
+      "medium": "tv",
+      "game": "All the Love Our Hearts Carry",
+      "composers": [],
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/233732",
+          "seenAt": "2026-12-14T01:32:12Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=All+the+Love+Our+Hearts+Carry+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_kr0NPc2rWcd",
+      "art": "https://yt3.googleusercontent.com/IIJ0pTy6G3bmblmIEOsviRUObecv-ajg469HbJ0cfoYE6BRhKdfS-b38tVy2ZkQ6mkFlE0mdipVWexPVBQ=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "Jo Bachay Hain Sang Samait Lo (Soundtrack from the Netflix Series)",
+      "genres": [
+        "Drama"
+      ],
+      "studios": [
+        "Momina Duraid Productions"
+      ],
+      "networks": [
+        "Netflix"
+      ]
+    },
+    {
+      "id": "tv-the-murder-of-jonbenét-ramsey",
+      "title": "The Murder of JonBenét Ramsey Soundtrack",
+      "medium": "tv",
+      "game": "The Murder of JonBenét Ramsey",
+      "composers": [
+        "Breton Vivian"
+      ],
+      "date": "2026-12-10",
+      "sources": [
+        {
+          "name": "tmdb-tv",
+          "type": "catalog",
+          "url": "https://www.themoviedb.org/tv/270596",
+          "seenAt": "2026-12-14T01:32:12Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=The+Murder+of+JonBen%C3%A9t+Ramsey+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_1m2VA3sCAuz",
+      "art": "https://yt3.googleusercontent.com/Y4Sa2FxJlfEuFSiuojHOFvWTHFJjiGaQWxDZjCMUBuhxLLr2PdIv5-t6BRZrOmw8BOaN924u96vShGSdcw=w544-h544-l90-rj",
+      "notable": true,
+      "albumTitle": "The Murder of JonBenét Ramsey (Soundtrack from the Netflix Series)",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "studios": [
+        "101 Studios"
+      ],
+      "networks": [
+        "Netflix"
+      ]
     }
   ]
 }
