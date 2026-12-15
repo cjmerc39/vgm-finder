@@ -620,30 +620,6 @@
     "vote_count": 5
    }
   },
-  "1433583": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Latham Gaines",
-    "Shelby Gaines"
-   ],
-   "entry": {
-    "genre_ids": [
-     18,
-     53,
-     80
-    ],
-    "id": 1433583,
-    "original_title": "The Weight",
-    "poster_path": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
-    "release_date": "2026-09-16",
-    "title": "The Weight",
-    "vote_count": 11
-   }
-  },
   "1437195": {
    "aliases": [],
    "checked": [
@@ -728,25 +704,6 @@
     "vote_count": 6
    }
   },
-  "1452110": {
-   "aliases": [],
-   "checked": [
-    30
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     80,
-     18
-    ],
-    "id": 1452110,
-    "original_title": "Clean Hands",
-    "poster_path": "/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
-    "release_date": "2026-10-16",
-    "title": "Clean Hands",
-    "vote_count": 6
-   }
-  },
   "1453407": {
    "aliases": [],
    "checked": [
@@ -794,25 +751,6 @@
     "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
     "release_date": "2026-11-24",
     "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-    "vote_count": 7
-   }
-  },
-  "1466670": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1466670,
-    "original_title": "Si tu penses bien",
-    "poster_path": "/5ta2QFexeUsZ9AncKkgiWwpJDq.jpg",
-    "release_date": "2026-09-16",
-    "title": "Think Good",
     "vote_count": 7
    }
   },
@@ -1169,7 +1107,8 @@
   "1536343": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1253,7 +1192,8 @@
   "1561726": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Pol\u00e9rik Rouvi\u00e8re"
@@ -1695,7 +1635,8 @@
   "1620918": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2129,7 +2070,8 @@
   "1713935": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3191,6 +3133,22 @@
     "vote_count": 5
    }
   },
+  "1818957": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1818957,
+    "original_title": "Gianmarco Soresi: God Forbid",
+    "poster_path": "/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+    "release_date": "2026-12-03",
+    "title": "Gianmarco Soresi: God Forbid",
+    "vote_count": 5
+   }
+  },
   "1820101": {
    "aliases": [],
    "checked": [
@@ -3380,6 +3338,23 @@
     "vote_count": 5
    }
   },
+  "1842604": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99,
+     10402
+    ],
+    "id": 1842604,
+    "original_title": "the eternal sunshine diaries: the making of the tour",
+    "poster_path": "/1axfahrNnrMKjDRzhPFPFwPlorv.jpg",
+    "release_date": "2026-12-11",
+    "title": "the eternal sunshine diaries: the making of the tour",
+    "vote_count": 5
+   }
+  },
   "1866031": {
    "aliases": [],
    "checked": [],
@@ -3398,6 +3373,24 @@
     "release_date": "2026-12-09",
     "title": "Sing: Holiday Dance-Off",
     "vote_count": 9
+   }
+  },
+  "1876190": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     28,
+     12,
+     878
+    ],
+    "id": 1876190,
+    "original_title": "Super Nick: The First Epik Movie",
+    "poster_path": "/8blcTVSJ6S4TkZBjf0dveuwWSsP.jpg",
+    "release_date": "2026-12-11",
+    "title": "Super Nick: The First Epik Movie",
+    "vote_count": 5
    }
   },
   "656908": {
@@ -3468,6 +3461,25 @@
     "vote_count": 12
    }
   },
+  "922508": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     12,
+     28,
+     18,
+     878
+    ],
+    "id": 922508,
+    "original_title": "Captain Callum: Fallen Universe",
+    "poster_path": "/n1TVnpjkThUC8lXCT2j1jTGFYV4.jpg",
+    "release_date": "2026-12-06",
+    "title": "Captain Callum: Fallen Universe",
+    "vote_count": 5
+   }
+  },
   "939541": {
    "aliases": [],
    "checked": [
@@ -3513,16 +3525,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-15",
-   "deferred": 0,
-   "due": 7,
-   "found": 0,
-   "recorded": 1,
-   "searched": 7,
-   "searches": 8,
-   "tracked": 143
-  },
   {
    "date": "2026-11-16",
    "deferred": 0,
@@ -3812,6 +3814,16 @@
    "searched": 6,
    "searches": 7,
    "tracked": 176
+  },
+  {
+   "date": "2026-12-15",
+   "deferred": 0,
+   "due": 7,
+   "found": 2,
+   "recorded": 4,
+   "searched": 7,
+   "searches": 8,
+   "tracked": 177
   }
  ]
 }
