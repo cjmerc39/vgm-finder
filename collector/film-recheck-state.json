@@ -3335,6 +3335,24 @@
     "vote_count": 5
    }
   },
+  "1860352": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     28,
+     18,
+     36
+    ],
+    "id": 1860352,
+    "original_title": "Jagun Jagun 2 (War of Warriors)",
+    "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+    "release_date": "2026-12-04",
+    "title": "Jagun Jagun 2 (War of Warriors)",
+    "vote_count": 5
+   }
+  },
   "1866031": {
    "aliases": [],
    "checked": [],
@@ -3505,16 +3523,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-17",
-   "deferred": 0,
-   "due": 4,
-   "found": 0,
-   "recorded": 3,
-   "searched": 4,
-   "searches": 7,
-   "tracked": 149
-  },
   {
    "date": "2026-11-18",
    "deferred": 0,
@@ -3804,6 +3812,16 @@
    "searched": 3,
    "searches": 3,
    "tracked": 176
+  },
+  {
+   "date": "2026-12-16",
+   "deferred": 0,
+   "due": 0,
+   "found": 0,
+   "recorded": 1,
+   "searched": 0,
+   "searches": 0,
+   "tracked": 177
   }
  ]
 }

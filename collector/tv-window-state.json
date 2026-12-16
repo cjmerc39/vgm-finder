@@ -1,14 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-11-17",
-   "deferred": 63,
-   "due": 111,
-   "premiered": 361,
-   "searched": 48,
-   "searches": 60
-  },
-  {
    "date": "2026-11-18",
    "deferred": 60,
    "due": 107,
@@ -239,6 +231,14 @@
    "premiered": 232,
    "searched": 4,
    "searches": 7
+  },
+  {
+   "date": "2026-12-16",
+   "deferred": 0,
+   "due": 1,
+   "premiered": 233,
+   "searched": 1,
+   "searches": 2
   }
  ],
  "shows": {
@@ -833,6 +833,10 @@
   "335981": {
    "premiere": "2026-11-12",
    "searched": "2026-12-10"
+  },
+  "336108": {
+   "premiere": "2026-12-09",
+   "searched": "2026-12-16"
   },
   "336240": {
    "premiere": "2026-10-30",

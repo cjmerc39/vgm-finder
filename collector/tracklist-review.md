@@ -2,7 +2,21 @@
 
 Each row below matched a YouTube Music album, but its current tracklist (from Apple's catalog) has titles the album's tracklist lacks. ♥s and saved playlist tracks are kept by track title, so the row was left unchanged. Listed: the titles that would be lost.
 
-17 rows.
+18 rows.
+
+## MANIFESTO Soundtrack (`manifesto`)
+Album: [Manifesto Original Soundtrack](https://music.youtube.com/browse/MPREb_4rtMQWeorZX) · current tracklist 11 tracks · found by resolver on 2026-12-16 · 11 titles would be lost:
+- 21st Century Time Bomb
+- Lie
+- Burn You Down
+- Dead Underground
+- The Habit
+- Hold On
+- Wandering Star
+- Black Book
+- Washed Away
+- Naked
+- Manifesto
 
 ## 1999TOKOYO Building Soundtrack (`1999tokoyo-building`)
 Album: [1999 TOKOYO Building Original Soundtrack](https://music.youtube.com/browse/MPREb_nKgilcOehkB) · current tracklist 25 tracks · found by catch-up on 2026-12-13 · 6 titles would be lost:
