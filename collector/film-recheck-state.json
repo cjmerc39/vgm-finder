@@ -1478,6 +1478,26 @@
     "vote_count": 5
    }
   },
+  "1602653": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Tommy Fields"
+   ],
+   "entry": {
+    "genre_ids": [
+     10749,
+     14,
+     10770
+    ],
+    "id": 1602653,
+    "original_title": "A Grand Biltmore Christmas",
+    "poster_path": "/8YnUZpsKKpMxY95jOzxwE09cXRD.jpg",
+    "release_date": "2026-12-05",
+    "title": "A Grand Biltmore Christmas",
+    "vote_count": 5
+   }
+  },
   "1607127": {
    "aliases": [],
    "checked": [
@@ -2107,26 +2127,6 @@
     "vote_count": 5
    }
   },
-  "1723662": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     35,
-     10749
-    ],
-    "id": 1723662,
-    "original_title": "Dov\u2019\u00e8 la fiesta?",
-    "poster_path": "/gtTw3Pbf0jj69Xq1nnHDXRztpEb.jpg",
-    "release_date": "2026-09-17",
-    "title": "Dov\u2019\u00e8 la fiesta?",
-    "vote_count": 6
-   }
-  },
   "1723884": {
    "aliases": [],
    "checked": [],
@@ -2482,27 +2482,6 @@
     "vote_count": 5
    }
   },
-  "1764166": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     16,
-     10770,
-     10751
-    ],
-    "id": 1764166,
-    "original_title": "Thomas & Friends: Really Helpful Engines",
-    "poster_path": "/kUZTIpouA957XGN44a83VGdOHZ6.jpg",
-    "release_date": "2026-09-17",
-    "title": "Thomas & Friends: Really Helpful Engines",
-    "vote_count": 5
-   }
-  },
   "1767073": {
    "aliases": [],
    "checked": [
@@ -2528,7 +2507,8 @@
   "1771323": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3526,16 +3506,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-16",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 3,
-   "searched": 3,
-   "searches": 3,
-   "tracked": 146
-  },
-  {
    "date": "2026-11-17",
    "deferred": 0,
    "due": 4,
@@ -3824,6 +3794,16 @@
    "searched": 7,
    "searches": 8,
    "tracked": 177
+  },
+  {
+   "date": "2026-12-16",
+   "deferred": 0,
+   "due": 3,
+   "found": 0,
+   "recorded": 1,
+   "searched": 3,
+   "searches": 3,
+   "tracked": 176
   }
  ]
 }
