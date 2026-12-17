@@ -145,7 +145,8 @@
   "1176778": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -680,28 +681,6 @@
     "release_date": "2026-10-15",
     "title": "Je so\u2019 pazzo",
     "vote_count": 7
-   }
-  },
-  "1451944": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Neel Adhikari"
-   ],
-   "entry": {
-    "genre_ids": [
-     10749,
-     18
-    ],
-    "id": 1451944,
-    "original_title": "\u0932\u0938\u094d\u091f \u0938\u094d\u091f\u094b\u0930\u0940\u091c\u093c \u0969",
-    "poster_path": "/cLA83DD1qMEBwbRIYXf29RKjMja.jpg",
-    "release_date": "2026-09-18",
-    "title": "Lust Stories 3",
-    "vote_count": 6
    }
   },
   "1453407": {
@@ -1652,6 +1631,23 @@
     "vote_count": 10
    }
   },
+  "1620662": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     18
+    ],
+    "id": 1620662,
+    "original_title": "Campioni",
+    "poster_path": "/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+    "release_date": "2026-12-15",
+    "title": "The Champs",
+    "vote_count": 9
+   }
+  },
   "1620918": {
    "aliases": [],
    "checked": [
@@ -1793,26 +1789,6 @@
     "release_date": "2026-10-08",
     "title": "Zust\u00ecssia",
     "vote_count": 6
-   }
-  },
-  "1641629": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     10749,
-     18
-    ],
-    "id": 1641629,
-    "original_title": "Toi+Moi - Seuls contre tous",
-    "poster_path": "/bAbBNVplg7h79sm94OyHeKk8Phz.jpg",
-    "release_date": "2026-09-18",
-    "title": "You+Me - Against the World",
-    "vote_count": 18
    }
   },
   "1642568": {
@@ -2063,27 +2039,6 @@
     "poster_path": "/gXutde3SoIY4dTjlcdA2QLnnPwH.jpg",
     "release_date": "2026-10-29",
     "title": "Quello che Resta di Noi",
-    "vote_count": 5
-   }
-  },
-  "1706702": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Tyler Michael Smith"
-   ],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1706702,
-    "original_title": "Daniel and the Fiery Furnace",
-    "poster_path": "/leE7dixdbzHXUBJdQgW1fFHz0ru.jpg",
-    "release_date": "2026-09-18",
-    "title": "Daniel and the Fiery Furnace",
     "vote_count": 5
    }
   },
@@ -3524,16 +3479,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-18",
-   "deferred": 0,
-   "due": 0,
-   "found": 0,
-   "recorded": 3,
-   "searched": 0,
-   "searches": 0,
-   "tracked": 152
-  },
-  {
    "date": "2026-11-19",
    "deferred": 0,
    "due": 1,
@@ -3822,6 +3767,16 @@
    "searched": 0,
    "searches": 0,
    "tracked": 177
+  },
+  {
+   "date": "2026-12-17",
+   "deferred": 0,
+   "due": 4,
+   "found": 0,
+   "recorded": 1,
+   "searched": 4,
+   "searches": 7,
+   "tracked": 175
   }
  ]
 }

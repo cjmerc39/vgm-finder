@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:54:50Z",
+  "updatedAt": "2026-12-17T16:24:24Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -61895,6 +61895,12 @@
           "type": "catalog",
           "url": "https://music.youtube.com/browse/MPREb_5HxWYWWniO4",
           "seenAt": "2026-07-29T04:37:23Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_Z5l6TVtYeZU",
+          "seenAt": "2026-12-17T16:15:16Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Hearthstone+%28Piano+Game+Soundtrack+Volume+2%29",
@@ -429523,7 +429529,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4751370/c0122354784bde947c00c46f25bdafbd008e3c01/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Science fiction",
         "Horror",
@@ -429534,7 +429539,8 @@
         "Visual Novel"
       ],
       "composersFrom": "steam",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "horses-of-hoofprint-bay",
@@ -429557,7 +429563,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5490650/815fdea6bb493e9506ee59e474c4434fff202eb1/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -429565,7 +429570,19 @@
       ],
       "composersFrom": "steam",
       "company": "Thogli Studios",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 11,
+      "moods": [
+        "driving",
+        "peaceful",
+        "epic"
+      ],
+      "moodsN": [
+        3,
+        3,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "infested-dx",
@@ -429588,14 +429605,14 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5421320/25d33c0c4be3ecbf705c1f7ed51f9b895a8ba209/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Adventure"
       ],
       "composersFrom": "steam",
       "company": "Komi Games Inc.",
-      "publisher": "Komi Games Inc"
+      "publisher": "Komi Games Inc",
+      "tracksN": 0
     },
     {
       "id": "pool-of-radiance-ruins-of-myth-drannor",
@@ -429658,8 +429675,8 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353580/adfebf24ccb743334bb6d4e6b825e28b1bb74db5/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "disk-y",
@@ -429682,7 +429699,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5095340/61f2e49a9239e946c659e40d204f7920aab18a10/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Indie",
@@ -429690,7 +429706,8 @@
       ],
       "composersFrom": "steam",
       "company": "びぶ/viv",
-      "publisher": "びぶ/viv"
+      "publisher": "びぶ/viv",
+      "tracksN": 0
     },
     {
       "id": "priestess-s-delusions",
@@ -429713,14 +429730,14 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5223760/797a0193f7a7254e04ad7f1189e086b036db41be/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Indie"
       ],
       "composersFrom": "steam",
       "company": "Hrybochky studio",
-      "publisher": "Ternox"
+      "publisher": "Ternox",
+      "tracksN": 0
     },
     {
       "id": "phantom-blade-zero",
@@ -430300,7 +430317,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5155800/c3323cbaa7f45262b943fba5a4e6ff065c5ce2c6/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Comedy",
         "Business"
@@ -430312,7 +430328,8 @@
       ],
       "composersFrom": "steam",
       "company": "kohlgames",
-      "publisher": "Loerting Games"
+      "publisher": "Loerting Games",
+      "tracksN": 0
     },
     {
       "id": "vena",
@@ -430335,7 +430352,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4167990/2fe094d4c90004c1dde069632e7b9b028f3e3c54/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -430344,7 +430360,8 @@
       ],
       "composersFrom": "steam",
       "company": "loerting",
-      "publisher": "Loerting Games"
+      "publisher": "Loerting Games",
+      "tracksN": 0
     },
     {
       "id": "maldhalla",
@@ -430367,7 +430384,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5492540/446b42d1332e88cb2aa201b2de0effe435eedff7/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
@@ -430379,7 +430395,8 @@
       ],
       "composersFrom": "steam",
       "company": "eyejoker",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "ho-ho-ho-sokoban",
@@ -430449,7 +430466,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5326310/33cf6947ddb854491eabca4868318cfc6e432851/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Science fiction",
@@ -430463,7 +430479,8 @@
       ],
       "composersFrom": "steam",
       "company": "Orsoniks",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "film-drummer-boy",
@@ -430596,7 +430613,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5521750/555da1c3c343c153a2f6b18f1d1c63dc9306f378/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -430605,7 +430621,8 @@
       ],
       "composersFrom": "steam",
       "company": "Retromagine",
-      "publisher": "Retromagine"
+      "publisher": "Retromagine",
+      "tracksN": 0
     },
     {
       "id": "project-autumn",
@@ -430674,7 +430691,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5473480/a4b4a99d4a6cdcac57b67837953897fd9fec0dfb/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Drama",
         "Mystery",
@@ -430687,7 +430703,19 @@
       ],
       "composersFrom": "steam",
       "company": "Nova-box",
-      "publisher": "Nova-box"
+      "publisher": "Nova-box",
+      "tracksN": 81,
+      "moods": [
+        "mysterious",
+        "tender",
+        "intense"
+      ],
+      "moodsN": [
+        18,
+        13,
+        11
+      ],
+      "moodsV": 2
     },
     {
       "id": "along-the-edge",
@@ -430756,7 +430784,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5324470/035b3776568cd4e0d72eb4449aca2615f178df1a/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Role-playing (RPG)",
@@ -430765,7 +430792,8 @@
       ],
       "composersFrom": "steam",
       "company": "Bonobo Software",
-      "publisher": "Level Up Gaming"
+      "publisher": "Level Up Gaming",
+      "tracksN": 0
     },
     {
       "id": "potion-making-path-of-the-alchemist",
@@ -430788,7 +430816,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5419590/231d414f11cadcc81658e71438743d6ef7251e5d/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Fantasy"
       ],
@@ -430799,7 +430826,8 @@
       ],
       "composersFrom": "steam",
       "company": "Oduvan Games",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "celestay",
@@ -430825,14 +430853,14 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5432100/0927c79439ba2ec9464717af8b8a9058e40d150a/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Indie"
       ],
       "composersFrom": "steam",
       "company": "BUBBLE GUM LLC",
-      "publisher": "BUBBLE GUM LLC"
+      "publisher": "BUBBLE GUM LLC",
+      "tracksN": 0
     },
     {
       "id": "relocat",
@@ -430855,7 +430883,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5424730/6b549c2e26b45508b280309fe63dbc81dde3bd4d/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "themes": [
         "Comedy",
@@ -430866,7 +430893,8 @@
         "Indie"
       ],
       "company": "ahhTrevor",
-      "publisher": "ahhTrevor"
+      "publisher": "ahhTrevor",
+      "tracksN": 0
     },
     {
       "id": "7-days-to-think-about-it",
@@ -430936,7 +430964,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4549290/28fc7bbdc21d09a0f7a62f6d1c3edaf3c5b37d5a/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Fantasy"
       ],
@@ -430947,7 +430974,8 @@
       ],
       "composersFrom": "steam",
       "company": "Death Kumiai",
-      "publisher": "Death Kumiai"
+      "publisher": "Death Kumiai",
+      "tracksN": 0
     },
     {
       "id": "toddler-simulator",
@@ -430970,7 +430998,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5470350/9e783c0dd07ecf09e4df143f229d01ea9c5d390f/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -430978,7 +431005,8 @@
       ],
       "composersFrom": "steam",
       "company": "JoshCorp",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "1999tokoyo-building",
@@ -431046,10 +431074,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533230/f47a0c658293179fb023c917a40a1c0af1047ba9/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "Signal Boost Publishing",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "know-your-ánima",
@@ -431072,7 +431100,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5475640/95c90d0b78d5182297aa0101e4ef8160cda16cb8/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -431081,7 +431108,8 @@
       ],
       "composersFrom": "steam",
       "company": "Jadsa Games",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "voxotron",
@@ -431104,7 +431132,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5535900/7bffbfd4a36d27d32985c5a9422a6fcef60abbd3/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Racing",
@@ -431112,7 +431139,8 @@
       ],
       "composersFrom": "steam",
       "company": "Squeezed Hamster Games",
-      "publisher": "Squeezed Hamster Games"
+      "publisher": "Squeezed Hamster Games",
+      "tracksN": 0
     },
     {
       "id": "takeover-2-original-soundtrack-volume-1-francisco-cerda",
@@ -431362,7 +431390,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5518690/75b417ff42781c7b58f8a83c01b82c78a251c0c7/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Platform",
@@ -431371,7 +431398,8 @@
       ],
       "composersFrom": "steam",
       "company": "Scythé Games",
-      "publisher": "Scythé Games"
+      "publisher": "Scythé Games",
+      "tracksN": 0
     },
     {
       "id": "boltz",
@@ -431394,7 +431422,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5148580/806581c7ac769f0d73304966e6641b8ae79ecc24/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "themes": [],
       "genres": [
@@ -431402,7 +431429,8 @@
         "Indie"
       ],
       "company": "Mindlabor",
-      "publisher": "Mindlabor"
+      "publisher": "Mindlabor",
+      "tracksN": 0
     },
     {
       "id": "white-whisper",
@@ -431469,7 +431497,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460010/97a1f1a3b3c3b31ab46cc23026e23a3f056b4f48/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Stealth",
         "Comedy"
@@ -431481,7 +431508,8 @@
       ],
       "composersFrom": "steam",
       "company": "Lianes8 Studio",
-      "publisher": "Lianes8 Studio"
+      "publisher": "Lianes8 Studio",
+      "tracksN": 0
     },
     {
       "id": "billionth-soul",
@@ -431504,10 +431532,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4990720/9df26b197207cb8a3d6eb87c695a2c79dd1755b9/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "Gnomesoft",
-      "publisher": "Gnomesoft"
+      "publisher": "Gnomesoft",
+      "tracksN": 0
     },
     {
       "id": "primal-realms",
@@ -431530,10 +431558,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5402720/7f882769304de6a702a3eec40c25ba612a6aab53/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "[SG] Static Games",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "thronefall",
@@ -431554,7 +431582,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5418900/672aae7eef3c694a171876bca5b739a0f80029d6/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
@@ -431566,7 +431593,8 @@
         "Tactical"
       ],
       "company": "GrizzlyGames",
-      "publisher": "Mythwright"
+      "publisher": "Mythwright",
+      "tracksN": 0
     },
     {
       "id": "wall-world-strategy",
@@ -431589,7 +431617,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331150/c12a9668c61f9918b365c124717e2fa2f515d953/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Science fiction"
       ],
@@ -431599,7 +431626,8 @@
       ],
       "composersFrom": "steam",
       "company": "Alawar",
-      "publisher": "Alawar"
+      "publisher": "Alawar",
+      "tracksN": 0
     },
     {
       "id": "void-reaver",
@@ -431620,7 +431648,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5453130/3d02a899cda4444632e32c32cd8c9a0bd845e563/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Science fiction",
@@ -431632,7 +431659,19 @@
         "Hack and slash/Beat 'em up"
       ],
       "company": "Banana Blitz",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 10,
+      "moods": [
+        "intense",
+        "suspenseful",
+        "ominous"
+      ],
+      "moodsN": [
+        3,
+        2,
+        2
+      ],
+      "moodsV": 2
     },
     {
       "id": "pengpong",
@@ -431655,7 +431694,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5067440/a559e7074a2cd7381cc79d36f262d8026ec57b0f/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
@@ -431665,7 +431703,8 @@
       ],
       "composersFrom": "steam",
       "company": "SANDY FLOOR",
-      "publisher": "SANDY FLOOR"
+      "publisher": "SANDY FLOOR",
+      "tracksN": 0
     },
     {
       "id": "追命战士dreamingfighter",
@@ -431713,7 +431752,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5264230/b9cad614c5d716e6324e4ff67d2ebc9f84c41951/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Puzzle",
@@ -431721,7 +431759,8 @@
       ],
       "composersFrom": "steam",
       "company": "GongJun Lab",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "the-ramen-bar",
@@ -431744,7 +431783,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5494580/20ab0ac5a8953530b0a890a47f5f848f4a7fbc89/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Horror"
       ],
@@ -431754,7 +431792,8 @@
       ],
       "composersFrom": "steam",
       "company": "KM Studios",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "emotional-labor-laboratory",
@@ -431777,10 +431816,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5544130/746b6afc65f4a92bcbd8b08a5bd59d197a5a5761/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "astro stew",
-      "publisher": "astro stew"
+      "publisher": "astro stew",
+      "tracksN": 0
     },
     {
       "id": "battle-runes-of-metalaria",
@@ -431801,9 +431840,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5047160/f54aab88252492c455cd8f4dc13350cc3f6fa1c2/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "Voliware Inc",
-      "publisher": "Voliware Inc"
+      "publisher": "Voliware Inc",
+      "tracksN": 0
     },
     {
       "id": "dawn-aerowar",
@@ -431864,7 +431903,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5487210/a1a05d1f2b8121ee35b3697d41d277489fdf1a65/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Open world"
@@ -431876,7 +431914,8 @@
       ],
       "composersFrom": "steam",
       "company": "Roboto Games",
-      "publisher": "Roboto Games"
+      "publisher": "Roboto Games",
+      "tracksN": 0
     },
     {
       "id": "first-light",
@@ -432309,10 +432348,10 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5009030/ff44f72a852a6fc54a81093410939fd5ba38d7ad/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "composersFrom": "steam",
       "company": "Nitromite",
-      "publisher": "Nitromite"
+      "publisher": "Nitromite",
+      "tracksN": 0
     },
     {
       "id": "farm-feast",
@@ -432386,7 +432425,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5321720/47607c2b3b479657df7af2c7cdfcf2a622837abd/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Action",
         "Comedy"
@@ -432396,7 +432434,8 @@
       ],
       "composersFrom": "steam",
       "company": "SkyVu",
-      "publisher": "SkyVu"
+      "publisher": "SkyVu",
+      "tracksN": 0
     },
     {
       "id": "kris-the-last-good-summer",
@@ -432417,9 +432456,9 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5538690/d6b97949907eb50e5562af199e2784f70271eca0/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "company": "Sonamont",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "hope-in-the-city",
@@ -432442,7 +432481,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5442280/523c67f76d955be653c43c3affe67071b731f8d4/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Mystery"
       ],
@@ -432453,7 +432491,8 @@
       ],
       "composersFrom": "steam",
       "company": "Lofty Sky Entertainment Inc.",
-      "publisher": "Lofty Sky Entertainment Inc."
+      "publisher": "Lofty Sky Entertainment Inc.",
+      "tracksN": 0
     },
     {
       "id": "imperial-grace",
@@ -432476,7 +432515,6 @@
       "ytmAlbumUrl": null,
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5434150/f52ffac43ca353c536f0438cdb6ea8c73d9d4b74/capsule_231x87.jpg",
       "notable": true,
-      "tracksN": 0,
       "themes": [
         "Drama",
         "Romance"
@@ -432488,7 +432526,8 @@
       ],
       "composersFrom": "steam",
       "company": "Synstoria",
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "film-how-to-rob-a-bank",
@@ -448908,7 +448947,25 @@
         "Margate House Films",
         "Riverside Entertainment",
         "WW / SF Entertainment"
-      ]
+      ],
+      "albumArtists": [
+        "Those Who Ride With Giants"
+      ],
+      "ytmPlaylistId": "OLAK5uy_klo61IzDnVucjPFlI10asPDNTKH_BOFA8",
+      "scoresN": 24,
+      "tracksN": 24,
+      "playsTotal": 1114,
+      "moods": [
+        "tender",
+        "ominous",
+        "intense"
+      ],
+      "moodsN": [
+        6,
+        4,
+        4
+      ],
+      "moodsV": 2
     },
     {
       "id": "genshin-impact-islands-of-the-lost-and-forgotten",
@@ -448930,7 +448987,21 @@
       "ytmSearchUrl": "https://music.youtube.com/search?q=Genshin+Impact+-+Islands+of+the+Lost+and+Forgotten+%28Original+Game+Soundtrack%29",
       "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_7LsE0LPuCoo",
       "art": "https://yt3.googleusercontent.com/FPBKujcD6rZvX0v89KvwGr7ugDyffEByPMDO7L9BY2UDivHGcGgIvFcQnRuyxgCm3Pkte1edNx3ecDpwDg=w544-h544-l90-rj",
-      "notable": true
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_lIZdM2pq9c1fjP33qpiibhg2qg4i0J2B8",
+      "tracksN": 60,
+      "playsTotal": 21166000,
+      "moods": [
+        "eerie",
+        "sad",
+        "mysterious"
+      ],
+      "moodsN": [
+        15,
+        15,
+        13
+      ],
+      "moodsV": 2
     },
     {
       "id": "edge-of-memories",
@@ -448963,7 +449034,161 @@
       "themes": [
         "Action"
       ],
-      "publisher": "Nacon"
+      "publisher": "Nacon",
+      "ytmPlaylistId": "OLAK5uy_kUmob5XNi3mPXLHzpr0xnTTLtSJQ5sdSs",
+      "tracksN": 44,
+      "playsTotal": 24859,
+      "moods": [
+        "epic",
+        "intense",
+        "mysterious"
+      ],
+      "moodsN": [
+        11,
+        11,
+        9
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "icy-tower",
+      "title": "Icy Tower (Original Game Soundtrack)",
+      "medium": "game",
+      "game": "Icy Tower",
+      "composers": [
+        "Anders \"Neo\" Svensson"
+      ],
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5555380/Icy_Tower_Original_Game_Soundtrack/",
+          "seenAt": "2026-12-17T16:15:16Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Icy+Tower+%28Original+Game+Soundtrack%29",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_eDCtTOA1fVK",
+      "art": "https://yt3.googleusercontent.com/Yr7hwFUxJ4bKhwLuelCmpUqfDswM0yUoON0XL9EJn-Xk63h09umcd-dlZ2jKq2y4bK6EkuwHYq3R-zWJ=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_lPFtHN3585Mr2TQxxwD9R0HX9Rh3In3-A",
+      "tracksN": 5,
+      "playsTotal": 406,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Platform",
+        "Indie",
+        "Arcade"
+      ],
+      "company": "Anders Svensson",
+      "publisher": "Apskeppet",
+      "moods": [
+        "playful",
+        "joyful",
+        "sad"
+      ],
+      "moodsN": [
+        3,
+        2,
+        1
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "highschool-j",
+      "title": "Highschool J Soundtrack",
+      "medium": "game",
+      "game": "Highschool J",
+      "composers": [
+        "Murat Önder"
+      ],
+      "date": "2026-12-16",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5788410/Highschool_J_Soundtrack/",
+          "seenAt": "2026-12-17T16:15:16Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Highschool+J+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_tTY23r1i7GS",
+      "art": "https://yt3.googleusercontent.com/znz4o4M2rjPVJD4k4Bx8hJSruMkb_bvtbY3J1bwK9UdeBkUP0WffDOQv5lkJRecWjNcmS6kWmWbq-Q4=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_n9yXkXnD7KjYFBPuz846FBTkVideY_RhM",
+      "tracksN": 5,
+      "playsTotal": 438,
+      "themes": [
+        "Horror",
+        "Mystery",
+        "Romance"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Visual Novel"
+      ],
+      "company": "Umigame Studios",
+      "publisher": "",
+      "moods": [
+        "tender",
+        "ominous",
+        "sad"
+      ],
+      "moodsN": [
+        2,
+        2,
+        2
+      ],
+      "moodsV": 2
+    },
+    {
+      "id": "ship-miner",
+      "title": "Ship Miner Soundtrack",
+      "medium": "game",
+      "game": "Ship Miner",
+      "composers": [
+        "UNF0LD"
+      ],
+      "date": "2026-12-14",
+      "sources": [
+        {
+          "name": "steam",
+          "type": "catalog",
+          "url": "https://store.steampowered.com/app/5791090/Ship_Miner_Soundtrack/",
+          "seenAt": "2026-12-17T16:15:16Z"
+        }
+      ],
+      "ytmSearchUrl": "https://music.youtube.com/search?q=Ship+Miner+Soundtrack",
+      "ytmAlbumUrl": "https://music.youtube.com/browse/MPREb_3fRzBFE4YTb",
+      "art": "https://yt3.googleusercontent.com/zpNOpSH-Hb1rxxBMKZS9UndPaeKoZktkEgiPwCSDKzUuMuzl3FDKLECd2i-83W3iZEa7Ph6MWiy1RFT2=w544-h544-l90-rj",
+      "notable": true,
+      "ytmPlaylistId": "OLAK5uy_nKITqZZnBsIfuYkf1hByuEyhH_ojwnt0E",
+      "tracksN": 19,
+      "playsTotal": 39,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Indie"
+      ],
+      "company": "Pixel Core Games",
+      "publisher": "Pixel Core Games",
+      "moods": [
+        "mysterious",
+        "dreamy",
+        "hopeful"
+      ],
+      "moodsN": [
+        4,
+        3,
+        3
+      ],
+      "moodsV": 2
     }
   ]
 }
