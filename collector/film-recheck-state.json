@@ -106,7 +106,9 @@
     "Marcelo Uchoa Zarvos",
     "Marcelo U. Zarvos"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Marcelo Zarvos"
    ],
@@ -860,7 +862,9 @@
   },
   "1502759": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Olivier Marguerit"
    ],
@@ -1168,6 +1172,24 @@
     "vote_count": 7
    }
   },
+  "1559982": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Kurt Farquhar"
+   ],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1559982,
+    "original_title": "Give Me Some Sugah",
+    "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+    "release_date": "2026-12-16",
+    "title": "Give Me Some Sugah",
+    "vote_count": 10
+   }
+  },
   "1561726": {
    "aliases": [],
    "checked": [
@@ -1192,7 +1214,9 @@
   },
   "1561834": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1535,7 +1559,9 @@
   },
   "1613021": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3223,6 +3249,22 @@
     "vote_count": 5
    }
   },
+  "1831555": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99
+    ],
+    "id": 1831555,
+    "original_title": "A Deadly Affair: The Pamela Smart Story",
+    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "release_date": "2026-12-16",
+    "title": "A Deadly Affair: The Pamela Smart Story",
+    "vote_count": 6
+   }
+  },
   "1840180": {
    "aliases": [],
    "checked": [],
@@ -3478,16 +3520,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-19",
-   "deferred": 0,
-   "due": 1,
-   "found": 0,
-   "recorded": 2,
-   "searched": 1,
-   "searches": 1,
-   "tracked": 152
-  },
   {
    "date": "2026-11-20",
    "deferred": 0,
@@ -3777,6 +3809,16 @@
    "searched": 4,
    "searches": 7,
    "tracked": 175
+  },
+  {
+   "date": "2026-12-18",
+   "deferred": 0,
+   "due": 4,
+   "found": 0,
+   "recorded": 2,
+   "searched": 4,
+   "searches": 5,
+   "tracked": 177
   }
  ]
 }
