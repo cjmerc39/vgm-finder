@@ -284,7 +284,9 @@
   },
   "1299329": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Miles Ross"
    ],
@@ -558,6 +560,23 @@
     "release_date": "2026-12-10",
     "title": "The Debut",
     "vote_count": 5
+   }
+  },
+  "1417487": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     28,
+     18
+    ],
+    "id": 1417487,
+    "original_title": "\u091a\u094b\u0930 \u0928\u093f\u0915\u0932 \u0915\u0947 \u092d\u093e\u0917\u093e \u0968",
+    "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+    "release_date": "2026-12-16",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "vote_count": 9
    }
   },
   "1429602": {
@@ -2945,7 +2964,8 @@
   "1802674": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3521,16 +3541,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-20",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 3,
-   "searched": 3,
-   "searches": 4,
-   "tracked": 154
-  },
-  {
    "date": "2026-11-21",
    "deferred": 0,
    "due": 2,
@@ -3819,6 +3829,16 @@
    "searched": 4,
    "searches": 5,
    "tracked": 177
+  },
+  {
+   "date": "2026-12-19",
+   "deferred": 0,
+   "due": 2,
+   "found": 0,
+   "recorded": 1,
+   "searched": 2,
+   "searches": 2,
+   "tracked": 178
   }
  ]
 }
