@@ -129,7 +129,8 @@
   "1154730": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -820,7 +821,8 @@
   "1480856": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Sven Faulconer"
@@ -903,7 +905,8 @@
   "1504972": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Michel Petrossian"
@@ -1269,7 +1272,9 @@
   },
   "1568060": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1674,6 +1679,22 @@
     "release_date": "2026-11-12",
     "title": "Never Surrender",
     "vote_count": 10
+   }
+  },
+  "1619544": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1619544,
+    "original_title": "Felicidades",
+    "poster_path": "/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+    "release_date": "2026-12-18",
+    "title": "Crappy Birthday to You",
+    "vote_count": 12
    }
   },
   "1620662": {
@@ -3287,7 +3308,9 @@
   },
   "1840180": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3540,16 +3563,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-21",
-   "deferred": 0,
-   "due": 2,
-   "found": 0,
-   "recorded": 2,
-   "searched": 2,
-   "searches": 2,
-   "tracked": 156
-  },
   {
    "date": "2026-11-22",
    "deferred": 0,
@@ -3839,6 +3852,16 @@
    "searched": 2,
    "searches": 2,
    "tracked": 178
+  },
+  {
+   "date": "2026-12-20",
+   "deferred": 0,
+   "due": 5,
+   "found": 0,
+   "recorded": 1,
+   "searched": 5,
+   "searches": 7,
+   "tracked": 179
   }
  ]
 }
