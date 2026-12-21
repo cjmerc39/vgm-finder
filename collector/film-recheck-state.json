@@ -101,6 +101,23 @@
     "vote_count": 5
    }
   },
+  "1092934": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     10749
+    ],
+    "id": 1092934,
+    "original_title": "Il ministero dell\u2019amore",
+    "poster_path": "/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+    "release_date": "2026-12-18",
+    "title": "Ministry of Love",
+    "vote_count": 15
+   }
+  },
   "1131943": {
    "aliases": [
     "Marcelo Uchoa Zarvos",
@@ -560,6 +577,23 @@
     "poster_path": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
     "release_date": "2026-12-10",
     "title": "The Debut",
+    "vote_count": 5
+   }
+  },
+  "1393964": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     9648,
+     53
+    ],
+    "id": 1393964,
+    "original_title": "After the Silence",
+    "poster_path": "/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+    "release_date": "2026-12-18",
+    "title": "After the Silence",
     "vote_count": 5
    }
   },
@@ -1525,26 +1559,6 @@
     "vote_count": 5
    }
   },
-  "1607127": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     28,
-     53
-    ],
-    "id": 1607127,
-    "original_title": "One Last Shot",
-    "poster_path": "/niQ4NBh2jqAf1hDZP5m6ReWFAb7.jpg",
-    "release_date": "2026-09-22",
-    "title": "One Last Shot",
-    "vote_count": 13
-   }
-  },
   "1610703": {
    "aliases": [],
    "checked": [
@@ -2089,6 +2103,24 @@
     "vote_count": 5
    }
   },
+  "1692422": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     18,
+     53,
+     9648
+    ],
+    "id": 1692422,
+    "original_title": "Rain Catcher",
+    "poster_path": "/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+    "release_date": "2026-12-18",
+    "title": "Rain Catcher",
+    "vote_count": 5
+   }
+  },
   "1704895": {
    "aliases": [],
    "checked": [
@@ -2562,6 +2594,24 @@
     "vote_count": 5
    }
   },
+  "1773035": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35,
+     10749,
+     10770
+    ],
+    "id": 1773035,
+    "original_title": "Snow Globe Town",
+    "poster_path": "/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
+    "release_date": "2026-12-12",
+    "title": "Snow Globe Town",
+    "vote_count": 6
+   }
+  },
   "1773329": {
    "aliases": [],
    "checked": [],
@@ -2581,7 +2631,9 @@
   },
   "1773330": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2690,6 +2742,22 @@
     "poster_path": "/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
     "release_date": "2026-10-23",
     "title": "Surviving Hurricane Otis",
+    "vote_count": 5
+   }
+  },
+  "1780021": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1780021,
+    "original_title": "Another Disaster Holiday",
+    "poster_path": "/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
+    "release_date": "2026-12-11",
+    "title": "Another Disaster Holiday",
     "vote_count": 5
    }
   },
@@ -2853,7 +2921,8 @@
   "1796707": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3021,7 +3090,9 @@
   },
   "1810498": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3431,6 +3502,22 @@
     "vote_count": 5
    }
   },
+  "1882756": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     99
+    ],
+    "id": 1882756,
+    "original_title": "'Around the Room' with the cast of Avengers: Doomsday",
+    "poster_path": "/y6HCg7cqEQZdsPCHnym0PGxOCDE.jpg",
+    "release_date": "2026-12-16",
+    "title": "'Around the Room' with the cast of Avengers: Doomsday",
+    "vote_count": 5
+   }
+  },
   "656908": {
    "aliases": [
     "\u0425\u0430\u043d\u0441 \u0426\u0438\u043c\u043c\u0435\u0440",
@@ -3563,16 +3650,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-22",
-   "deferred": 0,
-   "due": 8,
-   "found": 1,
-   "recorded": 3,
-   "searched": 8,
-   "searches": 14,
-   "tracked": 157
-  },
   {
    "date": "2026-11-23",
    "deferred": 0,
@@ -3862,6 +3939,16 @@
    "searched": 5,
    "searches": 7,
    "tracked": 179
+  },
+  {
+   "date": "2026-12-21",
+   "deferred": 0,
+   "due": 4,
+   "found": 0,
+   "recorded": 6,
+   "searched": 4,
+   "searches": 4,
+   "tracked": 184
   }
  ]
 }
