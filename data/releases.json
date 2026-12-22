@@ -446810,7 +446810,13 @@
         3,
         3
       ],
-      "moodsV": 2
+      "moodsV": 2,
+      "themes": [],
+      "genres": [
+        "Simulator",
+        "Adventure",
+        "Visual Novel"
+      ]
     },
     {
       "id": "slickwave",
@@ -447793,7 +447799,11 @@
       "composersFrom": "steam",
       "company": "森の民やむぅ",
       "publisher": "TriTreeGames",
-      "tracksN": 0
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Shooter"
+      ]
     },
     {
       "id": "no-entry",
@@ -448150,7 +448160,11 @@
       "composersFrom": "steam",
       "company": "Crump",
       "publisher": "Crump",
-      "tracksN": 0
+      "tracksN": 0,
+      "themes": [],
+      "genres": [
+        "Simulator"
+      ]
     },
     {
       "id": "cleanup-wizard",
@@ -448532,7 +448546,13 @@
       "company": "Fail Round Games",
       "publisher": "Fail Round Games",
       "composersFrom": "steam",
-      "tracksN": 0
+      "tracksN": 0,
+      "themes": [
+        "Action"
+      ],
+      "genres": [
+        "Indie"
+      ]
     },
     {
       "id": "project-deepweb-eternal-nightmare",

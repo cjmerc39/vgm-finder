@@ -42,7 +42,9 @@
   },
   "1084728": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Romain Trouillet"
    ],
@@ -460,7 +462,8 @@
     "Jeffrey D. Morrow"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Jeff Morrow"
@@ -475,31 +478,6 @@
     "poster_path": "/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
     "release_date": "2026-10-23",
     "title": "Love Language",
-    "vote_count": 5
-   }
-  },
-  "1376856": {
-   "aliases": [
-    "Ani"
-   ],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Anirudh Ravichander"
-   ],
-   "entry": {
-    "genre_ids": [
-     28,
-     53,
-     18
-    ],
-    "id": 1376856,
-    "original_title": "\u0c26\u0c3f \u0c2a\u0c4d\u0c2f\u0c3e\u0c30\u0c21\u0c48\u0c38\u0c4d",
-    "poster_path": "/9k5F5Lk2bUP7ODifk1KP5Vw8yGm.jpg",
-    "release_date": "2026-09-23",
-    "title": "The Paradise",
     "vote_count": 5
    }
   },
@@ -742,7 +720,8 @@
   "1453407": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Sanjoy Chowdhury"
@@ -956,25 +935,6 @@
     "release_date": "2026-10-21",
     "title": "A Woman Today",
     "vote_count": 5
-   }
-  },
-  "1507877": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1507877,
-    "original_title": "Garance",
-    "poster_path": "/uVEkYwPFNQUjdPMibPOGHR0fVcV.jpg",
-    "release_date": "2026-09-23",
-    "title": "Another Day",
-    "vote_count": 6
    }
   },
   "1511829": {
@@ -1360,27 +1320,6 @@
     "vote_count": 5
    }
   },
-  "1571687": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     35,
-     36,
-     10752
-    ],
-    "id": 1571687,
-    "original_title": "Justin le Juste",
-    "poster_path": "/cqBdLH05sEjtNKEet4LqJt4iEEC.jpg",
-    "release_date": "2026-09-23",
-    "title": "Justin the Just",
-    "vote_count": 5
-   }
-  },
   "1571766": {
    "aliases": [],
    "checked": [
@@ -1485,7 +1424,9 @@
   },
   "1599184": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2087,7 +2028,8 @@
   "1689329": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2614,7 +2556,9 @@
   },
   "1773329": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2730,7 +2674,8 @@
   "1780005": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3126,6 +3071,24 @@
     "vote_count": 11
    }
   },
+  "1812061": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     80,
+     18,
+     53
+    ],
+    "id": 1812061,
+    "original_title": "True to the Game: Quadir's Redemption",
+    "poster_path": "/fKJcYjSWRZUgPhkgO5Tx5qwKJr2.jpg",
+    "release_date": "2026-12-15",
+    "title": "True to the Game: Quadir's Redemption",
+    "vote_count": 6
+   }
+  },
   "1813355": {
    "aliases": [],
    "checked": [
@@ -3256,6 +3219,22 @@
     "release_date": "2026-11-10",
     "title": "Janelle James: How Romantic",
     "vote_count": 5
+   }
+  },
+  "1822888": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     18
+    ],
+    "id": 1822888,
+    "original_title": "The Chosen: The Three Kings",
+    "poster_path": "/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
+    "release_date": "2026-12-14",
+    "title": "The Chosen: The Three Kings",
+    "vote_count": 6
    }
   },
   "1823907": {
@@ -3651,16 +3630,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-23",
-   "deferred": 0,
-   "due": 2,
-   "found": 0,
-   "recorded": 3,
-   "searched": 2,
-   "searches": 2,
-   "tracked": 160
-  },
-  {
    "date": "2026-11-24",
    "deferred": 0,
    "due": 3,
@@ -3949,6 +3918,16 @@
    "searched": 4,
    "searches": 4,
    "tracked": 184
+  },
+  {
+   "date": "2026-12-22",
+   "deferred": 0,
+   "due": 10,
+   "found": 0,
+   "recorded": 2,
+   "searched": 10,
+   "searches": 18,
+   "tracked": 183
   }
  ]
 }
