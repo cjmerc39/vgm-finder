@@ -1521,7 +1521,9 @@
   },
   "1611767": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2178,7 +2180,9 @@
   },
   "1729904": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2282,28 +2286,6 @@
     "vote_count": 10
    }
   },
-  "1750432": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     16,
-     12,
-     14,
-     10751
-    ],
-    "id": 1750432,
-    "original_title": "Spidey and the Avengers: Halloween Team-Up!",
-    "poster_path": "/hPucpn2pmszkcqRVHmrlUYK0PtG.jpg",
-    "release_date": "2026-09-24",
-    "title": "Spidey and the Avengers: Halloween Team-Up!",
-    "vote_count": 5
-   }
-  },
   "1755291": {
    "aliases": [],
    "checked": [
@@ -2398,25 +2380,6 @@
     "poster_path": "/3HqZ26kFQnyJKVgtzu8MnrzKBLX.jpg",
     "release_date": "2026-10-28",
     "title": "Papa o\u00f9 t'es ?",
-    "vote_count": 5
-   }
-  },
-  "1760114": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1760114,
-    "original_title": "Lovebox",
-    "poster_path": "/abTKQ1z8637jfRKox8qrFOigK0g.jpg",
-    "release_date": "2026-09-24",
-    "title": "Lovebox",
     "vote_count": 5
    }
   },
@@ -2552,6 +2515,23 @@
     "release_date": "2026-12-12",
     "title": "Snow Globe Town",
     "vote_count": 6
+   }
+  },
+  "1773275": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749,
+     10770
+    ],
+    "id": 1773275,
+    "original_title": "Noelle Nomads",
+    "poster_path": "/v4fqMKihifRi2u428Thqotjjbj3.jpg",
+    "release_date": "2026-12-13",
+    "title": "Noelle Nomads",
+    "vote_count": 5
    }
   },
   "1773329": {
@@ -3326,7 +3306,9 @@
   },
   "1829270": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3630,16 +3612,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-24",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 2,
-   "searched": 3,
-   "searches": 3,
-   "tracked": 162
-  },
-  {
    "date": "2026-11-25",
    "deferred": 0,
    "due": 1,
@@ -3928,6 +3900,16 @@
    "searched": 10,
    "searches": 18,
    "tracked": 183
+  },
+  {
+   "date": "2026-12-23",
+   "deferred": 0,
+   "due": 5,
+   "found": 0,
+   "recorded": 1,
+   "searched": 5,
+   "searches": 6,
+   "tracked": 182
   }
  ]
 }
