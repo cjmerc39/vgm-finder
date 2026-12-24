@@ -145,6 +145,33 @@
     "vote_count": 19
    }
   },
+  "1145110": {
+   "aliases": [
+    "Sachin\u2013Jigar",
+    "Sachin \u2013 Jigar",
+    "Sachin Jigar",
+    "Sachin\u2013Jigar",
+    "Sachin \u2013 Jigar",
+    "Sachin Jigar"
+   ],
+   "checked": [],
+   "composers": [
+    "Sachin Sanghvi",
+    "Jigar Saraiya"
+   ],
+   "entry": {
+    "genre_ids": [
+     28,
+     53
+    ],
+    "id": 1145110,
+    "original_title": "\u0915\u093f\u0902\u0917",
+    "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+    "release_date": "2026-12-23",
+    "title": "King",
+    "vote_count": 6
+   }
+  },
   "1154730": {
    "aliases": [],
    "checked": [
@@ -749,7 +776,9 @@
     "\u30a2\u30c6\u30a3\u30ab\u30b9\u30fb\u30ed\u30b9",
     "Nine Inch Noize"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Trent Reznor",
     "Atticus Ross"
@@ -1320,25 +1349,6 @@
     "vote_count": 5
    }
   },
-  "1571766": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     27
-    ],
-    "id": 1571766,
-    "original_title": "Kraken",
-    "poster_path": "/hlNRCWGoFFvmRZERUgNUbntO5EU.jpg",
-    "release_date": "2026-09-25",
-    "title": "Kraken",
-    "vote_count": 5
-   }
-  },
   "1571955": {
    "aliases": [
     "Frederico Jusid",
@@ -1465,7 +1475,9 @@
   },
   "1599329": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1554,29 +1566,6 @@
     "release_date": "2026-11-18",
     "title": "Camembert",
     "vote_count": 17
-   }
-  },
-  "1613037": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Pressure Cooker"
-   ],
-   "entry": {
-    "genre_ids": [
-     27,
-     35,
-     53
-    ],
-    "id": 1613037,
-    "original_title": "Buzzkill",
-    "poster_path": "/uLftvCgy9WFGRnrGbMer7i61Zkn.jpg",
-    "release_date": "2026-09-25",
-    "title": "Buzzkill",
-    "vote_count": 5
    }
   },
   "1615596": {
@@ -2286,25 +2275,6 @@
     "vote_count": 10
    }
   },
-  "1755291": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1755291,
-    "original_title": "NAZA",
-    "poster_path": "/uLsG2CW8oHnmXWdtPyruSegI8rF.jpg",
-    "release_date": "2026-09-25",
-    "title": "NAZA",
-    "vote_count": 6
-   }
-  },
   "1756307": {
    "aliases": [],
    "checked": [
@@ -2426,7 +2396,9 @@
   },
   "1764131": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2999,7 +2971,9 @@
   },
   "1802703": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3240,7 +3214,9 @@
   },
   "1824177": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3612,16 +3588,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-25",
-   "deferred": 0,
-   "due": 1,
-   "found": 0,
-   "recorded": 2,
-   "searched": 1,
-   "searches": 1,
-   "tracked": 164
-  },
-  {
    "date": "2026-11-26",
    "deferred": 0,
    "due": 1,
@@ -3910,6 +3876,16 @@
    "searched": 5,
    "searches": 6,
    "tracked": 182
+  },
+  {
+   "date": "2026-12-24",
+   "deferred": 0,
+   "due": 8,
+   "found": 0,
+   "recorded": 1,
+   "searched": 8,
+   "searches": 8,
+   "tracked": 180
   }
  ]
 }
