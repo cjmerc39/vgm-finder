@@ -669,7 +669,8 @@
     "The D\u00f8"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Dan Levy"
@@ -711,7 +712,8 @@
   "1437925": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "La\u00ebtitia Pansanel-Garric"
@@ -809,7 +811,8 @@
     "ROB"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Robin Coudert"
@@ -832,7 +835,9 @@
     "\u041c\u0430\u0440\u043a\u043e \u0411\u0435\u043b\u0442\u0440\u0430\u043c\u0438",
     "Marco Edward Beltrami"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Marco Beltrami"
    ],
@@ -1202,7 +1207,8 @@
   "1544163": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Guillaume Humery",
@@ -2387,7 +2393,8 @@
     "MiM"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Emilien Bernaux"
@@ -2422,6 +2429,43 @@
     "poster_path": "/suSGUJNCgdVVjCXcJBDtjKxWTlg.jpg",
     "release_date": "2026-10-31",
     "title": "Barbie in the Nutcracker",
+    "vote_count": 5
+   }
+  },
+  "1760714": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     35
+    ],
+    "id": 1760714,
+    "original_title": "Os Crentes",
+    "poster_path": "/9ju3rSTWVlZFmRkTzsAjY2oJ4JC.jpg",
+    "release_date": "2026-12-16",
+    "title": "The Faithful Gathering",
+    "vote_count": 5
+   }
+  },
+  "1760892": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Roland Bingaman"
+   ],
+   "entry": {
+    "genre_ids": [
+     16,
+     12,
+     10752,
+     36
+    ],
+    "id": 1760892,
+    "original_title": "Knight and the Snail",
+    "poster_path": "/qINLWAtMa4LkLNigDOttKbDstq.jpg",
+    "release_date": "2026-12-15",
+    "title": "Knight and the Snail",
     "vote_count": 5
    }
   },
@@ -2537,6 +2581,22 @@
     "poster_path": "/fpAE3b9ec4USGyT7oKRFV0whZpP.jpg",
     "release_date": "2026-12-12",
     "title": "Snow Globe Town",
+    "vote_count": 6
+   }
+  },
+  "1773265": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749
+    ],
+    "id": 1773265,
+    "original_title": "Save the Date for Christmas",
+    "poster_path": "/u0umSuAH4a94lcpWaXdmJHZK8yZ.jpg",
+    "release_date": "2026-12-20",
+    "title": "Save the Date for Christmas",
     "vote_count": 6
    }
   },
@@ -3158,7 +3218,9 @@
   },
   "1817736": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Darren Hendley"
    ],
@@ -3304,7 +3366,9 @@
   },
   "1824693": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3407,7 +3471,9 @@
   },
   "1841173": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3642,16 +3708,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-28",
-   "deferred": 0,
-   "due": 11,
-   "found": 0,
-   "recorded": 4,
-   "searched": 11,
-   "searches": 13,
-   "tracked": 167
-  },
   {
    "date": "2026-11-29",
    "deferred": 0,
@@ -3941,6 +3997,16 @@
    "searched": 6,
    "searches": 6,
    "tracked": 182
+  },
+  {
+   "date": "2026-12-27",
+   "deferred": 0,
+   "due": 9,
+   "found": 0,
+   "recorded": 3,
+   "searched": 9,
+   "searches": 14,
+   "tracked": 185
   }
  ]
 }
