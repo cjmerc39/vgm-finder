@@ -313,7 +313,8 @@
   "1294189": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1186,7 +1187,8 @@
     "Andrea Oliviero Laszlo De Simone Sacc\u00e0"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Andrea Laszlo De Simone"
@@ -1468,7 +1470,9 @@
   },
   "1594516": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -1897,28 +1901,6 @@
     "vote_count": 5
    }
   },
-  "1646945": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Chanell Crichlow",
-    "Michael Tuller"
-   ],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1646945,
-    "original_title": "The Swan: Behind the Mirror",
-    "poster_path": "/hCALD2uCetzUjj40k8TUMnsA397.jpg",
-    "release_date": "2026-09-29",
-    "title": "The Swan: Behind the Mirror",
-    "vote_count": 5
-   }
-  },
   "1649403": {
    "aliases": [
     "Georgios Kyriacos Panayiotou",
@@ -1966,7 +1948,8 @@
   "1657630": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Camilo Sanabria"
@@ -2055,7 +2038,8 @@
   "1678120": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2127,7 +2111,8 @@
   "1704895": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2283,7 +2268,9 @@
   },
   "1741419": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2505,28 +2492,6 @@
     "release_date": "2026-11-24",
     "title": "The Buffalo Miracle",
     "vote_count": 5
-   }
-  },
-  "1767073": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     27,
-     878,
-     14,
-     18
-    ],
-    "id": 1767073,
-    "original_title": "The Nice Ones",
-    "poster_path": "/akMSRVUZRBZlR9nzbEhRPoQ4xSu.jpg",
-    "release_date": "2026-09-29",
-    "title": "The Nice Ones",
-    "vote_count": 7
    }
   },
   "1771323": {
@@ -3122,7 +3087,8 @@
   "1810511": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -3666,7 +3632,8 @@
   "939541": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "\u00c9moi"
@@ -3708,16 +3675,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-11-29",
-   "deferred": 0,
-   "due": 9,
-   "found": 0,
-   "recorded": 0,
-   "searched": 9,
-   "searches": 12,
-   "tracked": 166
-  },
   {
    "date": "2026-11-30",
    "deferred": 0,
@@ -4007,6 +3964,16 @@
    "searched": 9,
    "searches": 14,
    "tracked": 185
+  },
+  {
+   "date": "2026-12-28",
+   "deferred": 0,
+   "due": 11,
+   "found": 0,
+   "recorded": 0,
+   "searched": 11,
+   "searches": 13,
+   "tracked": 183
   }
  ]
 }
