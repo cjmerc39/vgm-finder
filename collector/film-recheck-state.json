@@ -406,27 +406,6 @@
     "vote_count": 5
    }
   },
-  "1318864": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     36,
-     35,
-     18
-    ],
-    "id": 1318864,
-    "original_title": "Notre salut",
-    "poster_path": "/tFzSSetNzvdaxms6RLfr2pyu9sM.jpg",
-    "release_date": "2026-09-30",
-    "title": "A Man of His Time",
-    "vote_count": 6
-   }
-  },
   "1320039": {
    "aliases": [
     "TT",
@@ -528,28 +507,6 @@
     "release_date": "2026-12-04",
     "title": "The Gallerist",
     "vote_count": 12
-   }
-  },
-  "1388805": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Alec Puro"
-   ],
-   "entry": {
-    "genre_ids": [
-     10402,
-     99
-    ],
-    "id": 1388805,
-    "original_title": "LINKIN PARK: UNSHATTER",
-    "poster_path": "/kHNrz7DBVPrtyMhJxmBm2poS2l9.jpg",
-    "release_date": "2026-09-30",
-    "title": "LINKIN PARK: UNSHATTER",
-    "vote_count": 6
    }
   },
   "1389765": {
@@ -688,26 +645,6 @@
     "release_date": "2026-10-28",
     "title": "The Phantom of the Opera",
     "vote_count": 5
-   }
-  },
-  "1437195": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     27,
-     35
-    ],
-    "id": 1437195,
-    "original_title": "Livestream from Hell",
-    "poster_path": "/2bKGy1SoXZEUa69HRSy51rVM5KF.jpg",
-    "release_date": "2026-09-30",
-    "title": "Livestream from Hell",
-    "vote_count": 10
    }
   },
   "1437925": {
@@ -1019,27 +956,6 @@
     "vote_count": 6
    }
   },
-  "1514891": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "FAUX AMIS"
-   ],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1514891,
-    "original_title": "M\u00e9moire de fille",
-    "poster_path": "/eRpP2kcfhvjZPR8dnaUKQE563Dm.jpg",
-    "release_date": "2026-09-30",
-    "title": "A Girl\u2019s Story",
-    "vote_count": 6
-   }
-  },
   "1515392": {
    "aliases": [
     "Pinar Ozlem Toprak"
@@ -1146,7 +1062,8 @@
   "1532997": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -1387,7 +1304,8 @@
     " Juan Federico Jusid"
    ],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Federico Jusid",
@@ -1648,7 +1566,9 @@
   },
   "1616675": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2322,7 +2242,8 @@
   "1756307": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2353,25 +2274,6 @@
     "poster_path": "/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
     "release_date": "2026-11-12",
     "title": "The Christmas Switch",
-    "vote_count": 5
-   }
-  },
-  "1758536": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     99
-    ],
-    "id": 1758536,
-    "original_title": "The Widower: 'Til Death Do Us Part",
-    "poster_path": "/8MmN3JmgscGiAP3bUlrc2rLsGDq.jpg",
-    "release_date": "2026-09-30",
-    "title": "The Widower: 'Til Death Do Us Part",
     "vote_count": 5
    }
   },
@@ -3676,16 +3578,6 @@
  },
  "runs": [
   {
-   "date": "2026-11-30",
-   "deferred": 0,
-   "due": 9,
-   "found": 0,
-   "recorded": 7,
-   "searched": 9,
-   "searches": 13,
-   "tracked": 170
-  },
-  {
    "date": "2026-12-02",
    "deferred": 0,
    "due": 13,
@@ -3974,6 +3866,16 @@
    "searched": 11,
    "searches": 13,
    "tracked": 183
+  },
+  {
+   "date": "2026-12-29",
+   "deferred": 0,
+   "due": 9,
+   "found": 0,
+   "recorded": 0,
+   "searched": 9,
+   "searches": 12,
+   "tracked": 178
   }
  ]
 }
