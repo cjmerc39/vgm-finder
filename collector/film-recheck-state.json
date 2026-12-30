@@ -1425,28 +1425,6 @@
     "vote_count": 6
    }
   },
-  "1599191": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     16,
-     28,
-     12,
-     14
-    ],
-    "id": 1599191,
-    "original_title": "\u4ed9\u9006\u5267\u573a\u7248\uff1a\u5f11\u4ed9\u4e4b\u6218",
-    "poster_path": "/cpgLuRAT8SW7YiZaBYUGZ43GiLL.jpg",
-    "release_date": "2026-10-01",
-    "title": "Renegade Immortal: Battle of the Immortal Slayer",
-    "vote_count": 6
-   }
-  },
   "1599329": {
    "aliases": [],
    "checked": [
@@ -1758,26 +1736,6 @@
     "release_date": "2026-11-04",
     "title": "Overacting",
     "vote_count": 5
-   }
-  },
-  "1632103": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18,
-     53
-    ],
-    "id": 1632103,
-    "original_title": "La citt\u00e0 dei vivi",
-    "poster_path": "/kKu3wGJCAvRZKNEnJEEB5DctYnh.jpg",
-    "release_date": "2026-10-01",
-    "title": "The City of the Living",
-    "vote_count": 6
    }
   },
   "1639616": {
@@ -2167,25 +2125,6 @@
     "vote_count": 6
    }
   },
-  "1736490": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1736490,
-    "original_title": "\u06a9\u0645\u06cc \u0646\u0648\u0631",
-    "poster_path": "/8kb96ECYdM6u02BuVDMNJxMY2sK.jpg",
-    "release_date": "2026-10-01",
-    "title": "A Bit of Light",
-    "vote_count": 5
-   }
-  },
   "1741419": {
    "aliases": [],
    "checked": [
@@ -2303,7 +2242,8 @@
   "1760311": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2356,26 +2296,6 @@
     "release_date": "2026-12-15",
     "title": "Knight and the Snail",
     "vote_count": 5
-   }
-  },
-  "1763619": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     35,
-     18
-    ],
-    "id": 1763619,
-    "original_title": "\u0627\u0644\u0645\u0647\u0627\u064a\u0637\u064a\u0629",
-    "poster_path": "/zXrxCpD6UR96mk3umb93ub3RmSs.jpg",
-    "release_date": "2026-10-01",
-    "title": "Crazy Rich, Incredibly Broke",
-    "vote_count": 6
    }
   },
   "1764131": {
@@ -3027,7 +2947,8 @@
   "1813355": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Benjamin Wallfisch"
@@ -3252,7 +3173,9 @@
   },
   "1827764": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3578,16 +3501,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-02",
-   "deferred": 0,
-   "due": 13,
-   "found": 0,
-   "recorded": 2,
-   "searched": 13,
-   "searches": 19,
-   "tracked": 163
-  },
-  {
    "date": "2026-12-03",
    "deferred": 0,
    "due": 3,
@@ -3876,6 +3789,16 @@
    "searched": 9,
    "searches": 12,
    "tracked": 178
+  },
+  {
+   "date": "2026-12-30",
+   "deferred": 0,
+   "due": 7,
+   "found": 0,
+   "recorded": 0,
+   "searched": 7,
+   "searches": 11,
+   "tracked": 174
   }
  ]
 }
