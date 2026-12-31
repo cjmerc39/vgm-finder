@@ -406,32 +406,6 @@
     "vote_count": 5
    }
   },
-  "1320039": {
-   "aliases": [
-    "TT",
-    "Warpaint"
-   ],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [
-    "Theresa Wayman"
-   ],
-   "entry": {
-    "genre_ids": [
-     35,
-     53,
-     80
-    ],
-    "id": 1320039,
-    "original_title": "Stranglehold",
-    "poster_path": "/eTWcOmwSqC8Xr5o5VKFj7BFHKSI.jpg",
-    "release_date": "2026-10-02",
-    "title": "Stranglehold",
-    "vote_count": 5
-   }
-  },
   "1329664": {
    "aliases": [],
    "checked": [
@@ -1021,25 +995,6 @@
     "vote_count": 5
    }
   },
-  "1528830": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     18
-    ],
-    "id": 1528830,
-    "original_title": "Extra Geography",
-    "poster_path": "/yhHRpLhtaFXGYMsE5LuaRvZYs77.jpg",
-    "release_date": "2026-10-02",
-    "title": "Extra Geography",
-    "vote_count": 5
-   }
-  },
   "1532610": {
    "aliases": [],
    "checked": [],
@@ -1462,25 +1417,6 @@
     "release_date": "2026-12-05",
     "title": "A Grand Biltmore Christmas",
     "vote_count": 5
-   }
-  },
-  "1610703": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     27
-    ],
-    "id": 1610703,
-    "original_title": "Infirmary",
-    "poster_path": "/bHiAp8WWHgfUrJmRnoiw4URYGcq.jpg",
-    "release_date": "2026-10-02",
-    "title": "Infirmary",
-    "vote_count": 6
    }
   },
   "1611767": {
@@ -2501,28 +2437,6 @@
     "vote_count": 5
    }
   },
-  "1777750": {
-   "aliases": [],
-   "checked": [
-    30,
-    60
-   ],
-   "composers": [],
-   "entry": {
-    "genre_ids": [
-     16,
-     28,
-     9648,
-     80
-    ],
-    "id": 1777750,
-    "original_title": "\u540d\u63a2\u5075\u30b3\u30ca\u30f3 30\u53f7\u6bba\u4eba\u4e8b\u4ef6",
-    "poster_path": "/pT9RIHf4K9OyOB3eqYj97E5h0YA.jpg",
-    "release_date": "2026-10-02",
-    "title": "Detective Conan: The Counterfeit Case of Ultra 30",
-    "vote_count": 6
-   }
-  },
   "1780005": {
    "aliases": [],
    "checked": [
@@ -3501,16 +3415,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-03",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 4,
-   "searched": 3,
-   "searches": 3,
-   "tracked": 165
-  },
-  {
    "date": "2026-12-04",
    "deferred": 0,
    "due": 8,
@@ -3799,6 +3703,16 @@
    "searched": 7,
    "searches": 11,
    "tracked": 174
+  },
+  {
+   "date": "2026-12-31",
+   "deferred": 0,
+   "due": 4,
+   "found": 0,
+   "recorded": 0,
+   "searched": 4,
+   "searches": 5,
+   "tracked": 170
   }
  ]
 }
