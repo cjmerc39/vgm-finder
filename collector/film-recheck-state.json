@@ -66,7 +66,9 @@
   },
   "1084814": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Paul Sabin"
    ],
@@ -86,7 +88,9 @@
    "aliases": [
     "Chassol"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Christophe Chassol"
    ],
@@ -767,7 +771,9 @@
   },
   "1480672": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Benjamin Esdraffo"
    ],
@@ -1219,7 +1225,9 @@
   },
   "1568223": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2323,6 +2331,24 @@
     "vote_count": 6
    }
   },
+  "1773266": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10749,
+     10770,
+     35
+    ],
+    "id": 1773266,
+    "original_title": "Barking All the Way",
+    "poster_path": "/kPXPyz0SR419i4z7ow22PcPrxPp.jpg",
+    "release_date": "2026-12-19",
+    "title": "Barking All the Way",
+    "vote_count": 5
+   }
+  },
   "1773275": {
    "aliases": [],
    "checked": [],
@@ -2672,7 +2698,8 @@
   "1796880": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [],
    "entry": {
@@ -2798,6 +2825,25 @@
     "poster_path": "/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
     "release_date": "2026-11-24",
     "title": "Rob Lowe: The Outsider",
+    "vote_count": 5
+   }
+  },
+  "1804333": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Juraj Dobrakov"
+   ],
+   "entry": {
+    "genre_ids": [
+     10751,
+     14
+    ],
+    "id": 1804333,
+    "original_title": "Krakono\u0161 a b\u00e1sn\u00edk",
+    "poster_path": "/A6xCpxSMRZ8IHmq5geOertePWkS.jpg",
+    "release_date": "2026-12-24",
+    "title": "Krakono\u0161 a b\u00e1sn\u00edk",
     "vote_count": 5
    }
   },
@@ -3415,16 +3461,6 @@
  },
  "runs": [
   {
-   "date": "2026-12-04",
-   "deferred": 0,
-   "due": 8,
-   "found": 0,
-   "recorded": 4,
-   "searched": 8,
-   "searches": 11,
-   "tracked": 166
-  },
-  {
    "date": "2026-12-05",
    "deferred": 0,
    "due": 3,
@@ -3713,6 +3749,16 @@
    "searched": 4,
    "searches": 5,
    "tracked": 170
+  },
+  {
+   "date": "2027-01-01",
+   "deferred": 0,
+   "due": 5,
+   "found": 0,
+   "recorded": 2,
+   "searched": 5,
+   "searches": 7,
+   "tracked": 172
   }
  ]
 }
