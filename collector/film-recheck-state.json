@@ -238,7 +238,9 @@
    "aliases": [
     "Roger Goula Sarda"
    ],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Roger Goula"
    ],
@@ -357,7 +359,9 @@
   },
   "1301248": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -852,7 +856,9 @@
   },
   "1499546": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Alberto Iglesias"
    ],
@@ -1641,7 +1647,9 @@
   },
   "1629109": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2051,7 +2059,9 @@
   },
   "1732866": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [
     "Andhika Triyadi"
    ],
@@ -2577,7 +2587,8 @@
   "1792170": {
    "aliases": [],
    "checked": [
-    30
+    30,
+    60
    ],
    "composers": [
     "Aldo Shllaku"
@@ -2773,7 +2784,9 @@
   },
   "1801852": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -2991,7 +3004,9 @@
   },
   "1818957": {
    "aliases": [],
-   "checked": [],
+   "checked": [
+    30
+   ],
    "composers": [],
    "entry": {
     "genre_ids": [
@@ -3128,6 +3143,24 @@
     "poster_path": "/ahQKkfWgg4mJv9hIZIdC4cXObSA.jpg",
     "release_date": "2026-11-27",
     "title": "Bobby Lee: Finally",
+    "vote_count": 5
+   }
+  },
+  "1827575": {
+   "aliases": [],
+   "checked": [],
+   "composers": [
+    "Darren Morze"
+   ],
+   "entry": {
+    "genre_ids": [
+     99
+    ],
+    "id": 1827575,
+    "original_title": "Untold: One Giant Upset",
+    "poster_path": "/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
+    "release_date": "2026-12-21",
+    "title": "Untold: One Giant Upset",
     "vote_count": 5
    }
   },
@@ -3311,6 +3344,23 @@
     "vote_count": 5
    }
   },
+  "1879724": {
+   "aliases": [],
+   "checked": [],
+   "composers": [],
+   "entry": {
+    "genre_ids": [
+     10402,
+     10770
+    ],
+    "id": 1879724,
+    "original_title": "ROSAL\u00cdA, The LUX Tour - Live from Miami",
+    "poster_path": "/xb4Qjfet96epOyYMhmzrkuCMuBH.jpg",
+    "release_date": "2026-12-24",
+    "title": "ROSAL\u00cdA, The LUX Tour - Live from Miami",
+    "vote_count": 5
+   }
+  },
   "1882756": {
    "aliases": [],
    "checked": [],
@@ -3460,16 +3510,6 @@
   }
  },
  "runs": [
-  {
-   "date": "2026-12-05",
-   "deferred": 0,
-   "due": 3,
-   "found": 0,
-   "recorded": 5,
-   "searched": 3,
-   "searches": 4,
-   "tracked": 170
-  },
   {
    "date": "2026-12-06",
    "deferred": 0,
@@ -3759,6 +3799,16 @@
    "searched": 5,
    "searches": 7,
    "tracked": 172
+  },
+  {
+   "date": "2027-01-02",
+   "deferred": 0,
+   "due": 8,
+   "found": 0,
+   "recorded": 2,
+   "searched": 8,
+   "searches": 10,
+   "tracked": 174
   }
  ]
 }

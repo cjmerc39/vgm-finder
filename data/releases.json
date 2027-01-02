@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:01:28Z",
+  "updatedAt": "2027-01-02T16:44:40Z",
   "releases": [
     {
       "id": "atomic-owl-vinyl-reissue-is-now-available-from-ghost-mutt-records",
@@ -14676,7 +14676,6 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3937220/60e9d51da3a1b6b053513390387b861263e8404b/capsule_231x87.jpg",
       "notable": true,
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Survival"
@@ -14688,7 +14687,8 @@
       ],
       "composersFrom": "steam",
       "company": "The Game Bakers",
-      "publisher": "The Game Bakers"
+      "publisher": "The Game Bakers",
+      "tracksN": 0
     },
     {
       "id": "pixark",
@@ -15236,7 +15236,6 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4091610/17641ced203b1a9f5077c63997a1b3a2c20b9ad3/capsule_231x87.jpg",
       "notable": true,
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Horror"
@@ -15248,7 +15247,8 @@
       ],
       "composersFrom": "steam",
       "company": "Joonas Turner",
-      "publisher": "Joonas Turner"
+      "publisher": "Joonas Turner",
+      "tracksN": 0
     },
     {
       "id": "outpost-infinity-siege",
@@ -21988,14 +21988,14 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3953750/a23d00fe02fa5391b58e70c035b23f57fc0817dd/capsule_231x87.jpg",
       "notable": true,
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Indie"
       ],
       "composersFrom": "steam",
       "company": "小磊又饿又困",
-      "publisher": "小磊又饿又困"
+      "publisher": "小磊又饿又困",
+      "tracksN": 0
     },
     {
       "id": "the-wind-and-the-wisp",
@@ -23326,7 +23326,6 @@
       "art": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4132050/9fdafec82cf36dc2e7e6840d9bc694c86e1b1a54/capsule_231x87.jpg",
       "notable": true,
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
       "genres": [
         "Simulator",
@@ -23335,7 +23334,8 @@
       ],
       "composersFrom": "steam",
       "company": "Simplicity Games",
-      "publisher": "Simplicity Games"
+      "publisher": "Simplicity Games",
+      "tracksN": 0
     },
     {
       "id": "them-s-fightin-herds",
@@ -58905,11 +58905,11 @@
         "Sport"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Non-fiction"
       ],
-      "publisher": "EA Sports"
+      "publisher": "EA Sports",
+      "tracksN": 0
     },
     {
       "id": "the-jackbox-party-pack-5",
@@ -59826,13 +59826,13 @@
       ],
       "art": "https://images.igdb.com/igdb/image/upload/t_cover_big/coac6d.jpg",
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Sandbox",
         "Open world"
       ],
-      "publisher": "Electronic Arts"
+      "publisher": "Electronic Arts",
+      "tracksN": 0
     },
     {
       "id": "pac-man-championship-edition-dx",
@@ -80189,11 +80189,11 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Sandbox"
       ],
-      "publisher": "FuturLab"
+      "publisher": "FuturLab",
+      "tracksN": 0
     },
     {
       "id": "bust-a-groove",
@@ -80521,11 +80521,11 @@
         "Strategy"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Sandbox"
       ],
-      "publisher": "Frontier Developments"
+      "publisher": "Frontier Developments",
+      "tracksN": 0
     },
     {
       "id": "the-sims-4-vol-2",
@@ -89608,12 +89608,12 @@
         "Strategy"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Drama",
         "Mystery"
       ],
-      "publisher": "Owlcat Games"
+      "publisher": "Owlcat Games",
+      "tracksN": 0
     },
     {
       "id": "sonic-rumble-party",
@@ -89641,11 +89641,11 @@
         "Arcade"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
-      "publisher": "Sega"
+      "publisher": "Sega",
+      "tracksN": 0
     },
     {
       "id": "dead-static-drive",
@@ -89722,9 +89722,9 @@
         "Strategy"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
-      "publisher": "Sega"
+      "publisher": "Sega",
+      "tracksN": 0
     },
     {
       "id": "europa-universalis-v",
@@ -89798,11 +89798,11 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Fantasy"
       ],
-      "publisher": "Gixer Entertainment"
+      "publisher": "Gixer Entertainment",
+      "tracksN": 0
     },
     {
       "id": "marble-racing-manager",
@@ -89828,9 +89828,9 @@
         "Simulator"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
-      "publisher": "Pixel by Pixel Studios"
+      "publisher": "Pixel by Pixel Studios",
+      "tracksN": 0
     },
     {
       "id": "the-outer-worlds-2",
@@ -89899,12 +89899,12 @@
         "Shooter"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Warfare"
       ],
-      "publisher": "Electronic Arts"
+      "publisher": "Electronic Arts",
+      "tracksN": 0
     },
     {
       "id": "orchard-odyssey-pumpkin-party",
@@ -89931,11 +89931,11 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Kids"
       ],
-      "publisher": "chroda.eu"
+      "publisher": "chroda.eu",
+      "tracksN": 0
     },
     {
       "id": "vein",
@@ -90103,11 +90103,11 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
-      "publisher": "Xbox Game Studios"
+      "publisher": "Xbox Game Studios",
+      "tracksN": 0
     },
     {
       "id": "stella-sora",
@@ -90134,12 +90134,12 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy"
       ],
-      "publisher": "Yostar Games"
+      "publisher": "Yostar Games",
+      "tracksN": 0
     },
     {
       "id": "duet-night-abyss",
@@ -90210,14 +90210,14 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
         "Sandbox",
         "Open world"
       ],
-      "publisher": "Mainframe Industries"
+      "publisher": "Mainframe Industries",
+      "tracksN": 0
     },
     {
       "id": "necesse",
@@ -90291,14 +90291,14 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Horror",
         "Thriller",
         "Survival"
       ],
-      "publisher": "Bandai Namco Entertainment"
+      "publisher": "Bandai Namco Entertainment",
+      "tracksN": 0
     },
     {
       "id": "bye-sweet-carole",
@@ -90413,14 +90413,14 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Historical",
         "Stealth",
         "Open world"
       ],
-      "publisher": "Sony Interactive Entertainment"
+      "publisher": "Sony Interactive Entertainment",
+      "tracksN": 0
     },
     {
       "id": "king-of-meat",
@@ -90495,13 +90495,13 @@
         "Tactical"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Fantasy",
         "Thriller",
         "Warfare"
       ],
-      "publisher": "Square Enix"
+      "publisher": "Square Enix",
+      "tracksN": 0
     },
     {
       "id": "orchard-odyssey-cherry-chase",
@@ -90528,9 +90528,9 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
-      "publisher": "chroda.eu"
+      "publisher": "chroda.eu",
+      "tracksN": 0
     },
     {
       "id": "my-voice-zoo",
@@ -90557,13 +90557,13 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Comedy",
         "Sandbox",
         "4X (explore, expand, exploit, and exterminate)"
       ],
-      "publisher": "TRUSO"
+      "publisher": "TRUSO",
+      "tracksN": 0
     },
     {
       "id": "pac-man-world-2-re-pac",
@@ -90591,12 +90591,12 @@
         "Arcade"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy"
       ],
-      "publisher": "Bandai Namco Entertainment"
+      "publisher": "Bandai Namco Entertainment",
+      "tracksN": 0
     },
     {
       "id": "hotel-barcelona",
@@ -90716,13 +90716,13 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
         "Historical"
       ],
-      "publisher": "Team17 Digital"
+      "publisher": "Team17 Digital",
+      "tracksN": 0
     },
     {
       "id": "baby-steps",
@@ -91081,13 +91081,13 @@
         "Shooter"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Science fiction",
         "Survival"
       ],
-      "publisher": "Ghost Ship Publishing"
+      "publisher": "Ghost Ship Publishing",
+      "tracksN": 0
     },
     {
       "id": "lego-voyagers",
@@ -91161,13 +91161,13 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Science fiction",
         "Horror"
       ],
-      "publisher": "Wales Interactive"
+      "publisher": "Wales Interactive",
+      "tracksN": 0
     },
     {
       "id": "star-birds",
@@ -91243,11 +91243,11 @@
         "MOBA"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
-      "publisher": "Bandai Namco Entertainment"
+      "publisher": "Bandai Namco Entertainment",
+      "tracksN": 0
     },
     {
       "id": "nba-2k26",
@@ -91372,11 +91372,11 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Comedy"
       ],
-      "publisher": ""
+      "publisher": "",
+      "tracksN": 0
     },
     {
       "id": "jötunnslayer-hordes-of-hel",
@@ -91404,12 +91404,12 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy"
       ],
-      "publisher": "Grindstone"
+      "publisher": "Grindstone",
+      "tracksN": 0
     },
     {
       "id": "metal-eden",
@@ -91524,12 +91524,12 @@
         "Role-playing (RPG)"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Fantasy",
         "Science fiction"
       ],
-      "publisher": "NetEase Games"
+      "publisher": "NetEase Games",
+      "tracksN": 0
     },
     {
       "id": "metal-gear-solid-delta-snake-eater",
@@ -91557,11 +91557,11 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action"
       ],
-      "publisher": "Konami"
+      "publisher": "Konami",
+      "tracksN": 0
     },
     {
       "id": "gears-of-war-reloaded",
@@ -91587,13 +91587,13 @@
         "Shooter"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Science fiction",
         "Horror"
       ],
-      "publisher": "Xbox Game Studios"
+      "publisher": "Xbox Game Studios",
+      "tracksN": 0
     },
     {
       "id": "herdling",
@@ -91704,9 +91704,9 @@
         "Indie"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
-      "publisher": "DryIcedMatcha"
+      "publisher": "DryIcedMatcha",
+      "tracksN": 0
     },
     {
       "id": "the-bazaar",
@@ -92406,11 +92406,11 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Mystery"
       ],
-      "publisher": "Microids"
+      "publisher": "Microids",
+      "tracksN": 0
     },
     {
       "id": "the-séance-of-blake-manor",
@@ -92483,9 +92483,9 @@
         "Strategy"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [],
-      "publisher": "Electronic Arts"
+      "publisher": "Electronic Arts",
+      "tracksN": 0
     },
     {
       "id": "tormented-souls-ii",
@@ -92887,12 +92887,12 @@
         "Hack and slash/Beat 'em up"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy"
       ],
-      "publisher": "Sega"
+      "publisher": "Sega",
+      "tracksN": 0
     },
     {
       "id": "ravenquest",
@@ -92918,11 +92918,11 @@
         "Role-playing (RPG)"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Fantasy"
       ],
-      "publisher": "Tavernlight Games"
+      "publisher": "Tavernlight Games",
+      "tracksN": 0
     },
     {
       "id": "abyssus",
@@ -93693,13 +93693,13 @@
         "Adventure"
       ],
       "medium": "game",
-      "tracksN": 0,
       "themes": [
         "Action",
         "Fantasy",
         "Open world"
       ],
-      "publisher": "Wemade Co Ltd"
+      "publisher": "Wemade Co Ltd",
+      "tracksN": 0
     },
     {
       "id": "metroid-prime-4-beyond",
@@ -111056,9 +111056,9 @@
         "Simulator",
         "Indie"
       ],
-      "tracksN": 0,
       "themes": [],
-      "publisher": "Eternity"
+      "publisher": "Eternity",
+      "tracksN": 0
     },
     {
       "id": "unhinged",
@@ -431403,6 +431403,12 @@
           "type": "catalog",
           "url": "https://music.youtube.com/browse/MPREb_zCiGXFTDtr8",
           "seenAt": "2026-12-06T18:29:27Z"
+        },
+        {
+          "name": "ytm",
+          "type": "catalog",
+          "url": "https://music.youtube.com/browse/MPREb_q48oESUfQgj",
+          "seenAt": "2027-01-02T16:44:40Z"
         }
       ],
       "ytmSearchUrl": "https://music.youtube.com/search?q=Minecraft+music+soundtrack",
